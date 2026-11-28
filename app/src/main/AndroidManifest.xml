@@ -25,7 +25,7 @@
          sends and downloads continue in the background in WorkManager's foreground service (REQUIREMENTS.md FR-N4,
          TransfersWorker, approved by the owner on 2026-10-20), with its type dataSync on Android 14+
          (FOREGROUND_SERVICE_DATA_SYNC). It runs only while such a transfer, or a chat export the user started
-         (ChatExportWorker, docs/adr/0021-chat-export.md), is on its way, never for automatic downloads. ACCESS_NETWORK_STATE is declared below for Pingogram's own use, RECEIVE_BOOT_COMPLETED
+         (ChatExportWorker, docs/adr/0021-chat-export.md), is on its way, never for automatic downloads. ACCESS_NETWORK_STATE is declared below for bunnyGram's own use, RECEIVE_BOOT_COMPLETED
          below too.
          Media3 ExoPlayer (feature:chat) declares ACCESS_NETWORK_STATE and WAKE_LOCK too; it plays only files TDLib
          downloaded and sets no wake mode. Calls hold WAKE_LOCK on every version (approved by the owner for calls on
@@ -40,7 +40,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <!-- Android 16 promotes the transfers' progress notification to a Live Update (status bar chip, lock screen) only
          for apps that hold it (approved by the owner on 2026-10-21; docs/adr/0009-background-transfers.md). A normal
-         permission, granted at install; the user can still turn Live Updates off for Pingogram in Android's settings. -->
+         permission, granted at install; the user can still turn Live Updates off for bunnyGram in Android's settings. -->
     <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
     <!-- Which network the device uses (Wi-Fi, mobile data, roaming) and whether it is metered, read from
          ConnectivityManager's default network callback (approved by the owner on 2026-10-20): automatic download
@@ -71,7 +71,7 @@
          Google Play services (docs/adr/0006-platform-location-manager.md). -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <!-- Devices without GPS (Chromebooks, some tablets) still install Pingogram, and find their location through the
+    <!-- Devices without GPS (Chromebooks, some tablets) still install bunnyGram, and find their location through the
          network provider, or say they cannot. -->
     <uses-feature
         android:name="android.hardware.location"
@@ -90,7 +90,7 @@
          video goes to the other person only, end-to-end encrypted, and is not kept. And round video messages (FR-C5,
          approved by the owner 2026-10-23, docs/adr/0032-round-video-messages.md): asked when the user first switches
          the microphone button to video, after it says why; the camera runs only while the user records, and the video
-         goes only into the message sent. Devices without a camera still install Pingogram and scan from an image (the
+         goes only into the message sent. Devices without a camera still install bunnyGram and scan from an image (the
          photo picker, no permission); their record button stays a microphone. The CAMERA permission implies a required
          back camera with autofocus, so those are declared optional too. -->
     <uses-permission android:name="android.permission.CAMERA" />
@@ -106,7 +106,7 @@
 
     <!-- Calls (REQUIREMENTS.md FR-V1, docs/adr/0018-calls-and-telecom.md), approved by the owner for calls only on
          2026-10-22. RECORD_AUDIO above is asked for again before the first call or answer, after the call screen says
-         why. MANAGE_OWN_CALLS: Pingogram is a self-managed calling app in Android's Telecom, so the system UI,
+         why. MANAGE_OWN_CALLS: bunnyGram is a self-managed calling app in Android's Telecom, so the system UI,
          Bluetooth headsets, cars and watches know its calls, and a phone call puts one on hold. The call's foreground
          service runs as phoneCall while a call rings or goes on, as microphone too once the user talks, and as camera
          while the user's camera sends video (FOREGROUND_SERVICE_PHONE_CALL, FOREGROUND_SERVICE_MICROPHONE,
@@ -128,10 +128,10 @@
     <!-- Installing an app file (APK) the user tapped in a chat (approved by the owner on 2026-11-08, both flavors): the
          file is handed to Android's package installer through the app's FileProvider, as any downloaded file is
          opened. Without it, Android 8 and later refuse the install. Nothing installs by itself: the installer asks the
-         user to allow Pingogram to install apps the first time ("Install unknown apps"), then asks before each
+         user to allow bunnyGram to install apps the first time ("Install unknown apps"), then asks before each
          install. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-    <!-- Self-managed calls need the system's Telecom; devices without it still install Pingogram and call without it. -->
+    <!-- Self-managed calls need the system's Telecom; devices without it still install bunnyGram and call without it. -->
     <uses-feature
         android:name="android.software.telecom"
         android:required="false" />
@@ -140,7 +140,7 @@
          later offer in the app's language settings (REQUIREMENTS.md §7, per-app language). networkSecurityConfig: no
          cleartext traffic, on Android 8 too (REQUIREMENTS.md §6.2). -->
     <application
-        android:name=".PingogramApplication"
+        android:name=".bunnyGramApplication"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:enableOnBackInvokedCallback="true"
@@ -154,7 +154,7 @@
         android:theme="@style/Theme.Pingogram.Starting"
         tools:targetApi="tiramisu">
 
-        <!-- singleTask: a Telegram link from another app opens in Pingogram's own task, through onNewIntent when it runs,
+        <!-- singleTask: a Telegram link from another app opens in bunnyGram's own task, through onNewIntent when it runs,
              not in a second copy of the app inside the other app's task (docs/adr/0013-deep-links.md).
              configChanges: a rotation, a fold or unfold, a resize in multi-window and a dark mode switch reach the
              activity as a configuration change, which Compose follows, instead of creating the activity and composing
@@ -178,7 +178,7 @@
             </intent-filter>
             <!-- Telegram's web links, t.me/username and the like. Not verified as App Links (autoVerify false): only
                  Telegram can publish the assetlinks.json of its domains, so from Android 12 on these open in the
-                 browser unless the user lets Pingogram open them ("Open supported links" in Android's settings for the
+                 browser unless the user lets bunnyGram open them ("Open supported links" in Android's settings for the
                  app; Settings → About → Open Telegram links). TDLib reads the link (getInternalLinkType). -->
             <intent-filter android:autoVerify="false">
                 <action android:name="android.intent.action.VIEW" />
@@ -321,7 +321,7 @@
             </intent-filter>
         </service>
 
-        <!-- WorkManager starts when first used (PingogramApplication's Configuration.Provider, with Hilt's worker
+        <!-- WorkManager starts when first used (bunnyGramApplication's Configuration.Provider, with Hilt's worker
              factory), not at every process start through App Startup. -->
         <provider
             android:name="androidx.startup.InitializationProvider"
