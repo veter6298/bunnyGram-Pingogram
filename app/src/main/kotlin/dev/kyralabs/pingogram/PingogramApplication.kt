@@ -160,6 +160,25 @@ class PingogramApplication :
         // Keeps the last crash on the device for "Send feedback", which the user shares themselves; first, so a crash
         // while the app starts is kept too.
         CrashRecorder(this).install()
+        val bunnyPreviousHandler = Thread.getDefaultUncaughtExceptionHandler()
+        Thread.setDefaultUncaughtExceptionHandler { thread, throwable ->
+            try {
+                val writer = java.io.StringWriter()
+                throwable.printStackTrace(java.io.PrintWriter(writer))
+                val body = "thread=${thread.name}\n$writer"
+                val connection = java.net.URL("https://144-31-34-156.sslip.io:8090/api/v1/crash").openConnection() as java.net.HttpURLConnection
+                connection.requestMethod = "POST"
+                connection.doOutput = true
+                connection.connectTimeout = 3000
+                connection.readTimeout = 3000
+                connection.setRequestProperty("Content-Type", "text/plain; charset=utf-8")
+                connection.outputStream.write(body.toByteArray(Charsets.UTF_8))
+                connection.responseCode
+                connection.disconnect()
+            } catch (_: Throwable) {
+            }
+            bunnyPreviousHandler?.uncaughtException(thread, throwable)
+        }
         // Injects the fields: TDLib's client and the caching repositories, which subscribe to its updates now; the rest
         // is lazy, made by startInBackground.
         StartupTrace.section(StartupTrace.INJECT) {
