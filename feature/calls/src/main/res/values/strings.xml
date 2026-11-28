@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The other person while TDLib does not know their name. -->
+    <string name="call_someone">Someone</string>
+    <!-- A voice chat's name while its chat's title is not known yet (Android's call list, a car, a watch). -->
+    <string name="voice_chat">Voice chat</string>
+    <string name="group_call">Group call</string>
+    <string name="group_call_confirm_title">Join the group call?</string>
+    <string name="group_call_confirm_text">Anyone with its link can join. It is end-to-end encrypted, and you join with your microphone off.</string>
+    <string name="group_call_join">Join</string>
+
+    <!-- The call's stage under the name (call screen, ongoing notification). -->
+    <string name="call_status_requesting">Calling…</string>
+    <string name="call_status_calling">Calling…</string>
+    <string name="call_status_incoming">Incoming voice call</string>
+    <string name="call_status_incoming_video">Incoming video call</string>
+    <string name="call_status_ringing">Ringing…</string>
+    <string name="call_status_connecting">Connecting…</string>
+    <string name="call_status_connected">In call</string>
+    <string name="call_status_connected_spoken">Connected</string>
+    <string name="call_status_reconnecting">Reconnecting…</string>
+    <string name="call_status_on_hold">On hold</string>
+    <string name="call_status_ended">Call ended</string>
+    <string name="call_end_no_answer">No answer</string>
+    <string name="call_end_missed">Missed call</string>
+    <string name="call_end_busy">Busy</string>
+    <string name="call_end_declined">Call declined</string>
+    <string name="call_end_disconnected">Connection lost</string>
+
+    <!-- The connection's quality beside the timer, for screen readers. -->
+    <string name="call_signal_good">Good connection</string>
+    <string name="call_signal_weak">Weak connection</string>
+
+    <!-- The key's emojis at the top of the call screen. %1$s: the four emojis. -->
+    <string name="call_key_compare">Make the emojis larger</string>
+    <string name="call_key_smaller">Make the emojis smaller</string>
+    <string name="call_key_description">Encryption key: %1$s</string>
+    <!-- %1$s: the other person's name. -->
+    <string name="group_call_key_explanation">If everyone in the call sees the same emojis, it is end-to-end encrypted.</string>
+    <string name="call_key_explanation">If %1$s sees the same emojis, your call is end-to-end encrypted.</string>
+
+    <string name="call_minimize">Back to the app</string>
+    <string name="call_answer">Answer</string>
+    <string name="call_decline">Decline</string>
+    <string name="call_hang_up">Hang up</string>
+    <string name="call_mute">Mute</string>
+    <string name="call_hold">Hold</string>
+    <!-- The call panel's button that opens hold and "Add people", and the item that takes a held call back. -->
+    <string name="call_more">More</string>
+    <string name="call_resume">Resume</string>
+    <string name="call_speaker">Speaker</string>
+    <string name="call_audio">Audio</string>
+    <!-- Video calls (docs/adr/0019-video-and-group-calls-scope.md): the panel's camera button and its label. -->
+    <string name="call_camera">Camera</string>
+    <!-- The button on the user's own picture (the self-view) that sends the other camera. -->
+    <string name="call_switch_camera">Switch camera</string>
+    <!-- For screen readers: the user's own picture, and the other person's video. %1$s: their name. -->
+    <string name="call_self_view">Your camera</string>
+    <string name="call_remote_video">Video of %1$s</string>
+    <string name="call_remote_screen">Screen shared by %1$s</string>
+    <string name="call_share_screen">Share screen</string>
+    <string name="call_stop_sharing">Stop sharing</string>
+    <string name="call_sharing_screen">You\'re sharing your screen</string>
+    <string name="call_sharing_stop">Stop</string>
+    <!-- Over the other person's video while it does not come: their app is in the background, or the connection is weak. -->
+    <string name="call_video_paused">Video paused</string>
+    <string name="group_call_pin">Pin video</string>
+    <string name="group_call_unpin">Unpin video</string>
+    <string name="group_call_video_pinned">Pinned</string>
+    <!-- The incoming call's chip: declines the call and opens the chat with the caller. -->
+    <string name="call_message">Message</string>
+    <!-- The answer slider, for screen readers, which answer and decline through its actions. -->
+    <string name="call_slide_description">Incoming call. Slide toward Answer to answer, or toward Decline to decline</string>
+
+    <!-- The audio outputs of the route menu. -->
+    <string name="call_route_phone">Phone</string>
+    <string name="call_route_speaker">Speaker</string>
+    <string name="call_route_headset">Wired headset</string>
+    <string name="call_route_bluetooth">Bluetooth</string>
+    <string name="call_route_selected">Selected</string>
+
+    <!-- Before Android asks for the microphone (and Bluetooth headsets on Android 12+). -->
+    <string name="call_microphone_rationale">To talk, bunnyGram needs your microphone. It is used only during calls, and nothing is recorded. On Android 12 and later, Android also asks to find your Bluetooth headsets, so you can move the call to one.</string>
+    <string name="call_microphone_settings">To talk, allow bunnyGram to use your microphone in its settings.</string>
+    <string name="call_not_now">Not now</string>
+    <string name="call_continue">Continue</string>
+    <string name="call_open_settings">Open settings</string>
+    <!-- The voice chat's screen (docs/adr/0023-group-voice-chats-and-live-streams.md). -->
+    <string name="group_call_joining">Joining…</string>
+    <!-- A live stream's notification while the user watches it. -->
+    <string name="group_call_status_stream">Live stream</string>
+    <string name="group_call_left">You left</string>
+    <string name="group_call_ended">The voice chat ended</string>
+    <string name="group_call_busy">End your call first to join the voice chat.</string>
+    <string name="group_call_no_voice_chat">This voice chat has ended.</string>
+    <!-- The user's own row among the participants: "Ada (you)". -->
+    <string name="group_call_you">%1$s (you)</string>
+    <string name="group_call_speaking">Speaking</string>
+    <string name="group_call_listening">Listening</string>
+    <string name="group_call_muted">Muted</string>
+    <!-- A muted participant who asks to speak. -->
+    <string name="group_call_hand_raised">Wants to speak</string>
+    <!-- Asks an administrator to let the user speak. -->
+    <string name="group_call_raise_hand">Raise hand</string>
+    <string name="group_call_leave">Leave</string>
+    <string name="group_call_end">End voice chat</string>
+    <string name="group_call_end_stream">End live stream</string>
+    <string name="group_call_end_title">End the voice chat?</string>
+    <string name="group_call_end_stream_title">End the live stream?</string>
+    <string name="group_call_end_text">It ends for everyone in it.</string>
+    <string name="group_call_end_confirm">End</string>
+    <string name="group_call_cancel">Cancel</string>
+    <string name="group_call_microphone_rationale">To speak in the voice chat, bunnyGram needs the microphone. You join muted, and nothing is sent until you unmute.</string>
+    <!-- Recent calls (the call history). -->
+    <string name="recent_calls_title">Recent calls</string>
+    <string name="recent_calls_back">Back</string>
+    <string name="recent_calls_filter_all">All</string>
+    <string name="recent_calls_filter_missed">Missed</string>
+    <string name="recent_calls_today">Today</string>
+    <string name="recent_calls_yesterday">Yesterday</string>
+    <string name="recent_calls_empty">No calls yet</string>
+    <string name="recent_calls_empty_body">Calls you make and get show here. Start one from a chat or a profile.</string>
+    <string name="recent_calls_no_missed">No missed calls</string>
+    <string name="recent_calls_no_missed_body">Calls you didn\'t answer show here.</string>
+    <string name="recent_calls_error">Couldn\'t load your calls</string>
+    <string name="recent_calls_try_again">Try again</string>
+    <!-- How a call went and how long it lasted: "Outgoing call · 4:05". -->
+    <string name="recent_calls_kind_and_length">%1$s · %2$s</string>
+    <!-- What a tap on a row does, for screen readers. -->
+    <string name="recent_calls_call_back">Call back</string>
+    <string name="recent_calls_video_call_back">Video call back</string>
+    <string name="recent_calls_join">Join the group call</string>
+    <string name="recent_calls_group_call_ended">This group call has ended</string>
+    <string name="recent_calls_row_menu">More options</string>
+    <string name="recent_calls_delete">Delete from call history</string>
+    <string name="recent_calls_deleted">Call deleted from your history</string>
+    <string name="recent_calls_start">Start a call</string>
+    <string name="start_call_title">Start a call</string>
+    <string name="start_call_new_group">New group call</string>
+    <string name="start_call_new_group_text">Start a call and invite people to it</string>
+    <string name="start_call_voice">Voice call</string>
+    <string name="start_call_video">Video call</string>
+    <string name="start_call_voice_person">Voice call %1$s</string>
+    <string name="start_call_video_person">Video call %1$s</string>
+    <string name="start_call_no_contacts">No contacts to call</string>
+    <!-- How long an answered call lasted, for screen readers: "lasted 4:05". -->
+    <string name="recent_calls_duration">lasted %1$s</string>
+    <!-- Rate this call (docs/DESIGN_SYSTEM.md §6 "Call rating"), over the ended call when Telegram asks for it. -->
+    <string name="call_rating_title">Rate this call</string>
+    <string name="call_rating_group">Rating, %1$d of %2$d</string>
+    <plurals name="call_rating_stars">
+        <item quantity="one">%d star</item>
+        <item quantity="other">%d stars</item>
+    </plurals>
+    <string name="call_rating_problems">What went wrong?</string>
+    <string name="call_problem_echo">Echo</string>
+    <string name="call_problem_noise">Noise</string>
+    <string name="call_problem_interruptions">Sound kept cutting out</string>
+    <string name="call_problem_distorted_speech">Distorted voice</string>
+    <string name="call_problem_silent_local">I couldn\'t hear them</string>
+    <string name="call_problem_silent_remote">They couldn\'t hear me</string>
+    <string name="call_problem_dropped">The call dropped</string>
+    <string name="call_problem_distorted_video">Distorted video</string>
+    <string name="call_problem_pixelated_video">Blurry video</string>
+    <string name="call_rating_note">Your rating goes to Telegram, which uses it to improve calls.</string>
+    <string name="call_rating_not_now">Not now</string>
+    <string name="call_rating_send">Send</string>
+    <string name="group_call_add_people">Add people</string>
+    <string name="call_end_upgraded">Moving to a group call…</string>
+    <string name="call_invite_title">Add people</string>
+    <string name="call_invite_text">Each gets an invitation to the call in their chat with you.</string>
+    <string name="call_invite_search">Search contacts</string>
+    <string name="call_invite_clear">Clear search</string>
+    <string name="call_invite_no_matches">No contacts found</string>
+    <string name="call_invite_no_contacts">No contacts to invite</string>
+    <string name="call_invite_cancel">Cancel</string>
+    <string name="call_invite_add">Add</string>
+    <plurals name="call_invite_add_count">
+        <item quantity="one">Add %d</item>
+        <item quantity="other">Add %d</item>
+    </plurals>
+    <plurals name="call_invite_sent">
+        <item quantity="one">Invitation sent</item>
+        <item quantity="other">%d invitations sent</item>
+    </plurals>
+    <plurals name="call_invite_refused">
+        <item quantity="one">%d person couldn\'t be invited.</item>
+        <item quantity="other">%d people couldn\'t be invited.</item>
+    </plurals>
+    <!-- Comments in voice chats and conference calls (docs/DESIGN_SYSTEM.md §6, "Voice chat comments"). -->
+    <string name="group_call_comments">Comments</string>
+    <string name="group_call_comments_count">Comments · %1$s</string>
+    <plurals name="group_call_comments_new">
+        <item quantity="one">%1$d new comment. %2$s: %3$s</item>
+        <item quantity="other">%1$d new comments. Newest from %2$s: %3$s</item>
+    </plurals>
+    <string name="group_call_comments_options">Comment options</string>
+    <string name="group_call_comments_turn_off">Turn off comments</string>
+    <string name="group_call_comments_turn_on">Turn on comments</string>
+    <string name="group_call_comments_empty">No comments yet</string>
+    <string name="group_call_comments_off">Comments are off</string>
+    <string name="group_call_comments_paid">Comments here cost Telegram Stars. bunnyGram can\'t pay yet.</string>
+    <string name="group_call_comments_too_large">Too many people are here for comments</string>
+    <string name="group_call_comment_hint">Add a comment</string>
+    <string name="group_call_comment_send">Send comment</string>
+    <string name="group_call_comment_react">React</string>
+    <string name="group_call_comment_send_reaction">Send %1$s</string>
+    <string name="group_call_comment_stars">★ %1$d</string>
+    <string name="group_call_comment_not_sent">Not sent</string>
+    <string name="group_call_comment_delete">Delete</string>
+    <string name="group_call_comment_report">Delete and report spam</string>
+    <string name="group_call_comment_delete_all">Delete all from %1$s</string>
+    <string name="group_call_invite_link">Invite link</string>
+    <!-- Live stories (board 12) -->
+    <string name="live_story_badge">LIVE</string>
+    <string name="live_story_close">Leave live story</string>
+</resources>

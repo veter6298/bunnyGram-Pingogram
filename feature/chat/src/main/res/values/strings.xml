@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Conversation top bar (ChatTopBar) -->
+    <string name="chat_back">Back</string>
+    <!-- What tapping the title of a private chat does, spoken by screen readers ("double-tap to open profile"). -->
+    <string name="chat_open_profile">Open profile</string>
+    <!-- What tapping the title of a group or channel does, spoken by screen readers. -->
+    <string name="chat_open_info">Open info</string>
+    <!-- The experimental look's top bar (docs/DESIGN_SYSTEM.md §13.5). -->
+    <string name="chat_more_options">More options</string>
+    <string name="chat_group_info">Group info</string>
+    <string name="chat_channel_info">Channel info</string>
+    <!-- A channel's notifications toggle, read with its state ("on", "off"). -->
+    <string name="chat_notifications">Notifications</string>
+    <!-- Between the member count and the online members: "1,248 members · 36 online". -->
+    <string name="chat_subtitle_separator">" · "</string>
+    <plurals name="chat_subtitle_online">
+        <item quantity="one">%d online</item>
+        <item quantity="other">%d online</item>
+    </plurals>
+    <string name="chat_jump_to_mention">Jump to mention</string>
+    <!-- The experimental look's unread divider (docs/DESIGN_SYSTEM.md §13.7). -->
+    <plurals name="chat_unread_posts_divider">
+        <item quantity="one">%d unread post</item>
+        <item quantity="other">%d unread posts</item>
+    </plurals>
+    <plurals name="chat_unread_messages_divider">
+        <item quantity="one">%d unread message</item>
+        <item quantity="other">%d unread messages</item>
+    </plurals>
+    <!-- On the "Jump to mention" button; not a word, so it is not translated. -->
+    <string name="chat_mention_sign" translatable="false">\@</string>
+    <plurals name="chat_unread_mentions">
+        <item quantity="one">%d unread mention</item>
+        <item quantity="other">%d unread mentions</item>
+    </plurals>
+    <!-- In place of the chat's status while not connected, as the chat list's pill says it. -->
+    <string name="chat_waiting_for_network">Waiting for network…</string>
+    <string name="chat_connecting_to_proxy">Connecting to proxy…</string>
+    <string name="chat_connecting">Connecting…</string>
+    <string name="chat_updating">Updating…</string>
+    <string name="chat_subtitle_bot">bot</string>
+    <plurals name="chat_subtitle_members">
+        <item quantity="one">%,d member</item>
+        <item quantity="other">%,d members</item>
+    </plurals>
+    <plurals name="chat_subtitle_subscribers">
+        <item quantity="one">%,d subscriber</item>
+        <item quantity="other">%,d subscribers</item>
+    </plurals>
+    <!-- Under a group's or channel's name while its member count is not known. -->
+    <string name="chat_subtitle_group">group</string>
+    <string name="chat_subtitle_channel">channel</string>
+
+    <!-- Messages (ChatScreen, MessageBubble) -->
+    <string name="chat_date_today">Today</string>
+    <string name="chat_date_yesterday">Yesterday</string>
+    <!-- Above the scheduled messages that go out tomorrow. -->
+    <string name="chat_date_tomorrow">Tomorrow</string>
+    <!-- Above the first message that was unread when the chat was opened. -->
+    <string name="chat_unread_divider">Unread messages</string>
+    <!-- Before the time of a message that was edited. -->
+    <string name="chat_edited">edited</string>
+    <!-- %1$s is who originally sent a forwarded message. -->
+    <string name="chat_forwarded_from">Forwarded from %1$s</string>
+    <!-- A channel or chat a message was forwarded from (%1$s), with the signature of its author (%2$s). -->
+    <string name="chat_forwarded_name_signed">%1$s (%2$s)</string>
+    <!-- What tapping "Forwarded from …" does, spoken by screen readers and the bubble's custom action: it opens the
+         profile, chat or post the message was forwarded from. -->
+    <string name="chat_forward_open_source">Open source</string>
+    <!-- A snackbar after tapping "Forwarded from …" of someone whose privacy settings hide their account. -->
+    <string name="chat_forward_source_hidden">This person hides their account in forwarded messages</string>
+    <!-- Reply quotes whose replied message cannot be shown (yet). -->
+    <string name="chat_reply_loading">Loading…</string>
+    <string name="chat_reply_deleted">Deleted message</string>
+    <string name="chat_reply_unavailable">Message unavailable</string>
+    <!-- A replied message of another chat, known only by its sender. -->
+    <string name="chat_reply_message">Message</string>
+    <!-- What tapping a reply quote does, for screen readers: scroll to the message it replies to. -->
+    <string name="chat_reply_open">Show replied message</string>
+    <!-- A snackbar after tapping a reply quote, or opening search's result, whose message was deleted. -->
+    <string name="chat_message_unavailable">The message is no longer available</string>
+    <string name="chat_empty_title">No messages here yet</string>
+    <string name="chat_empty_body">Messages in this chat show up here.</string>
+    <string name="chat_error_title">Messages couldn\'t be loaded</string>
+    <string name="chat_not_found_title">Chat not found</string>
+    <string name="chat_not_found_body">This chat doesn\'t exist, or you no longer have access to it.</string>
+    <string name="chat_retry">Try again</string>
+    <!-- The sender before a message's preview in a list: the pinned messages bar, a forum's topics. %1$s is the name. -->
+    <string name="preview_sender_label">%1$s:</string>
+    <!-- Above the oldest loaded message when older ones could not be loaded. -->
+    <string name="chat_older_error">Older messages couldn\'t be loaded</string>
+    <!-- Below the newest loaded message when newer ones could not be loaded. -->
+    <string name="chat_newer_error">Newer messages couldn\'t be loaded</string>
+    <!-- Under the next unread channel's name while a read channel is pulled up past its newest post. -->
+    <plurals name="chat_next_channel_unread">
+        <item quantity="one">%d unread</item>
+        <item quantity="other">%d unread</item>
+    </plurals>
+    <!-- The same, once letting go opens the channel. -->
+    <string name="chat_next_channel_release">Release to open</string>
+    <!-- Screen readers' action on a read channel's messages: the next unread channel's name. -->
+    <string name="chat_next_channel_action">Next channel: %1$s</string>
+    <!-- The same in a read forum topic: the next unread topic's name. -->
+    <string name="chat_next_topic_action">Next topic: %1$s</string>
+    <string name="chat_jump_to_bottom">Scroll to newest messages</string>
+    <!-- The unread count in the badge of the button that scrolls to the newest messages. -->
+    <string name="chat_unread_badge">%1$d</string>
+    <!-- An unread count above the badge's limit: %1$d is the limit, 999. -->
+    <string name="chat_unread_badge_overflow">%1$d+</string>
+    <!-- On a bubble's corner after its first reaction badges: %1$d more kinds of reaction. -->
+    <string name="chat_reactions_more">+%1$d</string>
+    <!-- Under a bubble whose message could not be sent; tapping it sends the message again. -->
+    <string name="chat_not_sent_retry">Not sent · Tap to retry</string>
+    <!-- Under a bubble whose message could not be sent and cannot be sent again. -->
+    <string name="chat_not_sent">Not sent</string>
+
+    <!-- Screen readers: a message bubble read as one ("Alice, 9:41 AM: Hello, read"). -->
+    <!-- %1$s is the sender, %2$s the time, %3$s the content, %4$s the state of an outgoing message. -->
+    <string name="chat_bubble_description">%1$s, %2$s: %3$s, %4$s</string>
+    <!-- The same for incoming messages: %1$s is the sender, %2$s the time, %3$s the content. -->
+    <string name="chat_bubble_description_incoming">%1$s, %2$s: %3$s</string>
+    <!-- The time of an edited message: %1$s is the time. -->
+    <string name="chat_bubble_time_edited">%1$s, edited</string>
+    <!-- A reply quote in the description: %1$s is the replied message's sender, %2$s its text. -->
+    <string name="chat_bubble_reply">Reply to %1$s: %2$s</string>
+    <!-- A reaction in the description: %1$s is the emoji, %2$d how often it was added. -->
+    <string name="chat_bubble_reaction">%1$s %2$d</string>
+    <string name="chat_bubble_spoiler">spoiler</string>
+    <string name="chat_status_pending">sending</string>
+    <string name="chat_status_failed">not sent</string>
+    <string name="chat_status_sent">sent</string>
+    <string name="chat_status_read">read</string>
+    <string name="chat_reaction_custom_emoji">custom emoji</string>
+    <string name="chat_reaction_paid">Star</string>
+    <plurals name="chat_unread_count">
+        <item quantity="one">%d unread message</item>
+        <item quantity="other">%d unread messages</item>
+    </plurals>
+
+    <!-- Composer (ChatBottomBar) -->
+    <!-- The hint in the empty text field. -->
+    <string name="composer_placeholder">Message</string>
+    <string name="composer_send">Send</string>
+    <string name="composer_send_silently">Send without sound</string>
+    <string name="composer_send_with_sound">Send with sound</string>
+    <!-- The question before a bot command is sent (Settings → Chats → "Confirm bot commands"); %1$s is the command, "/help". -->
+    <string name="bot_command_confirm_title">Send %1$s?</string>
+    <string name="bot_command_confirm_body">The command goes to the chat as a message, and the bot answers it.</string>
+    <string name="bot_command_confirm_send">Send</string>
+    <string name="bot_command_confirm_cancel">Cancel</string>
+    <string name="composer_undo">Undo</string>
+    <string name="composer_redo">Redo</string>
+    <!-- The button at the end of the empty message field that opens the system photo picker. -->
+    <string name="composer_schedule">Schedule message</string>
+    <!-- Instead of the composer, where the user may not write. -->
+    <string name="composer_restricted">You can\'t send messages in this chat</string>
+    <string name="composer_not_member">You\'re not a member of this group</string>
+    <!-- In the composer's place in a public group or channel the user is not in (REQUIREMENTS.md FR-P5). -->
+    <string name="composer_join_group">Join group</string>
+    <string name="composer_join_channel">Join channel</string>
+    <string name="composer_request_to_join">Request to join</string>
+    <!-- A channel's direct messages (the owner's boards 7a and 7b): the user's private thread with the channel. -->
+    <string name="composer_message_channel">Message channel</string>
+    <!-- %1$s: the Telegram Stars each message costs, as a number. ★ stands for Telegram Stars. -->
+    <string name="composer_message_channel_paid">Message · %1$s ★</string>
+    <plurals name="composer_message_channel_paid_description">
+        <item quantity="one">Message channel, %d Telegram Star per message</item>
+        <item quantity="other">Message channel, %d Telegram Stars per message</item>
+    </plurals>
+    <plurals name="composer_channel_charges">
+        <item quantity="one">This channel charges %d ★ per message. bunnyGram can\'t pay yet.</item>
+        <item quantity="other">This channel charges %d ★ per message. bunnyGram can\'t pay yet.</item>
+    </plurals>
+    <string name="composer_join_request_sent">Request sent. You can join once an admin accepts it.</string>
+    <string name="composer_join_refused">You can\'t join this chat from bunnyGram.</string>
+    <!-- Formatting of selected text, in the text selection menu. -->
+    <string name="composer_format_bold">Bold</string>
+    <string name="composer_format_italic">Italic</string>
+    <string name="composer_format_underline">Underline</string>
+    <string name="composer_format_strikethrough">Strikethrough</string>
+    <string name="composer_format_monospace">Monospace</string>
+    <string name="composer_format_spoiler">Spoiler</string>
+    <string name="composer_format_link">Link</string>
+    <!-- The dialog that links the selected text to a web address. -->
+    <string name="composer_link_title">Add link</string>
+    <string name="composer_link_edit_title">Edit link</string>
+    <string name="composer_link_address">Address</string>
+    <string name="composer_link_save">Save</string>
+    <string name="composer_link_remove">Remove</string>
+    <string name="composer_cancel">Cancel</string>
+    <!-- The dialog that picks when a scheduled message is sent: a date, then a time. -->
+    <string name="composer_schedule_next">Next</string>
+    <string name="composer_schedule_back">Back</string>
+    <string name="composer_schedule_confirm">Schedule</string>
+    <string name="composer_schedule_past">Choose a time in the future</string>
+    <string name="composer_schedule_repeat">Repeat</string>
+    <string name="composer_schedule_repeat_never">Never</string>
+    <!-- A snackbar after scheduling: %1$s is the date and time it will be sent, "Oct 19, 9:41 AM". -->
+    <string name="composer_scheduled">Message scheduled for %1$s</string>
+    <!-- The bar above the text field while replying: its close button. -->
+    <string name="composer_reply_cancel">Cancel reply</string>
+    <!-- The bar above the text field while editing a message: its title and close button. -->
+    <string name="composer_edit_title">Editing</string>
+    <string name="composer_edit_cancel">Cancel editing</string>
+    <!-- The button that saves an edited message, in place of the send button. -->
+    <string name="composer_edit_save">Save changes</string>
+    <!-- What tapping the reply or edit bar does, for screen readers: scroll to its message. -->
+    <string name="composer_bar_show">Show message</string>
+
+    <!-- Send-as (FR-C5): the composer's avatar of who new messages go out as, for screen readers. -->
+    <string name="send_as_button">Send as %1$s</string>
+    <string name="send_as_title">Send messages as</string>
+    <string name="send_as_account">Your account</string>
+    <string name="send_as_channel">Channel</string>
+    <string name="send_as_anonymous">Anonymous admin</string>
+    <string name="send_as_group">Group</string>
+    <!-- A sender only Telegram Premium users can choose. Informational only, never an offer. -->
+    <string name="send_as_needs_premium">Needs Telegram Premium</string>
+
+    <!-- Bots (REQUIREMENTS.md FR-C5): commands, the menu button, Start and the empty chat. -->
+    <string name="bot_commands_button">Bot commands</string>
+    <string name="bot_mini_app_button">%1$s, Mini App</string>
+    <string name="bot_mini_apps_unsupported">bunnyGram can\'t open Mini Apps yet</string>
+    <string name="bot_commands_title">Commands</string>
+    <string name="bot_commands_search">Search commands</string>
+    <string name="bot_commands_none_found">No commands found</string>
+    <string name="bot_command_insert">Insert %1$s</string>
+    <plurals name="bot_command_suggestions">
+        <item quantity="one">%d command</item>
+        <item quantity="other">%d commands</item>
+    </plurals>
+    <string name="composer_insert_snippet">Insert snippet</string>
+    <string name="snippets_sheet_title">Snippets</string>
+    <plurals name="snippet_suggestions">
+        <item quantity="one">%d snippet</item>
+        <item quantity="other">%d snippets</item>
+    </plurals>
+    <string name="bot_start">Start</string>
+    <!-- Inline bots ("@gif cats"): results above the composer. -->
+    <string name="inline_result_send">Send</string>
+    <string name="inline_result_article">Article</string>
+    <string name="inline_result_venue">Place</string>
+    <string name="inline_results_empty">No results</string>
+    <string name="inline_results_failed">Results didn\'t load</string>
+    <string name="inline_results_retry">Try again</string>
+    <plurals name="inline_results_title">
+        <item quantity="one">%1$s, %2$d result</item>
+        <item quantity="other">%1$s, %2$d results</item>
+    </plurals>
+    <string name="inline_games_unsupported">bunnyGram can\'t play games yet</string>
+    <string name="inline_location_title">Share your location with %1$s?</string>
+    <string name="inline_location_body">%1$s asks where you are to show results nearby. Your location goes to this bot with what you type to it, and to no one else. bunnyGram asks again after it restarts.</string>
+    <string name="inline_location_share">Share location</string>
+    <string name="bot_intro_title">What can this bot do?</string>
+
+    <!-- The emoji and sticker panel, which takes the keyboard's place below the composer -->
+    <!-- The button at the start of the text field that opens the panel, for screen readers. -->
+    <string name="panel_open">Emoji and stickers</string>
+    <!-- The same button while the panel shows: it brings the keyboard back. -->
+    <string name="panel_keyboard">Show keyboard</string>
+    <!-- The panel's tabs. -->
+    <string name="panel_tab_emoji">Emoji</string>
+    <string name="panel_tab_stickers">Stickers</string>
+    <string name="panel_tab_gifs">GIFs</string>
+    <string name="panel_gifs_search">Search GIFs</string>
+    <!-- Above the GIFs while the message field holds text, which a GIF tapped below takes as its caption. -->
+    <string name="chat_gif_caption_note">Your text goes with the GIF as its caption</string>
+    <!-- The caption's place, "Below" and "Above" the GIF, for screen readers. -->
+    <string name="chat_gif_caption_below_description">Caption below the GIF</string>
+    <string name="chat_gif_caption_above_description">Caption above the GIF</string>
+    <string name="chat_gif_caption_below">Below</string>
+    <string name="chat_gif_caption_above">Above</string>
+    <string name="panel_gifs_clear">Clear search</string>
+    <string name="panel_gifs_empty_title">No saved GIFs</string>
+    <string name="panel_gifs_empty_body">GIFs you send show here. Search above to find one.</string>
+    <string name="panel_gifs_no_results">No GIFs found</string>
+    <string name="panel_gifs_error_title">Couldn’t load GIFs</string>
+    <string name="panel_gifs_retry">Try again</string>
+    <string name="panel_gifs_send">Send</string>
+    <string name="panel_gifs_remove">Remove from saved GIFs</string>
+    <!-- The panel's backspace key, which deletes the character before the cursor. -->
+    <string name="panel_backspace">Delete</string>
+    <!-- The emoji the user picked last, first in the emoji tab. -->
+    <string name="panel_emoji_recent">Recent</string>
+    <!-- Unicode's emoji groups, as section titles and for screen readers on the category buttons. -->
+    <string name="panel_emoji_smileys">Smileys and emotions</string>
+    <string name="panel_emoji_people">People</string>
+    <string name="panel_emoji_animals">Animals and nature</string>
+    <string name="panel_emoji_food">Food and drink</string>
+    <string name="panel_emoji_travel">Travel and places</string>
+    <string name="panel_emoji_activities">Activities</string>
+    <string name="panel_emoji_objects">Objects</string>
+    <string name="panel_emoji_symbols">Symbols</string>
+    <string name="panel_emoji_flags">Flags</string>
+    <!-- Sticker sections: the user's favorite stickers, and those they sent last. -->
+    <string name="panel_stickers_favorites">Favorites</string>
+    <string name="panel_stickers_recent">Recently used</string>
+    <!-- The stickers tab when the account has no stickers at all. -->
+    <string name="panel_stickers_empty_title">No stickers yet</string>
+    <string name="panel_stickers_empty_body">Sticker sets you add in Telegram show here.</string>
+    <!-- The stickers tab when they could not be loaded. -->
+    <string name="panel_stickers_error_title">Couldn\'t load stickers</string>
+    <string name="panel_stickers_retry">Try again</string>
+    <!-- What tapping a sticker does, for screen readers. -->
+    <string name="panel_sticker_send">Send</string>
+    <!-- Voice messages (the composer's microphone, in the send button's place while the field is empty) -->
+    <!-- The microphone, for screen readers, which record without holding it. -->
+    <string name="voice_record">Record voice message</string>
+    <!-- What activating the microphone does, for screen readers. -->
+    <string name="voice_record_action">Record</string>
+    <!-- While holding the microphone: slide toward the start to throw the recording away. -->
+    <string name="voice_slide_to_cancel">Slide to cancel</string>
+    <!-- The lock beside it, for screen readers: slide up to record hands-free. -->
+    <string name="voice_slide_to_lock">Slide up to keep recording</string>
+    <!-- The buttons of a recording that goes on hands-free. -->
+    <string name="voice_send">Send voice message</string>
+    <string name="voice_delete">Delete recording</string>
+    <!-- For screen readers, announced as it changes: what the recording bar's dot shows while a voice message records. -->
+    <string name="voice_state_recording">Recording</string>
+    <string name="voice_state_paused">Paused</string>
+    <string name="voice_pause">Pause recording</string>
+    <string name="voice_resume">Resume recording</string>
+    <!-- A paused voice recording's trim, for screen readers: the part that will be sent, %1$s to %2$s, of all of it (%3$s); times as "0:07". -->
+    <string name="voice_trim_description">Trim: keeps %1$s to %2$s of %3$s</string>
+    <string name="voice_trim_start_later">Start one second later</string>
+    <string name="voice_trim_start_earlier">Start one second earlier</string>
+    <string name="voice_trim_end_earlier">End one second earlier</string>
+    <string name="voice_trim_end_later">End one second later</string>
+    <!-- Voice message transcription (docs/DESIGN_SYSTEM.md §6, board 28): the bubble's button, for screen readers. -->
+    <string name="transcription_transcribe">Transcribe voice message</string>
+    <string name="transcription_transcribe_video">Transcribe video message</string>
+    <!-- The button and the text button that hide a transcript. -->
+    <string name="transcription_hide">Hide text</string>
+    <!-- Under a voice message while Android's recognizer, on the phone, makes its text. -->
+    <string name="transcription_transcribing">Transcribing on this phone…</string>
+    <!-- Under the first transcript made on the phone: where it was made. -->
+    <string name="transcription_on_this_phone">On this phone</string>
+    <!-- Under a transcript made by "Transcribe voice messages automatically". -->
+    <string name="transcription_automatic">Transcribed automatically</string>
+    <!-- Under a long transcript cut after a few lines. -->
+    <string name="transcription_show_more">Show more</string>
+    <!-- In place of a transcript where the recognizer heard no words. -->
+    <string name="transcription_no_words">No words heard</string>
+    <!-- Where no speech language for the message is ready on the phone, above a link to Android's settings. -->
+    <string name="transcription_unavailable">Not available on this device.</string>
+    <string name="transcription_language_settings">Android language settings</string>
+    <string name="transcription_failed">Couldn’t transcribe this message.</string>
+    <string name="transcription_try_again">Try again</string>
+    <!-- What screen readers hear of a transcript, after the voice message: "Text, transcribed on this phone: …". -->
+    <string name="transcription_a11y_text">Text, transcribed on this phone: %1$s</string>
+    <!-- Snackbar at a tap on Transcribe without the microphone permission, with an action that asks for it. -->
+    <string name="transcription_permission_rationale">Android lets apps use its speech recognition only with the microphone permission. bunnyGram records nothing for it.</string>
+    <string name="transcription_permission_allow">Allow</string>
+    <!-- Snackbar after the microphone permission was refused, with an action that opens the app's settings. -->
+    <string name="transcription_permission_denied">Allow the microphone in Settings to transcribe voice messages</string>
+    <string name="transcription_permission_settings">Settings</string>
+    <!-- Snackbar where the phone has no page for its speech languages. -->
+    <string name="transcription_no_settings">This phone has no page for speech languages</string>
+    <!-- Snackbar before the system asks for the microphone, with an action that asks. -->
+    <string name="voice_permission_rationale">Voice messages need access to your microphone</string>
+    <string name="voice_permission_allow">Allow</string>
+    <!-- Snackbar after the microphone permission was refused, with an action that opens the app's settings. -->
+    <string name="voice_permission_denied">Allow the microphone in Settings to record voice messages</string>
+    <string name="voice_permission_settings">Settings</string>
+    <!-- Snackbar after a tap on the microphone, or a recording too short to send. -->
+    <string name="voice_hold_to_record">Hold to record, release to send</string>
+    <!-- Snackbar when the microphone cannot be used, or the recording cannot be finished. -->
+    <string name="voice_recording_failed">Couldn\'t record. Another app may be using the microphone.</string>
+
+    <!-- Attach menu (the composer's attach button) -->
+    <string name="attach">Attach</string>
+    <string name="attach_gallery">Gallery</string>
+    <string name="attach_camera">Camera</string>
+    <string name="attach_file">File</string>
+    <string name="attach_location">Location</string>
+    <string name="attach_contact">Contact</string>
+    <string name="attach_poll">Poll</string>
+    <!-- The button of the attach menu that shows the options that do not fit. -->
+    <string name="attach_more">More options</string>
+    <!-- Snackbars when no app on the device opens for an attach option. -->
+    <string name="attach_no_camera_app">No camera app found</string>
+    <string name="attach_no_picker_app">No app found to pick that</string>
+    <!-- The title of the preview of picked items before they are sent. -->
+    <plurals name="attach_preview_photos">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+    <plurals name="attach_preview_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <!-- Photos and videos together, or items still being prepared. -->
+    <plurals name="attach_preview_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="attach_preview_files">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <!-- The hint in the empty caption field of the preview. -->
+    <string name="attach_original">Send without compression</string>
+    <string name="attach_original_summary">As files, at their full size and quality. Location and camera details are removed.</string>
+    <string name="attach_caption">Add a caption</string>
+    <!-- Screen readers: an item of the preview. %1$d is its place, %2$d how many there are. -->
+    <string name="attach_item_photo">Photo %1$d of %2$d</string>
+    <!-- %3$s is the video's length, "0:42". -->
+    <string name="attach_item_video">Video %1$d of %2$d, %3$s</string>
+    <string name="attach_item_preparing">Preparing item %1$d of %2$d</string>
+    <!-- A file among photos and videos: %1$s is its name. -->
+    <string name="attach_item_file">File %1$s</string>
+    <!-- The remove button of an item of the preview: %1$s is the item, "Photo 2 of 3" or a file's name. -->
+    <string name="attach_remove">Remove %1$s</string>
+    <!-- The button over a photo, video or file being sent that stops sending it. -->
+    <string name="attach_cancel_upload">Cancel upload</string>
+
+    <!-- The sheet that sends the device's location (the attach menu's "Location") -->
+    <string name="location_title">Send location</string>
+    <!-- Before Android asks for the location permission. -->
+    <string name="location_permission_body">bunnyGram uses your location only to send it in this chat, and only while this sheet is open.</string>
+    <string name="location_permission_continue">Continue</string>
+    <!-- After the user refused the permission for good: it can only be allowed in the system settings. -->
+    <string name="location_permission_denied_body">To send your location, allow bunnyGram to use it in the app\'s settings.</string>
+    <string name="location_permission_settings">Open settings</string>
+    <string name="location_not_now">Not now</string>
+    <string name="location_searching">Finding your location…</string>
+    <!-- Under a location found while a more accurate one is still being looked for. -->
+    <string name="location_refining">Improving accuracy…</string>
+    <!-- %1$s is a distance with its unit, "12 m" or "1.5 km". -->
+    <string name="location_accuracy">Accurate to %1$s</string>
+    <!-- For screen readers, the location found: %1$s its coordinates in words, %2$s its accuracy (location_accuracy). -->
+    <string name="location_found_description">%1$s. %2$s</string>
+    <!-- The user allowed only an approximate location (Android 12 and later), which is what is sent. -->
+    <string name="location_approximate">Approximate location</string>
+    <string name="location_use_precise">Use precise location</string>
+    <string name="location_open_in_maps">Open in maps</string>
+    <string name="location_not_found_title">Your location wasn\'t found</string>
+    <string name="location_not_found_body">Make sure location is on, or move closer to a window, then try again.</string>
+    <string name="location_try_again">Try again</string>
+    <!-- Coordinates: %1$s is the angle in degrees without its sign, "48.85837". -->
+    <string name="location_north">%1$s° N</string>
+    <string name="location_south">%1$s° S</string>
+    <string name="location_east">%1$s° E</string>
+    <string name="location_west">%1$s° W</string>
+    <!-- %1$s is the latitude, %2$s the longitude, as above. -->
+    <string name="location_coordinates">%1$s, %2$s</string>
+    <!-- Screen readers: the coordinates. %1$s and %2$s are the angles in degrees without their signs. -->
+    <string name="location_north_spoken">%1$s degrees north</string>
+    <string name="location_south_spoken">%1$s degrees south</string>
+    <string name="location_east_spoken">%1$s degrees east</string>
+    <string name="location_west_spoken">%1$s degrees west</string>
+    <!-- Snackbar when the device's location is off, with an action that opens the location settings. -->
+    <string name="location_off">Location is turned off</string>
+    <string name="location_off_settings">Settings</string>
+
+    <!-- The form of a new poll -->
+    <string name="poll_title">New poll</string>
+    <string name="poll_question">Question</string>
+    <string name="poll_options">Options</string>
+    <!-- An answer option's field: %1$d is its number. -->
+    <string name="poll_option">Option %1$d</string>
+    <string name="poll_option_repeated">This option is already there</string>
+    <string name="poll_add_option">Add an option</string>
+    <string name="poll_remove_option">Remove option %1$d</string>
+    <!-- Screen readers: the radio button that marks option %1$d as the quiz's correct answer. -->
+    <string name="poll_correct_option">Option %1$d is the correct answer</string>
+    <string name="poll_choose_correct">Choose the correct answers</string>
+    <string name="poll_settings">Settings</string>
+    <string name="poll_anonymous">Anonymous voting</string>
+    <string name="poll_anonymous_channel">Polls in channels are always anonymous</string>
+    <string name="poll_multiple">Multiple answers</string>
+    <string name="poll_quiz">Quiz mode</string>
+    <string name="poll_quiz_note">Some answers are correct, and votes can\'t be changed</string>
+
+    <!-- Message actions (the sheet a long press opens) -->
+    <!-- What a long press on a message does, for screen readers; also their action that opens the sheet. -->
+    <string name="message_actions">Message actions</string>
+    <!-- The dimmed background behind a long-pressed message and its menu, for screen readers: tapping it closes them. -->
+    <string name="message_actions_close">Close message actions</string>
+    <!-- Sends a message that failed to send again. -->
+    <string name="message_action_resend">Send again</string>
+    <string name="message_action_reply">Reply</string>
+    <string name="message_action_copy">Copy text</string>
+    <string name="message_action_listen">Listen</string>
+    <!-- Opens the forward sheet, to send the message on to other chats. -->
+    <string name="message_action_forward">Forward</string>
+    <!-- The share button beside a channel post, and its screen readers' action; the actions sheet keeps "Forward". -->
+    <string name="message_share">Share</string>
+    <string name="message_action_bookmark">Bookmark</string>
+    <!-- Message reminders, kept on this phone (the owner's board 29). -->
+    <string name="message_action_remind">Remind me</string>
+    <string name="reminder_title">Remind me</string>
+    <string name="reminder_when">When</string>
+    <string name="reminder_in_one_hour">In 1 hour</string>
+    <string name="reminder_this_evening">This evening</string>
+    <string name="reminder_tomorrow_morning">Tomorrow morning</string>
+    <string name="reminder_next_week">Next week</string>
+    <!-- The reminder sheet's "Next week" with when it rings: its weekday and time, e.g. "Next week · Mon, 9:00 AM". -->
+    <string name="reminder_next_week_at">Next week · %1$s</string>
+    <string name="reminder_pick">Pick a date and time</string>
+    <string name="reminder_note">Note (optional)</string>
+    <string name="reminder_on_this_phone">Stays on this phone. Not sent to Telegram.</string>
+    <string name="reminder_cancel">Cancel</string>
+    <string name="reminder_set">Set reminder</string>
+    <string name="reminder_delete">Delete reminder</string>
+    <string name="reminder_set_for">Reminder set for %1$s</string>
+    <string name="reminder_undo">Undo</string>
+    <string name="reminder_deleted">Reminder deleted</string>
+    <!-- A message's reminder as screen readers hear it in the bubble: "Reminder Sun, 9:00 AM". -->
+    <string name="chat_bubble_reminder">Reminder %1$s</string>
+    <!-- The reminder chip in a bubble's meta, for screen readers: it opens the reminder to change or delete it. -->
+    <string name="reminder_chip_open">Change reminder</string>
+    <!-- The drop zone over the conversation while files are dragged from another app (board 35a): %1$s is the chat. -->
+    <string name="drop_title">Drop to send to %1$s</string>
+    <string name="drop_media">Photos and videos. You can add a caption before sending.</string>
+    <string name="drop_files">Files. You can add a caption before sending.</string>
+    <!-- The bookmark sheet (docs/DESIGN_SYSTEM.md §6 "Bookmarks"), kept on this phone. -->
+    <string name="bookmark_title">Bookmark</string>
+    <string name="bookmark_tags">Tags</string>
+    <string name="bookmark_new_tag">New tag</string>
+    <string name="bookmark_tag_name">Tag name</string>
+    <string name="bookmark_add_tag">Add</string>
+    <string name="bookmark_note">Note (optional)</string>
+    <string name="bookmark_on_this_phone">Bookmarks stay on this phone and are never sent to Telegram. Telegram\'s own Saved Messages tags are separate and need Telegram Premium.</string>
+    <string name="bookmark_cancel">Cancel</string>
+    <string name="bookmark_save">Save</string>
+    <string name="bookmark_remove">Remove bookmark</string>
+    <string name="bookmark_saved">Bookmarked</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+    <!-- The Bookmarks page (docs/DESIGN_SYSTEM.md §6 "Bookmarks"). -->
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmarks_back">Back</string>
+    <string name="bookmarks_all">All</string>
+    <!-- Under the Bookmarks page's title. %d: how many messages are bookmarked -->
+    <plurals name="bookmarks_saved">
+        <item quantity="one">%d saved on this phone</item>
+        <item quantity="other">%d saved on this phone</item>
+    </plurals>
+    <string name="bookmarks_open_in_chat">Open in chat</string>
+    <string name="bookmarks_undo">Undo</string>
+    <string name="bookmarks_empty_title">Nothing bookmarked yet</string>
+    <string name="bookmarks_empty_body">Long-press a message and choose Bookmark to keep it here with tags and a note. Bookmarks stay on this phone.</string>
+    <!-- Saved Messages' card to the Bookmarks page: "Bookmarks · 27". -->
+    <plurals name="saved_bookmarks_card">
+        <item quantity="one">Bookmarks · %d</item>
+        <item quantity="other">Bookmarks · %d</item>
+    </plurals>
+    <string name="saved_bookmarks_on_this_phone">From all your chats, kept on this phone</string>
+    <!-- Editing the bookmarks' tags (docs/DESIGN_SYSTEM.md §6 "Bookmarks", board 34c). -->
+    <string name="bookmarks_edit_tags">Edit tags</string>
+    <string name="bookmarks_search">Search bookmarks</string>
+    <string name="bookmarks_no_matches">No bookmarks found</string>
+    <string name="bookmark_tags_title">Edit tags</string>
+    <string name="bookmark_tags_footer">Tags show in this order when you bookmark a message and on the Bookmarks page. They stay on this phone.</string>
+    <plurals name="bookmark_tag_count">
+        <item quantity="one">%d bookmark</item>
+        <item quantity="other">%d bookmarks</item>
+    </plurals>
+    <!-- %1$s is the tag's name. -->
+    <string name="bookmark_tag_rename">Rename %1$s</string>
+    <!-- %1$s is the tag's name. -->
+    <string name="bookmark_tag_delete">Delete %1$s</string>
+    <string name="bookmark_tag_move_up">Move up</string>
+    <string name="bookmark_tag_move_down">Move down</string>
+    <string-array name="bookmark_tag_colors">
+        <item>Color: Red</item>
+        <item>Color: Orange</item>
+        <item>Color: Violet</item>
+        <item>Color: Green</item>
+        <item>Color: Teal</item>
+        <item>Color: Blue</item>
+        <item>Color: Pink</item>
+        <item>Color: Gold</item>
+    </string-array>
+    <!-- The question before deleting a tag: %1$s is its name. -->
+    <string name="bookmark_tag_delete_title">Delete “%1$s”?</string>
+    <!-- What deleting a tag does to the bookmarks that have other tags too. -->
+    <plurals name="bookmark_tag_delete_others">
+        <item quantity="one">%d bookmark keeps its other tags.</item>
+        <item quantity="other">%d bookmarks keep their other tags.</item>
+    </plurals>
+    <!-- What deleting a tag does to the bookmarks that have only it. -->
+    <plurals name="bookmark_tag_delete_alone">
+        <item quantity="one">%d bookmark with only this tag will have no tag.</item>
+        <item quantity="other">%d bookmarks with only this tag will have no tag.</item>
+    </plurals>
+    <string name="bookmark_tag_delete_kept">No bookmark is removed.</string>
+    <string name="bookmark_tag_delete_unused">No bookmark has this tag.</string>
+    <string name="bookmark_tag_delete_confirm">Delete tag</string>
+    <!-- %1$s is the tag's name. -->
+    <string name="bookmark_tag_deleted">“%1$s” deleted</string>
+    <string name="bookmark_tags_empty_title">No tags yet</string>
+    <string name="bookmark_tags_empty_body">Tags sort your bookmarks. Add one here, or when you bookmark a message.</string>
+    <string name="message_action_edit">Edit</string>
+    <string name="message_action_pin">Pin</string>
+    <!-- Pins a message of a private chat for the user alone; the other person does not see it pinned. -->
+    <string name="message_action_pin_for_self">Pin only for me</string>
+    <string name="message_action_unpin">Unpin</string>
+    <string name="message_action_delete">Delete</string>
+    <!-- Screen readers: what a quick reaction or a reaction under a message does; %1$s is the emoji. -->
+    <string name="message_reaction_add">React with %1$s</string>
+    <string name="message_reaction_remove">Remove reaction %1$s</string>
+    <!-- Screen readers: how often a reaction on the message was added, after what tapping it does. -->
+    <plurals name="message_reaction_count">
+        <item quantity="one">%1$s, %2$d reaction</item>
+        <item quantity="other">%1$s, %2$d reactions</item>
+    </plurals>
+    <!-- The button at the end of the quick reactions that opens every reaction (the reactions picker). -->
+    <string name="message_reactions_more">More reactions</string>
+    <!-- Screen readers: opens every reaction of a message, as its "+N" badge does. -->
+    <string name="message_reactions_all">All reactions</string>
+    <!-- The title of the reactions picker in the message actions sheet. -->
+    <string name="reaction_picker_title">Reactions</string>
+    <!-- The reactions picker's back button: back to the quick reactions and the message actions. -->
+    <string name="reaction_picker_back">Back to message actions</string>
+    <!-- Reactions picker sections: the reactions already on the message, those most used in the chat, those the user
+         used recently, and those most used on Telegram. -->
+    <string name="reaction_picker_on_message">On this message</string>
+    <string name="reaction_picker_top">Frequently used</string>
+    <string name="reaction_picker_recent">Recently used</string>
+    <string name="reaction_picker_popular">Popular</string>
+    <!-- The label of a copied message text on the clipboard. -->
+    <string name="message_copy_label">Message text</string>
+    <!-- A snackbar after copying a message's text, before Android 13, which confirms copies itself. -->
+    <string name="message_copied">Text copied</string>
+    <!-- A snackbar when an action is no longer allowed for a message, e.g. the time to edit it ran out. -->
+    <string name="message_action_unavailable">That isn\'t possible for this message any more</string>
+    <!-- The confirmation before a message is deleted. -->
+    <string name="message_delete_title">Delete message?</string>
+    <!-- The same for the photos and videos of an album, deleted together: %d is how many. -->
+    <plurals name="message_delete_title_many">
+        <item quantity="one">Delete %d message?</item>
+        <item quantity="other">Delete %d messages?</item>
+    </plurals>
+    <string name="message_delete_for_me_body">This deletes it only for you.</string>
+    <string name="message_delete_for_everyone_body">This deletes it for everyone in this chat.</string>
+    <!-- When the user may also delete it for the others, with the check box below. -->
+    <string name="message_delete_choice_body">This deletes it for you.</string>
+    <!-- The check box in a private chat: %1$s is the other person's name. -->
+    <string name="message_delete_also_for">Also delete for %1$s</string>
+    <!-- The check box in a group. -->
+    <string name="message_delete_for_everyone">Delete for everyone</string>
+    <string name="message_delete_confirm">Delete</string>
+    <string name="message_delete_cancel">Cancel</string>
+
+    <!-- The forward sheet: the chats a message can be forwarded to -->
+    <!-- Its title when one message (or an album as one) is forwarded. -->
+    <string name="forward_title">Forward to</string>
+    <!-- Its title for several messages: %d is how many. -->
+    <plurals name="forward_title_many">
+        <item quantity="one">Forward %d message to</item>
+        <item quantity="other">Forward %d messages to</item>
+    </plurals>
+    <!-- Below the title once chats are picked: %d is how many. -->
+    <plurals name="forward_selected">
+        <item quantity="one">%d chat selected</item>
+        <item quantity="other">%d chats selected</item>
+    </plurals>
+    <string name="forward_search">Search chats</string>
+    <string name="forward_search_clear">Clear search</string>
+    <!-- When the user can send messages in none of their chats. -->
+    <string name="forward_no_chats">No chats to forward to</string>
+    <!-- When the search finds no chat the messages can go to. -->
+    <string name="forward_nothing_found">No chats found</string>
+    <!-- The switch that sends copies, without "Forwarded from". -->
+    <string name="forward_hide_sender">Hide sender\'s name</string>
+    <!-- The switch that leaves the captions of photos, videos and files out. -->
+    <string name="forward_hide_captions">Hide captions</string>
+    <!-- The field for a message sent before the forwarded ones. -->
+    <string name="forward_comment">Add a comment</string>
+    <string name="forward_send">Send</string>
+    <!-- Screen readers: the send button, with %d the number of chats picked. -->
+    <plurals name="forward_send_description">
+        <item quantity="one">Send to %d chat</item>
+        <item quantity="other">Send to %d chats</item>
+    </plurals>
+    <!-- Snackbars after forwarding: to %d chats, to the one chat named %1$s, and the action that opens it. -->
+    <plurals name="forward_done">
+        <item quantity="one">Forwarded to %d chat</item>
+        <item quantity="other">Forwarded to %d chats</item>
+    </plurals>
+    <string name="forward_done_to">Forwarded to %1$s</string>
+    <string name="forward_open_chat">Open</string>
+    <!-- A snackbar when forwarding to some of the chats failed: %1$d is how many, %2$s says why. -->
+    <plurals name="forward_failed_some">
+        <item quantity="one">Not forwarded to %1$d chat. %2$s</item>
+        <item quantity="other">Not forwarded to %1$d chats. %2$s</item>
+    </plurals>
+
+    <!-- The share sheet: the chats what another app shared (or a t.me/share link) can go to -->
+    <string name="share_title">Send to</string>
+    <!-- Below the title, what is shared: %d photos and videos, or %d files. -->
+    <plurals name="share_media">
+        <item quantity="one">%d photo or video</item>
+        <item quantity="other">%d photos and videos</item>
+    </plurals>
+    <plurals name="share_files">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <!-- Screen readers: the shared text shown below the title, %1$s. -->
+    <!-- What the share sheet sends when the stories viewer shares a story. -->
+    <string name="share_story">1 story</string>
+    <!-- The share sheet opened by the Quick compose widget's "Voice" (board 33): a tap on a chat opens it recording. -->
+    <string name="share_voice_title">Record a voice message</string>
+    <string name="share_voice_hint">Tap a chat to start recording in it</string>
+    <string name="share_text_description">Shared text: %1$s</string>
+    <!-- When the user can send messages in none of their chats. -->
+    <string name="share_no_chats">No chats to send to</string>
+    <!-- With one chat picked: opens it with the shared text or files in its composer, where the user sends them. -->
+    <string name="share_open_chat">Open chat</string>
+    <!-- Below the button with one chat picked. -->
+    <string name="share_open_chat_hint">You can check it and add to it before you send it</string>
+    <!-- The field for a message sent before the shared one to several chats. -->
+    <string name="share_comment">Add a comment</string>
+    <string name="share_send">Send</string>
+    <!-- Snackbars after sending to several chats: to %d chats; or, when some refused, %1$d of %2$d and %3$s why. -->
+    <plurals name="share_done">
+        <item quantity="one">Sent to %d chat</item>
+        <item quantity="other">Sent to %d chats</item>
+    </plurals>
+    <plurals name="share_failed_some">
+        <item quantity="one">Not sent to %1$d of %2$d chats. %3$s</item>
+        <item quantity="other">Not sent to %1$d of %2$d chats. %3$s</item>
+    </plurals>
+    <!-- The conversation's call button (REQUIREMENTS.md FR-V1). -->
+    <string name="chat_call">Call</string>
+    <!-- What tapping a call's service message does, for screen readers. -->
+    <string name="chat_call_back">Call back</string>
+    <!-- A group message collapsed for a muted word (REQUIREMENTS.md FR-X21); %1$s: its sender's name -->
+    <string name="chat_muted_message">Message from %1$s · muted word · Tap to show</string>
+    <!-- What tapping a collapsed message does, read by screen readers -->
+    <string name="chat_muted_show">Show message</string>
+    <string name="chat_join_group_call">Join</string>
+
+    <!-- Bots' buttons under messages (docs/DESIGN_SYSTEM.md §6 "Bot buttons"). %1$s is the button's text. -->
+    <string name="bot_button_link_action">%1$s, opens a link</string>
+    <string name="bot_button_inline_action">%1$s, starts an inline query</string>
+    <plurals name="bot_buttons_count">
+        <item quantity="one">%d button</item>
+        <item quantity="other">%d buttons</item>
+    </plurals>
+    <string name="bot_unsupported_mini_app">bunnyGram can\'t open Mini Apps yet</string>
+    <string name="bot_unsupported_game">bunnyGram can\'t open games yet</string>
+    <string name="bot_unsupported_payment">bunnyGram can\'t make payments yet</string>
+    <string name="bot_unsupported_inline_link">bunnyGram can\'t open this button yet</string>
+    <string name="bot_alert_ok">OK</string>
+    <string name="bot_link_title">Open this link?</string>
+    <string name="bot_link_open">Open</string>
+    <string name="bot_dialog_cancel">Cancel</string>
+    <!-- %1$s is the site's domain, e.g. "example.org". -->
+    <string name="bot_login_title">Open %1$s?</string>
+    <!-- %1$s is the bot ("@examplebot"), %2$s the site's domain. -->
+    <string name="bot_login_text">%1$s can log you in to %2$s with your Telegram account: your name, username and photo.</string>
+    <!-- %1$s is the user's own name. -->
+    <string name="bot_login_as">Log in as %1$s</string>
+    <!-- %1$s is the bot ("@examplebot"). -->
+    <string name="bot_login_write">Allow %1$s to send me messages</string>
+    <string name="bot_password_title">Enter your password</string>
+    <!-- %1$s is the bot ("@examplebot"). -->
+    <string name="bot_password_text">%1$s asks for your 2-step verification password to confirm this action.</string>
+    <string name="bot_password_label">Password</string>
+    <string name="bot_password_confirm">Confirm</string>
+    <string name="bot_chats_title">Choose a chat</string>
+    <!-- %1$s is the inline query that goes into the chat's composer, e.g. "@gif cats". -->
+    <string name="bot_chats_query">%1$s goes into the chat you pick. Nothing is sent until you send it.</string>
+    <string name="bot_chats_none">No chats where this bot can be used</string>
+    <!-- Search in the chat (REQUIREMENTS.md §5.9). -->
+    <string name="search_open">Search in chat</string>
+    <string name="search_placeholder">Search</string>
+    <string name="search_close">Close search</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_older">Older result</string>
+    <string name="search_newer">Newer result</string>
+    <!-- %1$d is the result shown (1 for the newest), %2$d how many were found. -->
+    <string name="search_position">%1$d of %2$d</string>
+    <!-- As search_position, where there are more results than counted so far. -->
+    <string name="search_position_more">%1$d of %2$d+</string>
+    <string name="search_no_results">No results</string>
+    <string name="search_searching">Searching…</string>
+    <string name="search_failed">Couldn\'t search</string>
+    <string name="search_retry">Try again</string>
+    <string name="search_by_sender">Search by sender</string>
+    <string name="search_jump_to_date">Jump to date</string>
+    <!-- %1$s is the member whose messages search finds, e.g. "Ada Lovelace". -->
+    <string name="search_sender_chip">Messages from %1$s</string>
+    <!-- The sender chip's close button. -->
+    <string name="search_sender_remove">Search messages from everyone</string>
+    <string name="search_sender_title">Search messages from</string>
+    <string name="search_sender_search">Search members</string>
+    <string name="search_sender_none">No members found</string>
+    <string name="search_sender_error">Couldn\'t load the members</string>
+    <string name="search_sender_owner">Owner</string>
+    <string name="search_sender_admin">Admin</string>
+    <!-- After a channel's name, on its post forwarded to its discussion group. -->
+    <string name="chat_sender_channel">Channel</string>
+    <string name="search_date_title">Jump to date</string>
+    <string name="search_date_go">Go</string>
+    <string name="search_date_cancel">Cancel</string>
+    <string name="search_no_messages_for_day">No messages on this day or before it</string>
+    <!-- Screen readers hear this in the description of the message the search shows. -->
+    <string name="chat_bubble_search_match">matches your search</string>
+    <string name="chat_bubble_keyword_match">has a word of your keyword alerts</string>
+    <string name="bot_unsupported_managed_bot">bunnyGram can\'t create bots yet</string>
+    <string name="bot_keyboard_show">Show bot keyboard</string>
+    <string name="bot_keyboard_hide">Show keyboard</string>
+    <string name="bot_keyboard_pane">Bot keyboard</string>
+    <!-- %1$s is the bot, e.g. "@shop_bot". -->
+    <string name="bot_phone_title">Share your phone number with %1$s?</string>
+    <!-- %1$s is the bot, %2$s the user's own phone number, e.g. "+44 7911 123456". -->
+    <string name="bot_phone_text">%1$s will get your phone number, %2$s, and your name as a contact in this chat.</string>
+    <string name="bot_phone_share">Share</string>
+    <plurals name="bot_share_users_title">
+        <item quantity="one">Choose a person</item>
+        <item quantity="other">Choose up to %1$d people</item>
+    </plurals>
+    <string name="bot_share_group_title">Choose a group</string>
+    <string name="bot_share_channel_title">Choose a channel</string>
+    <!-- %1$s is the bot, e.g. "@shop_bot". -->
+    <string name="bot_share_users_note">%1$s gets the people you choose, with their names, usernames and photos as far as they show them.</string>
+    <!-- %1$s is the bot. -->
+    <string name="bot_share_chat_note">%1$s gets the chat you choose, with its title, username and photo.</string>
+    <string name="bot_share_rights_note">Only chats where you\'re an admin are shown. Telegram checks the admin rights the bot asks for when you share.</string>
+    <!-- %1$s is the bot. -->
+    <string name="bot_share_bot_admin_note">If %1$s isn\'t an admin there, sharing makes it one, with the rights it asks for.</string>
+    <!-- %1$s is the bot. -->
+    <string name="bot_share_bot_member_note">If %1$s isn\'t in the chat, sharing adds it.</string>
+    <string name="bot_share_no_users">No one here matches what the bot asks for</string>
+    <string name="bot_share_no_chats">None of your chats matches what the bot asks for</string>
+    <string name="bot_share">Share</string>
+    <string name="poll_quiz_required">The bot asks for a quiz</string>
+    <string name="poll_regular_required">The bot asks for a poll without a correct answer</string>
+
+    <!-- Scheduled messages (ScheduledMessagesBar, ScheduledMessagesScreen) -->
+    <!-- The bar over the conversation: how many messages the user scheduled in the chat. -->
+    <plurals name="scheduled_bar_count">
+        <item quantity="one">%d scheduled message</item>
+        <item quantity="other">%d scheduled messages</item>
+    </plurals>
+    <!-- Under the bar's count: when the first scheduled message goes out; %1$s is the day and time ("Today, 9:41 AM"). -->
+    <string name="scheduled_bar_next">Next: %1$s</string>
+    <!-- What tapping the bar does, spoken by screen readers ("double-tap to show scheduled messages"). -->
+    <string name="scheduled_bar_open_label">show scheduled messages</string>
+    <string name="scheduled_title">Scheduled messages</string>
+    <string name="scheduled_back">Back</string>
+    <string name="scheduled_empty_title">No scheduled messages</string>
+    <string name="scheduled_empty_body">Messages you schedule in this chat show here until they are sent. To schedule one, hold the send button.</string>
+    <string name="scheduled_error_title">Couldn\'t load scheduled messages</string>
+    <string name="scheduled_retry">Try again</string>
+    <!-- The date separator above the messages sent once the other user comes online: %1$s is their name. -->
+    <string name="scheduled_when_user_online">When %1$s is online</string>
+    <!-- The same without the other user's name. -->
+    <string name="scheduled_when_online">When online</string>
+    <!-- In a scheduled message's meta, in place of its time: it goes out once the other user comes online. -->
+    <string name="scheduled_meta_when_online">When online</string>
+    <!-- When a scheduled message goes out, at the top of its actions and for screen readers: %1$s is the date and time ("Oct 30, 9:41 AM"). -->
+    <string name="scheduled_sends_at">Sends %1$s</string>
+    <!-- The same for a message that goes out once the other user comes online: %1$s is their name. -->
+    <string name="scheduled_sends_when_user_online">Sends when %1$s is online</string>
+    <string name="scheduled_sends_when_online">Sends when the other person is online</string>
+    <!-- A day and a time: %1$s is the day ("Today", "Friday, October 30"), %2$s the time ("9:41 AM"). -->
+    <string name="scheduled_day_time">%1$s, %2$s</string>
+    <!-- How often a scheduled message repeats, in its meta and its actions. -->
+    <string name="scheduled_repeat_daily">Daily</string>
+    <string name="scheduled_repeat_weekly">Weekly</string>
+    <string name="scheduled_repeat_two_weeks">Every 2 weeks</string>
+    <string name="scheduled_repeat_monthly">Monthly</string>
+    <string name="scheduled_repeat_three_months">Every 3 months</string>
+    <string name="scheduled_repeat_six_months">Every 6 months</string>
+    <string name="scheduled_repeat_yearly">Yearly</string>
+    <plurals name="scheduled_repeat_days">
+        <item quantity="one">Every %d day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <plurals name="scheduled_repeat_minutes">
+        <item quantity="one">Every %d minute</item>
+        <item quantity="other">Every %d minutes</item>
+    </plurals>
+    <!-- Screen readers: how often a scheduled message repeats, in its description: %1$s is how often ("Daily"). -->
+    <string name="scheduled_bubble_repeats">repeats: %1$s</string>
+    <string name="scheduled_action_send_now">Send now</string>
+    <string name="scheduled_action_reschedule">Reschedule</string>
+    <string name="scheduled_action_edit">Edit</string>
+    <string name="scheduled_action_copy">Copy text</string>
+    <string name="scheduled_action_delete">Delete</string>
+    <string name="scheduled_delete_title">Delete scheduled message?</string>
+    <string name="scheduled_delete_body">It won\'t be sent.</string>
+    <string name="scheduled_delete_confirm">Delete</string>
+    <string name="scheduled_delete_cancel">Cancel</string>
+    <!-- Snackbar after "Send now". -->
+    <string name="scheduled_sent">Message sent</string>
+    <string name="scheduled_deleted">Scheduled message deleted</string>
+    <!-- Snackbar after rescheduling: %1$s is the new date and time ("Oct 30, 9:41 AM"). -->
+    <string name="scheduled_rescheduled">Message rescheduled for %1$s</string>
+    <!-- Snackbar for an action on a message that was sent or deleted meanwhile. -->
+    <string name="scheduled_message_gone">This message was sent or deleted</string>
+    <!-- The experimental look: a button on a member's join message that sends a greeting sticker in reply. -->
+    <string name="chat_wave">Wave</string>
+    <!-- Screen readers: the pane of stickers suggested above the composer for the emoji typed alone. -->
+    <string name="panel_sticker_suggestions">Sticker suggestions</string>
+
+    <!-- The welcome pack a new member of a group sees (the owner's board 6). -->
+    <string name="welcome_pack_label">Welcome message · only you see this</string>
+    <string name="welcome_pack_title">Welcome message</string>
+    <string name="welcome_pack_got_it">Got it</string>
+    <string name="welcome_pack_open">Open the welcome message</string>
+    <!-- The AI text editor of the composer: Telegram's AI fixes, rewrites or translates the message being written. -->
+    <string name="ai_editor_menu">Edit with AI</string>
+    <string name="ai_editor_title">Edit with AI</string>
+    <string name="ai_editor_consent_text">Telegram\'s AI can fix, rewrite or translate what you write. Your text is sent to Telegram\'s AI only when you tap Fix, Rewrite or Translate. Nothing is sent to the chat until you send it yourself.</string>
+    <string name="ai_editor_not_now">Not now</string>
+    <string name="ai_editor_continue">Continue</string>
+    <string name="ai_editor_mode_fix">Fix</string>
+    <string name="ai_editor_mode_rewrite">Rewrite</string>
+    <string name="ai_editor_mode_translate">Translate</string>
+    <string name="ai_editor_action_fix">Fix text</string>
+    <string name="ai_editor_action_rewrite">Rewrite</string>
+    <string name="ai_editor_action_translate">Translate</string>
+    <string name="ai_editor_style">Style</string>
+    <string name="ai_editor_keep_style">Keep its style</string>
+    <!-- A style a user made: %1$s is its title. -->
+    <string name="ai_editor_custom_style">%1$s · custom</string>
+    <string name="ai_editor_no_styles">Telegram hasn\'t sent its styles yet.</string>
+    <string name="ai_editor_language">Translate into</string>
+    <string name="ai_editor_add_emoji">Add emoji</string>
+    <string name="ai_editor_working">Telegram\'s AI is working…</string>
+    <string name="ai_editor_note">Nothing is sent to the chat until you send it. \"Use\" puts the result in the message field.</string>
+    <string name="ai_editor_cancel">Cancel</string>
+    <string name="ai_editor_use">Use</string>
+    <!-- Screen readers: %1$s is the text Telegram's AI gave. -->
+    <string name="ai_editor_result_description">Result: %1$s</string>
+    <plurals name="ai_editor_changes">
+        <item quantity="one">%d change</item>
+        <item quantity="other">%d changes</item>
+    </plurals>
+    <string name="ai_editor_used">Text replaced</string>
+    <string name="ai_editor_undo">Undo</string>
+    <!-- A style of the AI editor that someone shared by a link. -->
+    <string name="ai_style_custom">Custom style</string>
+    <plurals name="ai_style_used_by">
+        <item quantity="one">Custom style · used by %1$s person</item>
+        <item quantity="other">Custom style · used by %1$s people</item>
+    </plurals>
+    <plurals name="ai_style_limit">
+        <item quantity="one">You can add %d custom style. Telegram Premium allows more.</item>
+        <item quantity="other">You can add up to %d custom styles. Telegram Premium allows more.</item>
+    </plurals>
+    <string name="ai_style_before">Before</string>
+    <string name="ai_style_after">After</string>
+    <string name="ai_style_add">Add style</string>
+    <string name="ai_style_remove">Remove style</string>
+    <string name="ai_style_close">Close</string>
+    <string name="ai_style_not_found">Style not found</string>
+    <string name="ai_style_try_again">Try again</string>
+    <!-- The chat action bar: what Telegram suggests about a chat someone new started. %1$s is the other person's first name. -->
+    <string name="action_bar_not_contact_named">%1$s isn\'t in your contacts</string>
+    <string name="action_bar_not_contact">Not in your contacts</string>
+    <string name="action_bar_spam">Someone you don\'t know added you here</string>
+    <string name="action_bar_share_phone_title_named">%1$s can\'t see your phone number</string>
+    <string name="action_bar_share_phone_title">This contact can\'t see your phone number</string>
+    <!-- Who asked to join which group or channel and when: %1$s the person, %2$s the group or channel, %3$s the day. -->
+    <string name="action_bar_join_group_named">%1$s asked to join %2$s on %3$s</string>
+    <string name="action_bar_join_channel_named">%1$s asked to join your channel %2$s on %3$s</string>
+    <string name="action_bar_join_group">Asked to join %1$s on %2$s</string>
+    <string name="action_bar_join_channel">Asked to join your channel %1$s on %2$s</string>
+    <!-- What Telegram tells of the account: %1$s is a month and year ("March 2024"). -->
+    <string name="action_bar_registered">Joined Telegram in %1$s</string>
+    <!-- %1$s is a country or region ("Germany"). -->
+    <string name="action_bar_phone_country">Phone number from %1$s</string>
+    <!-- %1$s is a day ("Oct 3, 2026"). -->
+    <string name="action_bar_name_changed">Changed their name on %1$s</string>
+    <string name="action_bar_photo_changed">Changed their photo on %1$s</string>
+    <string name="action_bar_block">Block</string>
+    <string name="action_bar_report">Report</string>
+    <string name="action_bar_add_contact">Add contact</string>
+    <string name="action_bar_share_phone">Share my phone number</string>
+    <string name="action_bar_close">Close</string>
+    <string name="action_bar_cancel">Cancel</string>
+    <string name="action_bar_block_title_named">Block %1$s?</string>
+    <string name="action_bar_block_title">Block this person?</string>
+    <string name="action_bar_block_text">They won\'t be able to message or call you. You can unblock them in Privacy and security.</string>
+    <string name="action_bar_blocked">Blocked</string>
+    <string name="action_bar_contact_added">Added to your contacts</string>
+    <string name="action_bar_phone_shared">Phone number shared</string>
+    <!-- The label of a photo, video or file dragged out of a bubble into another app (board 35c). -->
+    <string name="drag_out_photo">Photo</string>
+    <string name="drag_out_video">Video</string>
+    <string name="drag_out_file">File</string>
+    <plurals name="drag_out_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <!-- The keyword match bar (board 30), where a keyword alert opened the conversation: the word, then which match
+         of how many, the newest first. The word's trailing space, before the count ("2 of 4"), is kept by the quotes;
+         screen readers hear the count as "Match 2 of 4" each time it changes. -->
+    <string name="keyword_match_word">"Keyword: %1$s · "</string>
+    <string name="keyword_match_position">%1$d of %2$d</string>
+    <string name="keyword_match_position_spoken">Match %1$d of %2$d</string>
+    <string name="keyword_match_pane">Keyword matches</string>
+
+    <!-- Listen to posts (REQUIREMENTS.md FR-X26) -->
+    <string name="listen_pane">Listening</string>
+    <string name="listen_position">Listening · %1$d of %2$d</string>
+    <string name="listen_position_spoken">Post %1$d of %2$d</string>
+    <string name="listen_pause">Pause</string>
+    <string name="listen_resume">Play</string>
+    <string name="listen_next">Next post</string>
+    <string name="listen_stop">Stop listening</string>
+    <string name="listen_unread">Listen to unread posts</string>
+    <string name="listen_no_offline_voice">No voice on this phone reads this language offline</string>
+    <string name="listen_voices">Voices</string>
+    <string name="listen_unavailable">This phone can’t read aloud right now</string>
+    <string name="listen_nothing">Nothing to read aloud</string>
+    <string name="listen_not_loaded">Couldn’t load the posts</string>
+    <string name="keyword_match_older">Older match</string>
+    <string name="keyword_match_newer">Newer match</string>
+    <string name="keyword_match_close">Close keyword matches</string>
+    <!-- A message the privacy screen hides (REQUIREMENTS.md FR-X25), as screen readers hear it. %1$s: its sender. -->
+    <string name="chat_privacy_hidden">Message from %1$s, hidden by the privacy screen</string>
+    <!-- The action that shows a message the privacy screen hides. -->
+    <string name="chat_privacy_show">Show</string>
+</resources>

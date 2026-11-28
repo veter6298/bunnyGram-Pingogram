@@ -1,0 +1,285 @@
+package dev.kyralabs.pingogram.feature.chat.ui
+
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.hapticfeedback.HapticFeedback
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.AwaitPointerEventScope
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.PointerInputChange
+import androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNode
+import androidx.compose.ui.input.pointer.isSecondaryPressed
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.positionInWindow
+import androidx.compose.ui.node.DelegatingNode
+import androidx.compose.ui.node.ModifierNodeElement
+import androidx.compose.ui.node.requireLayoutCoordinates
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.unit.toSize
+import dev.kyralabs.pingogram.feature.chat.ui.privacy.PrivacyHiding
+
+/**
+ * Calls [onLongPress] once the pointer has stayed down, without moving beyond the touch slop, for the long-press
+ * timeout, with where this element is in the window (unclipped, so a row half under the top bar keeps its full
+ * height), and then consumes the rest of the gesture. It watches the pointer before the content does (the initial
+ * pass), so it works over buttons, media and links, which then see the release consumed and take no tap; a scroll or a
+ * swipe that starts first cancels it. A press that stops the list's fling only stops it, as in Telegram's apps: the
+ * list's scrolling consumes such a press before its items see it, and it starts nothing here. A mouse's secondary
+ * button (a right click) calls [onSecondaryClick] at once, the same way, and the content sees none of it
+ * (`docs/DESIGN_SYSTEM.md` §9 "Keyboard & mouse"). A [Modifier.Node], so the element's place is read only when a long
+ * press or a right click needs it, never while the list scrolls.
+ *
+ * Where there is [onDragOut], a finger that moves beyond the touch slop after the long press calls it once, to drag
+ * the element's files into another app (`docs/DESIGN_SYSTEM.md` §6 "Drag and drop"). Where there is [onPressedLink], it
+ * gets the link of a text inside the element ([linkTarget]) the long press or the right click landed on, or null, just
+ * before.
+ */
+internal fun Modifier.onLongPress(
+    onLongPress: (Rect) -> Unit,
+    onSecondaryClick: (Rect) -> Unit = onLongPress,
+    onDragOut: (() -> Boolean)? = null,
+    onPressedLink: ((String?) -> Unit)? = null,
+): Modifier = this then LongPressElement(onLongPress, onSecondaryClick, onDragOut, onPressedLink)
+
+private class LongPressElement(
+    private val onLongPress: (Rect) -> Unit,
+    private val onSecondaryClick: (Rect) -> Unit,
+    private val onDragOut: (() -> Boolean)?,
+    private val onPressedLink: ((String?) -> Unit)?,
+) : ModifierNodeElement<LongPressNode>() {
+    override fun create() = LongPressNode(onLongPress, onSecondaryClick, onDragOut, onPressedLink)
+
+    override fun update(node: LongPressNode) {
+        node.onLongPress = onLongPress
+        node.onSecondaryClick = onSecondaryClick
+        node.onDragOut = onDragOut
+        node.onPressedLink = onPressedLink
+    }
+
+    override fun equals(other: Any?): Boolean =
+        other is LongPressElement &&
+            other.onLongPress === onLongPress &&
+            other.onSecondaryClick === onSecondaryClick &&
+            other.onDragOut === onDragOut &&
+            other.onPressedLink === onPressedLink
+
+    override fun hashCode(): Int =
+        ((31 * onLongPress.hashCode() + onSecondaryClick.hashCode()) * 31 + onDragOut.hashCode()) * 31 +
+            onPressedLink.hashCode()
+}
+
+private class LongPressNode(
+    var onLongPress: (Rect) -> Unit,
+    var onSecondaryClick: (Rect) -> Unit,
+    var onDragOut: (() -> Boolean)?,
+    var onPressedLink: ((String?) -> Unit)?,
+) : DelegatingNode() {
+    init {
+        delegate(
+            SuspendingPointerInputModifierNode {
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                    // The list consumed it: it stops the list's fling, and does nothing else.
+                    if (down.isConsumed) return@awaitEachGesture
+                    if (currentEvent.buttons.isSecondaryPressed) {
+                        down.consume()
+                        pressedAt(down.position)
+                        onSecondaryClick(windowBounds())
+                        consumeUntilUp()
+                    } else if (awaitLongPress(down)) {
+                        pressedAt(down.position)
+                        onLongPress(windowBounds())
+                        consumeUntilUp(dragFrom = down.position, onDrag = onDragOut)
+                    }
+                }
+            },
+        )
+    }
+
+    private fun pressedAt(position: Offset) {
+        onPressedLink?.invoke(linkUnder(requireLayoutCoordinates().localToWindow(position)))
+    }
+
+    private fun windowBounds(): Rect {
+        val coordinates = requireLayoutCoordinates()
+        return Rect(coordinates.positionInWindow(), coordinates.size.toSize())
+    }
+}
+
+/**
+ * A bubble row's gestures: in selection mode ([selecting]) its taps and long presses [toggle] it; otherwise a long
+ * press opens its actions ([showActions]) and, where it has a [swipe], a swipe toward the end replies (mirrored in
+ * right-to-left layouts, [isRtl]); moving on after the long press drags its files out where there is [dragOut].
+ */
+internal fun Modifier.bubbleGestures(
+    selecting: Boolean,
+    toggle: () -> Unit,
+    showActions: ActionsOpener,
+    swipe: SwipeToReplyState?,
+    isRtl: Boolean,
+    dragOut: (() -> Boolean)? = null,
+): Modifier =
+    when {
+        selecting -> {
+            onSelectionTap(toggle)
+        }
+
+        swipe != null -> {
+            onLongPress(showActions, showActions.onSecondaryClick, dragOut, showActions.onPressedLink)
+                .swipeToReply(swipe, isRtl)
+        }
+
+        else -> {
+            onLongPress(showActions, showActions.onSecondaryClick, dragOut, showActions.onPressedLink)
+        }
+    }
+
+/**
+ * Opens the actions of message [messageId] with a long-press haptic ([ChatEvent.ShowMessageActions]). Called with the
+ * row's place in the window by a long press, it lifts the message there for its floating menu where [lift] allows
+ * ([MessageLiftState.lift]); called without one (screen readers' long click), the actions open in their sheet. A
+ * mouse's secondary button ([onSecondaryClick]) and a key ([open] with the focus to give back) lift it the same way,
+ * and the menu takes the focus, so that Esc closes it. A long press or a right click on a link of the message's text
+ * ([onPressedLink]) opens the actions with that link.
+ */
+@Stable
+internal class ActionsOpener(
+    private val messageId: Long,
+    private val onEvent: (ChatEvent) -> Unit,
+    private val haptics: HapticFeedback,
+    private val lift: MessageLiftState,
+    private val privacy: () -> PrivacyHiding = { PrivacyHiding.None },
+) : (Rect?) -> Unit {
+    /** The link the long press or right click that opens the actions next landed on; null for none. */
+    private var pressedLink: String? = null
+
+    /** The link of the message's text the next long press or right click landed on, or null. */
+    val onPressedLink: (String?) -> Unit = { link -> pressedLink = link }
+
+    /** A right click: lifted as by a long press, the menu taking the focus. */
+    val onSecondaryClick: (Rect) -> Unit = { bounds -> open(bounds, takesFocus = true) }
+
+    override fun invoke(bounds: Rect?) = open(bounds, takesFocus = false)
+
+    /** Opens the actions from [bounds]; the menu takes the focus if [takesFocus] and gives it back by [returnFocus]. */
+    fun open(
+        bounds: Rect?,
+        takesFocus: Boolean,
+        returnFocus: (() -> Unit)? = null,
+    ) {
+        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+        lift.lift(messageId, bounds, takesFocus, returnFocus, privacy)
+        val link = pressedLink.takeIf { bounds != null }
+        pressedLink = null
+        onEvent(ChatEvent.ShowMessageActions(messageId, link))
+    }
+}
+
+/** The [ActionsOpener] of message [messageId], for its row. */
+@Composable
+internal fun rememberActionsOpener(
+    messageId: Long,
+    onEvent: (ChatEvent) -> Unit,
+    lift: MessageLiftState,
+    privacy: PrivacyHiding = PrivacyHiding.None,
+): ActionsOpener {
+    val haptics = LocalHapticFeedback.current
+    // Read as the row's changes: the lifted copy follows a tap that shows the message.
+    val current = rememberUpdatedState(privacy)
+    return remember(messageId, onEvent, haptics, lift) {
+        ActionsOpener(messageId, onEvent, haptics, lift) { current.value }
+    }
+}
+
+/**
+ * Selection mode's taps: calls [onToggle] when the pointer is released within the touch slop, or once it has stayed
+ * down for the long-press timeout (then consuming the rest of the gesture), so a tap and a long press both select or
+ * deselect. It takes the press before the content does (the initial pass): buttons, media and links inside see it
+ * consumed and do nothing. A scroll that starts first is left to the list, and so is a press that stops its fling
+ * (consumed by the list before it gets here).
+ */
+internal fun Modifier.onSelectionTap(onToggle: () -> Unit): Modifier =
+    pointerInput(onToggle) {
+        awaitEachGesture {
+            val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+            if (down.isConsumed) return@awaitEachGesture
+            // Consumed, so the content's buttons and links do not start a press; the list still scrolls.
+            down.consume()
+            val released =
+                withTimeoutOrNull(viewConfiguration.longPressTimeoutMillis) {
+                    var tap: Boolean? = null
+                    while (tap == null) {
+                        val event = awaitPointerEvent(PointerEventPass.Initial)
+                        val change = event.changes.firstOrNull { it.id == down.id }
+                        tap =
+                            when {
+                                change == null || event.changes.size > 1 -> false
+                                (change.position - down.position).getDistance() > viewConfiguration.touchSlop -> false
+                                !change.pressed -> true.also { change.consume() }
+                                else -> null
+                            }
+                    }
+                    tap
+                }
+            // Released within the slop (true), or held for the long-press timeout (null); false is a scroll.
+            if (released != false) {
+                onToggle()
+                if (released == null) consumeUntilUp()
+            }
+        }
+    }
+
+/**
+ * Whether the pointer that went [down] stays down, alone and within the touch slop, for the long-press timeout.
+ * Watches the initial pass and consumes nothing.
+ */
+private suspend fun AwaitPointerEventScope.awaitLongPress(down: PointerInputChange): Boolean {
+    val ended =
+        withTimeoutOrNull(viewConfiguration.longPressTimeoutMillis) {
+            do {
+                val event = awaitPointerEvent(PointerEventPass.Initial)
+                val change = event.changes.firstOrNull { it.id == down.id }
+                val holds =
+                    change != null &&
+                        change.pressed &&
+                        event.changes.size == 1 &&
+                        (change.position - down.position).getDistance() <= viewConfiguration.touchSlop
+            } while (holds)
+        }
+    // No end within the timeout: a long press.
+    return ended == null
+}
+
+/**
+ * Consumes every change in the initial pass until all pointers are up, so the content takes no tap. Where there is
+ * [onDrag], the first pointer moving beyond the touch slop from [dragFrom] calls it once.
+ */
+private suspend fun AwaitPointerEventScope.consumeUntilUp(
+    dragFrom: Offset? = null,
+    onDrag: (() -> Boolean)? = null,
+) {
+    var drag = onDrag?.takeIf { dragFrom != null }
+    do {
+        val event = awaitPointerEvent(PointerEventPass.Initial)
+        event.changes.forEach { it.consume() }
+        val moved =
+            dragFrom != null && event.changes.firstOrNull()?.movedFrom(dragFrom, viewConfiguration.touchSlop) == true
+        if (drag != null && moved) {
+            drag()
+            drag = null
+        }
+    } while (event.changes.any { it.pressed })
+}
+
+/** Whether this pointer is still down and beyond [slop] from [start]. */
+private fun PointerInputChange.movedFrom(
+    start: Offset,
+    slop: Float,
+): Boolean = pressed && (position - start).getDistance() > slop

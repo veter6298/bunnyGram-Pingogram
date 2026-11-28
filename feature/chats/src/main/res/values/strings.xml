@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat list (ChatListScreen) -->
+    <!-- The Chats tab's title, in its header. -->
+    <string name="chat_list_title">Chats</string>
+    <!-- The status line under the title, e.g. "12 unread · 3 mentions": [chat_list_status_unread], then
+         [chat_list_status_mentions]. -->
+    <string name="chat_list_status">%1$s · %2$s</string>
+    <!-- Chats with unread messages, in the status line under the title. -->
+    <plurals name="chat_list_status_unread">
+        <item quantity="one">%d unread</item>
+        <item quantity="other">%d unread</item>
+    </plurals>
+    <!-- Chats where someone mentioned the user and they have not read it yet, in the status line under the title. -->
+    <plurals name="chat_list_status_mentions">
+        <item quantity="one">%d mention</item>
+        <item quantity="other">%d mentions</item>
+    </plurals>
+    <!-- The heading above the pinned chats, which the list shows as one group. -->
+    <string name="chat_list_pinned">Pinned</string>
+    <!-- The header's search button, for its tooltip and screen readers. -->
+    <string name="chat_list_search">Search</string>
+    <!-- The header's avatar of the signed-in user, which opens Settings, for its tooltip and screen readers. -->
+    <string name="chat_list_your_profile">Your profile</string>
+    <!-- The connection pill under the title while not connected. -->
+    <string name="chat_list_waiting_for_network">Waiting for network…</string>
+    <string name="chat_list_connecting_to_proxy">Connecting to proxy…</string>
+    <string name="chat_list_connecting">Connecting…</string>
+    <string name="chat_list_updating">Updating…</string>
+    <!-- For screen readers, announced once when the connection is back after one of the states above showed. -->
+    <string name="chat_list_connected">Connected</string>
+    <string name="chat_list_loading">Loading chats</string>
+    <!-- The folder tab of the main chat list. -->
+    <string name="chat_list_all_chats">All chats</string>
+    <!-- The chat list tab of the chats with a match of the user's keyword alerts (board 30). -->
+    <string name="chat_list_keyword_alerts">Keyword alerts</string>
+    <!-- Screen readers, after a chat's preview on the "Keyword alerts" tab: the word it matched. -->
+    <string name="chat_list_a11y_keyword">Keyword: %1$s</string>
+    <string name="chat_list_empty_title">No chats yet</string>
+    <string name="chat_list_empty_body">When you start a conversation or join a group, it shows up here.</string>
+    <string name="chat_list_folder_empty_title">No chats in this folder</string>
+    <string name="chat_list_folder_empty_body">Chats that belong to this folder show up here.</string>
+    <string name="chat_list_error_title">Your chats couldn\'t be loaded</string>
+    <string name="chat_list_retry">Try again</string>
+
+    <!-- Rows of the chat list (ChatListItem) -->
+    <!-- Before the preview of a message in a group: %1$s is "You" or the sender's first name. -->
+    <string name="chat_list_sender">%1$s:</string>
+    <!-- For screen readers: a message's sender ("Alice:", chat_list_sender) before its text, as a search result shows them. -->
+    <string name="chat_list_a11y_sender_text">%1$s %2$s</string>
+    <!-- Before the preview of a message the user started and did not send. -->
+    <string name="chat_list_draft">Draft:</string>
+    <!-- Warning badges after the name of a chat that many users reported. -->
+    <string name="chat_list_badge_scam">Scam</string>
+    <string name="chat_list_badge_fake">Fake</string>
+    <!-- An unread count in a badge. -->
+    <string name="chat_list_unread_count">%1$d</string>
+    <!-- An unread count above the badge's limit: %1$d is the limit, 999. -->
+    <string name="chat_list_unread_overflow">%1$d+</string>
+
+    <!-- What screen readers say for a row, after the chat's name. -->
+    <string name="chat_list_a11y_verified">Verified</string>
+    <string name="chat_list_a11y_secret">Secret chat</string>
+    <string name="chat_list_a11y_online">Online</string>
+    <string name="chat_list_a11y_muted">Muted</string>
+    <string name="chat_list_a11y_pinned">Pinned</string>
+    <string name="chat_list_a11y_pending">Sending</string>
+    <string name="chat_list_a11y_failed">Not sent</string>
+    <string name="chat_list_a11y_sent">Sent</string>
+    <string name="chat_list_a11y_read">Read</string>
+    <string name="chat_list_a11y_marked_unread">Marked as unread</string>
+    <string name="chat_list_a11y_mention">Unread mention</string>
+    <string name="chat_list_a11y_reaction">Unread reaction</string>
+    <plurals name="chat_list_a11y_unread">
+        <item quantity="one">%d unread message</item>
+        <item quantity="other">%d unread messages</item>
+    </plurals>
+    <!-- A forum's row for screen readers: its newest topics, which the row names above its last message. -->
+    <string name="chat_list_a11y_topics">Topics: %1$s</string>
+    <!-- A forum's row for screen readers: the action that opens one of the topics the row names, as a tap on it does. -->
+    <string name="chat_list_open_topic">Open %1$s</string>
+    <!-- A forum's row for screen readers: how many of its topics have unread messages, which its badge counts. -->
+    <plurals name="chat_list_a11y_unread_topics">
+        <item quantity="one">%d topic with unread messages</item>
+        <item quantity="other">%d topics with unread messages</item>
+    </plurals>
+    <!-- A community's entry for screen readers: how many of its chats have unread messages, which its badge counts. -->
+    <plurals name="chat_list_a11y_unread_community_chats">
+        <item quantity="one">%d chat with unread messages</item>
+        <item quantity="other">%d chats with unread messages</item>
+    </plurals>
+    <!-- A folder tab for screen readers: %1$s is its name, %2$s its unread chats ("2 unread chats"). -->
+    <string name="chat_list_a11y_tab">%1$s, %2$s</string>
+    <plurals name="chat_list_a11y_unread_chats">
+        <item quantity="one">%d unread chat</item>
+        <item quantity="other">%d unread chats</item>
+    </plurals>
+    <!-- The Feed tab, first in the folder row: the Channel feed (REQUIREMENTS.md FR-X5). -->
+    <string name="chat_list_feed_tab">Feed</string>
+    <!-- The Feed tab for screen readers, after its name (chat_list_a11y_tab). -->
+    <plurals name="chat_list_a11y_unread_posts">
+        <item quantity="one">%d unread post from channels</item>
+        <item quantity="other">%d unread posts from channels</item>
+    </plurals>
+
+    <!-- A community's entry in the main list (board 19b): its chats show as one entry there. -->
+    <plurals name="chat_list_community_chats">
+        <item quantity="one">Community · %s chat you joined</item>
+        <item quantity="other">Community · %s chats you joined</item>
+    </plurals>
+    <plurals name="chat_list_community_chats_muted">
+        <item quantity="one">Community · %s chat · muted</item>
+        <item quantity="other">Community · %s chats · muted</item>
+    </plurals>
+    <string name="chat_list_community_expanded">Expanded</string>
+    <string name="chat_list_community_collapsed">Collapsed</string>
+    <!-- The long press on a community's entry, for screen readers. -->
+    <string name="chat_list_community_menu">Open the community\'s menu</string>
+    <string name="chat_list_community_separately">Show chats separately</string>
+
+    <!-- Actions on a chat (ChatRowAction): screen reader actions on a row, the selection toolbar's buttons. -->
+    <string name="chat_list_action_mark_read">Mark as read</string>
+    <string name="chat_list_action_mark_unread">Mark as unread</string>
+    <string name="chat_list_action_archive">Archive</string>
+    <string name="chat_list_action_unarchive">Unarchive</string>
+    <string name="chat_list_action_pin">Pin</string>
+    <string name="chat_list_action_unpin">Unpin</string>
+    <string name="chat_list_action_mute">Mute</string>
+    <string name="chat_list_action_unmute">Unmute</string>
+    <string name="chat_list_action_delete">Delete</string>
+    <!-- Revealed behind a row while it is swiped to mark it as read or unread. -->
+    <string name="chat_list_swipe_read">Read</string>
+    <string name="chat_list_swipe_unread">Unread</string>
+    <!-- Snackbars after archiving: one chat, or %d chats. -->
+    <string name="chat_list_archived_one">Chat archived</string>
+    <plurals name="chat_list_archived_many">
+        <item quantity="one">%d chat archived</item>
+        <item quantity="other">%d chats archived</item>
+    </plurals>
+    <string name="chat_list_undo">Undo</string>
+
+    <!-- Selection mode: the title with the number of selected chats, and the button that leaves it. -->
+    <plurals name="chat_list_selected">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="chat_list_clear_selection">Clear selection</string>
+    <!-- What long-pressing a row does, for screen readers ("Double-tap and hold to select"). -->
+    <string name="chat_list_select">Select</string>
+
+    <!-- Deleting chats (DeleteChatDialog). %1$s is the chat's name. -->
+    <string name="chat_list_delete_title">Delete chat?</string>
+    <string name="chat_list_leave_group_title">Leave group?</string>
+    <string name="chat_list_leave_channel_title">Leave channel?</string>
+    <plurals name="chat_list_delete_chats_title">
+        <item quantity="one">Delete %d chat?</item>
+        <item quantity="other">Delete %d chats?</item>
+    </plurals>
+    <string name="chat_list_delete_body">%1$s will be removed from your chat list.</string>
+    <string name="chat_list_leave_body">You\'ll leave %1$s, and it will be removed from your chat list.</string>
+    <string name="chat_list_delete_chats_body">They will be removed from your chat list, and you\'ll leave the groups and channels among them.</string>
+    <string name="chat_list_delete_for_user">Also delete for %1$s</string>
+    <string name="chat_list_delete_for_members">Delete for all members</string>
+    <string name="chat_list_delete_for_subscribers">Delete for all subscribers</string>
+    <string name="chat_list_delete_confirm">Delete</string>
+    <string name="chat_list_leave_confirm">Leave</string>
+    <string name="chat_list_cancel">Cancel</string>
+
+    <!-- The archive (FR-L3, FR-L9): its row at the top of the chat list, and its screen. -->
+    <string name="chat_list_archived_chats">Archived chats</string>
+    <!-- The row at the end of the chat list that opens the chats kept behind the passcode (docs/adr/0029-locked-chats.md). -->
+    <string name="chat_list_locked_chats">Locked chats</string>
+    <string name="chat_list_locked_chats_summary">Open with your passcode</string>
+    <!-- The archive row's second line before its chats are loaded: how many chats it has. -->
+    <plurals name="chat_list_archive_chat_count">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <string name="chat_list_archive_back">Back</string>
+    <string name="chat_list_archive_empty_title">No archived chats</string>
+    <string name="chat_list_archive_empty_body">Chats you archive show up here, out of your way.</string>
+    <!-- The archive row's menu (a long press) and its swipe, and the snackbar after it was hidden. -->
+    <string name="chat_list_archive_row_menu">Show options</string>
+    <string name="chat_list_archive_row_hide">Hide from chat list</string>
+    <string name="chat_list_archive_row_swipe_hide">Hide</string>
+    <string name="chat_list_archive_row_hidden">Archived chats hidden. Open them from the top bar.</string>
+    <!-- A folder tab's menu (a long press): edit the folder ("All chats": the folders), and mark its chats as read. -->
+    <string name="chat_list_edit_folder">Edit folder</string>
+    <string name="chat_list_edit_folders">Edit folders</string>
+    <string name="chat_list_mark_all_as_read">Mark all as read</string>
+
+    <!-- The archive's settings (FR-L9): what Telegram archives and keeps archived, and the archive row. -->
+    <string name="archive_settings_title">Archive settings</string>
+    <string name="archive_settings_loading">Loading archive settings</string>
+    <string name="archive_settings_error">Couldn\'t load the archive settings</string>
+    <string name="archive_settings_new_chats_header">New chats</string>
+    <string name="archive_settings_new_chats">Archive and mute new chats</string>
+    <string name="archive_settings_new_chats_summary">From people who aren\'t in your contacts</string>
+    <string name="archive_settings_new_chats_footer">They go straight to the archive, without notifications. Chats with your contacts stay where they are.</string>
+    <!-- Telegram's option can_archive_and_mute_new_chats_from_unknown_users is off for the account. -->
+    <string name="archive_settings_new_chats_unavailable">Telegram doesn\'t offer this for your account right now.</string>
+    <string name="archive_settings_kept_header">When a new message arrives</string>
+    <string name="archive_settings_keep_unmuted">Keep unmuted chats archived</string>
+    <string name="archive_settings_keep_unmuted_summary">They stay in the archive</string>
+    <string name="archive_settings_keep_folders">Keep chats from folders archived</string>
+    <string name="archive_settings_keep_folders_summary">Unmuted chats a folder includes or pins stay in the archive</string>
+    <string name="archive_settings_keep_folders_implied">Kept, as all unmuted chats are</string>
+    <string name="archive_settings_kept_footer">Otherwise a new message moves an archived chat back to your chats, unless it\'s muted. These settings belong to your Telegram account.</string>
+    <string name="archive_settings_row_header">In the chat list</string>
+    <string name="archive_settings_row_full">Full</string>
+    <string name="archive_settings_row_full_summary">With the names of archived chats</string>
+    <string name="archive_settings_row_compact">Compact</string>
+    <string name="archive_settings_row_compact_summary">One line, with the unread count</string>
+    <string name="archive_settings_row_hidden">Hidden</string>
+    <string name="archive_settings_row_hidden_summary">Open the archive with the button in the top bar</string>
+    <string name="archive_settings_row_footer">Kept on this device. A long press on the row changes it too, and a swipe hides it.</string>
+
+    <!-- Global search (SearchScreen, FR-L6): the search field. -->
+    <string name="search_placeholder">Search chats, people and messages</string>
+    <string name="search_back">Back</string>
+    <string name="search_clear">Clear search</string>
+    <!-- The filter chips under the search field: everything, or one kind of result. -->
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_chats">Chats</string>
+    <string name="search_filter_contacts">Contacts</string>
+    <string name="search_filter_messages">Messages</string>
+    <string name="search_filter_media">Media</string>
+    <string name="search_filter_links">Links</string>
+    <string name="search_filter_posts">Posts</string>
+    <!-- A filter chip with how many messages, photos and videos, or links match the query, for screen readers: "Messages, 42 results". -->
+    <plurals name="search_filter_count">
+        <item quantity="one">%1$s, %2$d result</item>
+        <item quantity="other">%1$s, %2$d results</item>
+    </plurals>
+    <!-- Section headers. -->
+    <string name="search_section_recent">Recent</string>
+    <string name="search_section_chats">Chats</string>
+    <string name="search_section_contacts">Contacts</string>
+    <!-- Public chats, channels and users found by username, outside the user's chats and contacts. -->
+    <string name="search_section_global">Global search</string>
+    <string name="search_section_messages">Messages</string>
+    <!-- The messages section under the Media and Links filters. -->
+    <string name="search_section_media">Photos and videos</string>
+    <string name="search_section_links">Links</string>
+    <string name="search_section_posts">Posts in public channels</string>
+    <!-- Global search's Posts chip, before searching: Telegram allows a few free searches of public posts a day. -->
+    <string name="search_posts_title">Search posts in public channels</string>
+    <plurals name="search_posts_offer">
+        <item quantity="one">Each search uses one of your free searches for the day. %1$d of %2$d is left.</item>
+        <item quantity="other">Each search uses one of your free searches for the day. %1$d of %2$d are left.</item>
+    </plurals>
+    <string name="search_posts_search">Search posts</string>
+    <plurals name="search_posts_exhausted_title">
+        <item quantity="one">You used today\'s free search</item>
+        <item quantity="other">You used today\'s %1$d free searches</item>
+    </plurals>
+    <!-- %1$s: when the next free search comes, as the chat list words times ("6:40 PM", "Thu"). -->
+    <string name="search_posts_exhausted_body">Your next free search is at %1$s. Telegram offers more searches for Telegram Stars, which bunnyGram can\'t pay.</string>
+    <plurals name="search_posts_left">
+        <item quantity="one">%1$d of %2$d free searches left today</item>
+        <item quantity="other">%1$d of %2$d free searches left today</item>
+    </plurals>
+    <!-- Recent searches: the button that empties them, and the button that removes one (%1$s is its name). -->
+    <string name="search_clear_recents">Clear all</string>
+    <string name="search_remove_recent">Remove %1$s from recent searches</string>
+    <!-- The second line of a result: a username, or how many members or subscribers ("1,204"). -->
+    <string name="search_username" translatable="false">\@%1$s</string>
+    <plurals name="search_members">
+        <item quantity="one">%1$s member</item>
+        <item quantity="other">%1$s members</item>
+    </plurals>
+    <plurals name="search_subscribers">
+        <item quantity="one">%1$s subscriber</item>
+        <item quantity="other">%1$s subscribers</item>
+    </plurals>
+    <!-- Before anything is typed, without recent searches. -->
+    <string name="search_hint_title">Find anything</string>
+    <string name="search_hint_body">Search your chats and contacts, public channels and groups by their username, and the messages in all your chats.</string>
+    <!-- A query that found nothing: %1$s is the query. -->
+    <string name="search_no_results_title">No results for “%1$s”</string>
+    <string name="search_no_results_body">Check the spelling, or try other words.</string>
+    <!-- The Media or Links filter without a query, when the chats have none. -->
+    <string name="search_no_media_title">No photos or videos</string>
+    <string name="search_no_media_body">Photos and videos sent in your chats show up here.</string>
+    <string name="search_no_links_title">No links</string>
+    <string name="search_no_links_body">Messages with links in your chats show up here.</string>
+    <string name="search_retry">Try again</string>
+    <!-- A section that is still searching, for screen readers. -->
+    <string name="search_searching">Searching…</string>
+    <!-- How many results a query found, announced to screen readers once every section has searched. -->
+    <plurals name="search_a11y_results">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+    <string name="search_a11y_no_results">No results</string>
+
+    <!-- The request to allow notifications above the chat list (Android 13+). -->
+    <string name="notification_prompt_title">Turn on notifications</string>
+    <string name="notification_prompt_body">Get notified about new messages and calls. You can mute chats any time.</string>
+    <string name="notification_prompt_blocked_title">Notifications are off</string>
+    <string name="notification_prompt_blocked_body">To get notified about new messages and calls, allow notifications for bunnyGram in your device settings.</string>
+    <string name="notification_prompt_not_now">Not now</string>
+    <string name="notification_prompt_allow">Allow</string>
+    <string name="notification_prompt_open_settings">Open settings</string>
+    <!-- Starting a chat (FR-L7): the Chats tab's button and its empty state's, and the New chat screen. -->
+    <!-- Mentions & replies (REQUIREMENTS.md FR-X1): the page's title, also the Chats tab header's button. -->
+    <string name="mentions_title">Mentions &amp; replies</string>
+    <string name="mentions_back">Back</string>
+    <!-- The Chats tab header's Mentions & replies button for screen readers: how many chats have unread mentions. -->
+    <plurals name="mentions_a11y_unread_chats">
+        <item quantity="one">%d chat with unread mentions</item>
+        <item quantity="other">%d chats with unread mentions</item>
+    </plurals>
+    <!-- The page's groups: messages still unread where they were sent, then the ones read already. -->
+    <string name="mentions_unread">Unread</string>
+    <string name="mentions_earlier">Earlier</string>
+    <string name="mentions_loading">Loading mentions and replies</string>
+    <string name="mentions_empty_title">No mentions or replies</string>
+    <string name="mentions_empty_body">When someone in a group mentions you or replies to you, it shows here.</string>
+    <string name="mentions_error_title">Couldn\'t load mentions</string>
+    <string name="mentions_retry">Try again</string>
+    <!-- The Drafts page (FR-X16): the chats with a message the user started and has not sent. -->
+    <string name="drafts_title">Drafts</string>
+    <string name="drafts_back">Back</string>
+    <string name="drafts_loading">Loading drafts</string>
+    <string name="drafts_empty_title">No drafts</string>
+    <string name="drafts_empty_body">A message you start and don\'t send waits here until you send or clear it.</string>
+    <!-- Unanswered (REQUIREMENTS.md FR-X22): private chats where the other person wrote last and is waiting -->
+    <string name="unanswered_title">Unanswered</string>
+    <string name="unanswered_back">Back</string>
+    <string name="unanswered_loading">Loading unanswered chats</string>
+    <string name="unanswered_empty_title">All caught up</string>
+    <string name="unanswered_empty_body">People who wrote to you last and are still waiting for your answer show here.</string>
+    <!-- What tapping a chat on the Unanswered page does, read by screen readers -->
+    <string name="unanswered_reply">Reply</string>
+    <!-- The button at the end of a chat on the Unanswered page; %1$s: the chat's name, read by screen readers -->
+    <string name="unanswered_dismiss">Dismiss %1$s</string>
+    <!-- The Channel feed (REQUIREMENTS.md FR-X5): an unread post's time, after its dot. -->
+    <string name="feed_new_at">New · %1$s</string>
+    <string name="feed_open_in_channel">Open in channel</string>
+    <!-- An album card's last picture: how many more the album holds. -->
+    <string name="feed_album_more">+%1$d</string>
+    <!-- A poll option's share of the votes. -->
+    <string name="feed_poll_share">%1$d%%</string>
+    <plurals name="feed_poll_votes">
+        <item quantity="one">%1$s vote</item>
+        <item quantity="other">%1$s votes</item>
+    </plurals>
+    <string name="feed_poll_anonymous">Anonymous poll · %1$s</string>
+    <string name="feed_title">Feed</string>
+    <string name="feed_back">Back</string>
+    <string name="feed_loading">Loading posts…</string>
+    <!-- How many of the feed's posts are unread, under its title. -->
+    <plurals name="feed_unread">
+        <item quantity="one">%1$d unread</item>
+        <item quantity="other">%1$d unread</item>
+    </plurals>
+    <plurals name="feed_channels">
+        <item quantity="one">%1$d channel</item>
+        <item quantity="other">%1$d channels</item>
+    </plurals>
+    <!-- The feed's subtitle: "8 unread" (feed_unread), then "14 channels" (feed_channels). -->
+    <string name="feed_summary">%1$s · %2$s</string>
+    <string name="feed_earlier">Earlier · read</string>
+    <string name="feed_caught_up">You\'re all caught up</string>
+    <plurals name="feed_read_here">
+        <item quantity="one">%1$d new post read</item>
+        <item quantity="other">%1$d new posts read</item>
+    </plurals>
+    <!-- After feed_read_here ("8 new posts read") when read posts follow. -->
+    <string name="feed_read_here_older">%1$s · older posts below</string>
+    <string name="feed_empty_title">No new posts</string>
+    <string name="feed_empty_body">New posts from the channels you follow show here as they come in.</string>
+    <string name="feed_back_to_chats">Back to chats</string>
+    <string name="feed_show_read">Show read posts</string>
+    <string name="feed_error_title">Couldn\'t load new posts</string>
+    <string name="feed_retry">Try again</string>
+    <!-- The clipboard's label of a copied post link. -->
+    <string name="feed_link_label">Post link</string>
+    <string name="feed_link_copied">Link copied</string>
+    <string name="feed_bookmarked">Bookmarked</string>
+    <!-- A feed post's long-press menu. -->
+    <string name="feed_action_forward">Forward</string>
+    <string name="feed_action_copy_link">Copy link</string>
+    <string name="feed_action_bookmark">Bookmark</string>
+    <string name="feed_action_mark_read">Mark as read</string>
+    <!-- Telegram marks a whole chat unread, never one post: this marks the post's channel. -->
+    <string name="feed_action_mark_channel_unread">Mark channel as unread</string>
+    <!-- The feed's search (REQUIREMENTS.md FR-X5): its top bar button, its field, and what it shows before a query. -->
+    <string name="feed_search">Search posts</string>
+    <string name="feed_search_placeholder">Search posts in your channels</string>
+    <string name="feed_search_close">Close search</string>
+    <string name="feed_search_hint_title">Search your channels</string>
+    <string name="feed_search_hint_body">Find posts in the channels in your feed.</string>
+    <!-- The feed's filter: its top bar button and its sheet (REQUIREMENTS.md FR-X5). -->
+    <string name="feed_post_more">More options</string>
+    <string name="feed_filter">Filter</string>
+    <string name="feed_filter_reset">Reset</string>
+    <!-- A segment of the filter sheet: every followed channel, and how many. -->
+    <string name="feed_filter_all">All channels · %1$d</string>
+    <!-- A segment of the filter sheet: the channels chosen below, and how many. -->
+    <string name="feed_filter_chosen">Chosen · %1$d</string>
+    <string name="feed_filter_only_unread">Only unread</string>
+    <string name="feed_filter_mark_all">Mark all as read</string>
+    <!-- The filter sheet's button that applies it: how many posts the feed will then show. -->
+    <plurals name="feed_filter_show">
+        <item quantity="one">Show %1$d post</item>
+        <item quantity="other">Show %1$d posts</item>
+    </plurals>
+    <!-- Asked before marking this many unread posts as read. -->
+    <plurals name="feed_mark_all_title">
+        <item quantity="one">Mark %1$d post as read?</item>
+        <item quantity="other">Mark %1$d posts as read?</item>
+    </plurals>
+    <string name="feed_mark_all_body">They\'re marked as read in their channels too.</string>
+    <string name="feed_mark_all_cancel">Cancel</string>
+    <!-- Screen readers, first on a feed ad: who placed it (its sponsor, or the channel without one). -->
+    <string name="feed_ad_from">Sponsored message from %1$s</string>
+    <!-- After a feed ad's label ("Sponsored"): the channel it comes from. -->
+    <string name="feed_ad_in">\u0020· in %1$s</string>
+    <string name="new_chat">New chat</string>
+    <string name="new_chat_back">Back</string>
+    <string name="new_chat_group">New group</string>
+    <string name="new_chat_channel">New channel</string>
+    <string name="new_chat_contact">New contact</string>
+    <string name="new_chat_contacts">Contacts</string>
+    <string name="new_chat_loading">Loading contacts</string>
+    <string name="new_chat_no_contacts">No contacts yet. People you add to your contacts show up here.</string>
+
+    <!-- Creating a group or a channel (FR-P4). -->
+    <string name="create_next">Next</string>
+    <string name="create_skip">Skip</string>
+    <string name="create_add">Add</string>
+    <string name="create_search">Search contacts</string>
+    <string name="create_search_clear">Clear search</string>
+    <!-- Screen readers: tapping a picked person's chip. %1$s is their name. -->
+    <string name="create_member_remove">Remove %1$s</string>
+    <string name="create_no_contacts">No contacts yet. You can add people later with an invite link.</string>
+    <string name="create_no_results">No contacts match your search.</string>
+    <plurals name="create_too_many_members">
+        <item quantity="one">You can add up to %d person now. Invite more people with a link later.</item>
+        <item quantity="other">You can add up to %d people now. Invite more people with a link later.</item>
+    </plurals>
+    <string name="create_photo_remove">Remove photo</string>
+    <string name="create_flood_wait">Too many attempts. Try again in %1$s.</string>
+    <string name="create_group_photo">Set group photo</string>
+    <string name="create_group_name">Group name</string>
+    <string name="create_group_name_error">Enter a name for the group.</string>
+    <string name="create_group_no_members">Only you for now. You can add people later.</string>
+    <plurals name="create_group_members">
+        <item quantity="one">%d person will be added.</item>
+        <item quantity="other">%d people will be added.</item>
+    </plurals>
+    <string name="create_auto_delete">Auto-delete messages</string>
+    <string name="create_auto_delete_off">Off</string>
+    <string name="create_auto_delete_day">1 day</string>
+    <string name="create_auto_delete_week">1 week</string>
+    <string name="create_auto_delete_month">1 month</string>
+    <string name="create_auto_delete_off_note">Messages stay until someone deletes them.</string>
+    <string name="create_auto_delete_note">New messages are deleted for everyone after this time.</string>
+    <string name="create_group">Create</string>
+    <string name="create_channel_photo">Set channel photo</string>
+    <string name="create_channel_name">Channel name</string>
+    <string name="create_channel_name_error">Enter a name for the channel.</string>
+    <string name="create_channel_description">Description (optional)</string>
+    <string name="create_channel_description_note">Tell people what your channel is about.</string>
+    <string name="create_channel_type">Channel type</string>
+    <string name="create_private">Private</string>
+    <string name="create_public">Public</string>
+    <string name="create_private_note">Only people with the invite link can join.</string>
+    <string name="create_public_note">Anyone can find the channel in search and join it.</string>
+    <string name="create_link">Link</string>
+    <string name="create_link_prefix" translatable="false">t.me/</string>
+    <string name="create_link_note">People can share this link and find your channel by it.</string>
+    <string name="create_link_checking">Checking…</string>
+    <string name="create_link_check_failed">Couldn\'t check this link. You can still try it.</string>
+    <plurals name="create_link_too_short">
+        <item quantity="one">A link needs at least %d character.</item>
+        <item quantity="other">A link needs at least %d characters.</item>
+    </plurals>
+    <plurals name="create_link_too_long">
+        <item quantity="one">A link can have at most %d character.</item>
+        <item quantity="other">A link can have at most %d characters.</item>
+    </plurals>
+    <string name="create_link_characters">Use only a–z, 0–9 and underscores.</string>
+    <string name="create_link_first_letter">A link must start with a letter.</string>
+    <string name="create_link_ends_with_underscore">A link can\'t end with an underscore.</string>
+    <string name="create_link_consecutive_underscores">A link can\'t have two underscores in a row.</string>
+    <!-- %1$s is the username, without @. -->
+    <string name="create_link_available">t.me/%1$s is available.</string>
+    <string name="create_link_invalid">Telegram doesn\'t accept this link.</string>
+    <string name="create_link_taken">This link is already taken.</string>
+    <string name="create_link_for_sale">This link is for sale on Fragment.</string>
+    <string name="create_link_unavailable">This link can\'t be used. You may have too many public links.</string>
+    <string name="create_link_loading">Loading the invite link</string>
+    <string name="create_link_copy">Copy</string>
+    <string name="create_link_share">Share</string>
+    <string name="create_link_copied">Link copied</string>
+    <string name="create_channel_members">Add subscribers</string>
+    <plurals name="create_not_added_title">
+        <item quantity="one">%d person wasn\'t added</item>
+        <item quantity="other">%d people weren\'t added</item>
+    </plurals>
+    <string name="create_not_added_text">Their privacy settings don\'t let you add them to groups. You can send them an invite link instead.</string>
+    <string name="create_not_added_text_channel">Their privacy settings don\'t let you add them to channels. You can send them an invite link instead.</string>
+    <string name="create_not_added_share">Share invite link</string>
+    <string name="create_not_added_ok">OK</string>
+    <!-- Story rings above the chat list. -->
+    <string name="stories_your_story">Your story</string>
+    <string name="stories_add_story">Add a story</string>
+    <!-- The user's own ring while their stories are being posted (board 10c): "Posting 62%". -->
+    <string name="stories_posting_percent">Posting %1$d%%</string>
+    <string name="stories_posting">Posting…</string>
+    <string name="stories_not_posted">Not posted</string>
+    <plurals name="stories_upload_title">
+        <item quantity="one">Posting your story</item>
+        <item quantity="other">Posting %1$d stories</item>
+    </plurals>
+    <plurals name="stories_upload_failed_title">
+        <item quantity="one">Your story wasn\'t posted</item>
+        <item quantity="other">%1$d stories weren\'t posted</item>
+    </plurals>
+    <!-- How much of the stories being posted is sent: "62% sent". -->
+    <string name="stories_upload_sent">%1$d%% sent</string>
+    <string name="stories_upload_waiting">Waiting to send</string>
+    <string name="stories_upload_note">Keep using bunnyGram while it posts. Stopping deletes what isn\'t posted yet.</string>
+    <string name="stories_upload_stop">Stop posting</string>
+    <string name="stories_upload_remove">Remove</string>
+    <string name="stories_upload_view">View your story</string>
+    <plurals name="stories_count">
+        <item quantity="one">%d story</item>
+        <item quantity="other">%d stories</item>
+    </plurals>
+    <string name="stories_a11y_unseen">not seen</string>
+    <string name="stories_a11y_seen">seen</string>
+    <!-- Focus (board 31): the pill under the Chats header's status line and the switcher it opens. -->
+    <string name="chat_list_focus_pill">Focus: %1$s</string>
+    <string name="chat_list_focus_pill_until">Focus: %1$s · until %2$s</string>
+    <string name="chat_list_focus_pill_spoken">%1$s. Tap to switch.</string>
+    <string name="chat_list_focus_switch">Switch Focus</string>
+    <string name="chat_list_focus_title">Focus</string>
+    <string name="chat_list_focus_manage">Manage</string>
+    <string name="chat_list_focus_off">Off</string>
+    <string name="chat_list_focus_off_summary">All notifications as usual</string>
+    <string name="chat_list_focus_until_schedule">Until %1$s (schedule)</string>
+    <string name="chat_list_focus_until">Until %1$s</string>
+    <string name="chat_list_focus_until_off">Until you turn it off</string>
+    <string name="chat_list_focus_starts">Starts at %1$s</string>
+    <string name="chat_list_focus_by_hand">By hand</string>
+    <string name="chat_list_focus_keep">Keep it on</string>
+    <string name="chat_list_focus_keep_until">Until %1$s</string>
+    <string name="chat_list_focus_keep_hour">1 hour</string>
+    <string name="chat_list_focus_keep_off">Until I turn it off</string>
+    <!-- Catch-up (docs/DESIGN_SYSTEM.md §6 "Catch-up"): the chip in the chat list's header. -->
+    <plurals name="catch_up_chip">
+        <item quantity="one">Catch up · %d chat</item>
+        <item quantity="other">Catch up · %d chats</item>
+    </plurals>
+    <!-- The chip as screen readers hear it. -->
+    <plurals name="catch_up_chip_description">
+        <item quantity="one">Catch up, %d unread chat</item>
+        <item quantity="other">Catch up, %d unread chats</item>
+    </plurals>
+    <string name="catch_up_title">Catch up</string>
+    <string name="catch_up_close">Close catch-up</string>
+    <string name="catch_up_settings">Catch-up settings</string>
+    <!-- Under the title: "3 of 12 · about 4 min left"; %3$s is [catch_up_minutes_left]. -->
+    <string name="catch_up_position">%1$d of %2$d · %3$s</string>
+    <plurals name="catch_up_minutes_left">
+        <item quantity="one">about %d min left</item>
+        <item quantity="other">about %d min left</item>
+    </plurals>
+    <!-- The progress bar as screen readers hear it. -->
+    <string name="catch_up_progress">Chat %1$d of %2$d</string>
+    <!-- A card as screen readers name it: the chat's name, then its unread messages. -->
+    <plurals name="catch_up_card">
+        <item quantity="one">%1$s, %2$d unread</item>
+        <item quantity="other">%1$s, %2$d unread</item>
+    </plurals>
+    <plurals name="catch_up_unread">
+        <item quantity="one">%d unread</item>
+        <item quantity="other">%d unread</item>
+    </plurals>
+    <plurals name="catch_up_mentions">
+        <item quantity="one">%d mention</item>
+        <item quantity="other">%d mentions</item>
+    </plurals>
+    <!-- After the counts on a card: when its first unread message came, "since 9:02". -->
+    <string name="catch_up_since">since %s</string>
+    <string name="catch_up_separator">" · "</string>
+    <plurals name="catch_up_earlier">
+        <item quantity="one">%d earlier message</item>
+        <item quantity="other">%d earlier messages</item>
+    </plurals>
+    <string name="catch_up_mark_as_read">Mark as read</string>
+    <string name="catch_up_reply">Reply in place</string>
+    <string name="catch_up_reply_placeholder">Reply</string>
+    <!-- Over the message a reply answers: "Reply to Meera"; %s is who sent it. -->
+    <string name="catch_up_reply_to">Reply to %s</string>
+    <string name="catch_up_reply_to_message">Reply to this message</string>
+    <string name="catch_up_reply_cancel">Cancel reply</string>
+    <string name="catch_up_send_and_next">Send and go to next</string>
+    <string name="catch_up_reply_note">Sending also marks this chat as read and moves to the next one.</string>
+    <string name="catch_up_open_chat">Open chat</string>
+    <string name="catch_up_skip">Skip</string>
+    <!-- The stamp on a card swiped toward marking it as read. -->
+    <string name="catch_up_stamp_read">READ</string>
+    <!-- The stamp on a card swiped toward skipping it. -->
+    <string name="catch_up_stamp_skip">SKIP</string>
+    <string name="catch_up_swipe_hint">Swipe away to mark as read · swipe back to skip</string>
+    <string name="catch_up_done_title">All caught up</string>
+    <!-- "12 chats in 4 minutes. Nice."; %2$s is [catch_up_done_minutes]. -->
+    <plurals name="catch_up_done_summary">
+        <item quantity="one">%1$d chat in %2$s. Nice.</item>
+        <item quantity="other">%1$d chats in %2$s. Nice.</item>
+    </plurals>
+    <plurals name="catch_up_done_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <!-- Under a count of "All caught up": the chats marked as read. -->
+    <plurals name="catch_up_done_read">
+        <item quantity="one">read</item>
+        <item quantity="other">read</item>
+    </plurals>
+    <!-- Under a count of "All caught up": the chats replied to. -->
+    <plurals name="catch_up_done_replied">
+        <item quantity="one">replied</item>
+        <item quantity="other">replied</item>
+    </plurals>
+    <!-- Under a count of "All caught up": the chats skipped. -->
+    <plurals name="catch_up_done_skipped">
+        <item quantity="one">skipped</item>
+        <item quantity="other">skipped</item>
+    </plurals>
+    <string name="catch_up_back">Back to chats</string>
+    <plurals name="catch_up_review_skipped">
+        <item quantity="one">Review %d skipped chat</item>
+        <item quantity="other">Review %d skipped chats</item>
+    </plurals>
+    <string name="catch_up_empty_title">Nothing to catch up on</string>
+    <string name="catch_up_empty_body">No unread chats are waiting. Muted chats and channels are left out unless you include them.</string>
+    <string name="catch_up_settings_title">Catch-up</string>
+    <string name="catch_up_include_muted">Include muted chats and channels</string>
+    <string name="catch_up_include_muted_summary">Catch-up shows them too. The setting stays on this device.</string>
+    <!-- The card above the chat list that offers to restore a backup (docs/adr/0039-local-backup-and-restore.md).
+         %1$s is the backup's date, "12 Nov". -->
+    <string name="restore_prompt_title_folder">Restore from your backup of %1$s?</string>
+    <string name="restore_prompt_title_file">Restore settings from a backup?</string>
+    <string name="restore_prompt_body">Your settings, bookmarks, reminders, keyword alerts and snippets, kept on this phone only.</string>
+    <string name="restore_prompt_not_now">Not now</string>
+    <string name="restore_prompt_restore">Restore</string>
+    <string name="restore_prompt_choose">Choose file</string>
+</resources>

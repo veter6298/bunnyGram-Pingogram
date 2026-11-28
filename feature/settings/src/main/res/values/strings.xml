@@ -1,0 +1,1957 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <!-- A frozen account (`docs/DESIGN_SYSTEM.md` §6 "Frozen account"). %1$s is the date Telegram deletes the account. -->
+    <string name="settings_frozen_title">Your account is frozen</string>
+    <string name="settings_frozen_text">Telegram froze your account for breaking its terms of service. You can read your chats, but you can\'t send messages. Unless an appeal succeeds, Telegram deletes the account on %1$s.</string>
+    <string name="settings_frozen_text_no_date">Telegram froze your account for breaking its terms of service. You can read your chats, but you can\'t send messages until an appeal succeeds.</string>
+    <string name="settings_frozen_appeal">Appeal</string>
+    <!-- Spoken by screen readers for the back button of a settings page. -->
+    <string name="settings_back">Back</string>
+    <!-- The page beside Settings home on a wide window while no page is open. -->
+    <string name="settings_no_page_selected_title">Pick a setting</string>
+    <string name="settings_no_page_selected_body">The page you open shows here, beside your settings.</string>
+    <string name="settings_retry">Try again</string>
+    <!-- The button that closes a confirmation without doing anything. -->
+    <string name="settings_dialog_dismiss">Cancel</string>
+
+    <!-- The account's card at the top of Settings. %1$s is the username, without @. -->
+    <string name="settings_account_username">\@%1$s</string>
+    <!-- On the account's card when the account subscribes to Telegram Premium: a status, not an offer. -->
+    <!-- On the account's card instead of a phone number while the demo for app store reviewers shows (sample chats on the phone, no Telegram account). -->
+    <string name="settings_account_demo">Demo</string>
+    <string name="settings_account_premium">Premium</string>
+    <!-- Below the account card: another account's row says what a tap does for screen readers. -->
+    <string name="settings_add_account">Add account</string>
+    <!-- What tapping the account's card does, spoken by screen readers ("double-tap to edit profile"). -->
+    <string name="settings_edit_profile_button">Edit profile</string>
+    <!-- Snackbar on Settings after the profile was saved. -->
+    <string name="settings_profile_saved">Profile saved</string>
+
+    <!-- Settings home -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_appearance_summary">Theme, colors and contrast</string>
+    <string name="settings_chats">Chats</string>
+    <string name="settings_chats_summary">Sending, voice messages and swipes</string>
+    <string name="settings_section_voice_messages">Voice messages</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_summary">bunnyGram\'s own language</string>
+    <string name="settings_data_storage">Data and storage</string>
+    <string name="settings_data_storage_summary">Automatic download, storage usage</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_summary">Version, source code, license</string>
+    <string name="settings_privacy_security">Privacy and security</string>
+    <string name="settings_privacy_security_summary">Who can see you, blocked users, devices</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_summary">Messages, groups, channels, exceptions</string>
+    <string name="settings_log_out">Log out</string>
+    <string name="settings_log_out_summary">Remove this account from bunnyGram on this device</string>
+    <!-- Spoken by screen readers for the progress indicator while logging out. -->
+    <string name="settings_logging_out">Logging out</string>
+
+    <!-- Log out confirmation (FR-A8) -->
+    <string name="settings_log_out_dialog_title">Log out?</string>
+    <string name="settings_log_out_dialog_text">bunnyGram will delete this account\'s data from this device, including secret chats, which exist only here. Your other chats stay in your Telegram account, and you can log in again at any time.</string>
+    <string name="settings_log_out_dialog_confirm">Log out</string>
+
+    <!-- Appearance (FR-S2) -->
+    <!-- Spoken by screen readers for the progress indicator while the settings load. -->
+    <string name="settings_appearance_loading">Loading appearance settings</string>
+    <string name="settings_section_light_dark">Light and dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_amoled">AMOLED black</string>
+    <string name="settings_amoled_summary">Pure black backgrounds in dark theme</string>
+    <string name="settings_section_colors">Colors</string>
+    <!-- Settings → Appearance → Theme (docs/adr/0016-color-themes.md): the color theme: wallpaper colors or a basic color. -->
+    <!-- Settings → Appearance → Chat appearance (REQUIREMENTS.md FR-S1): how conversations look. The row on Appearance shows the
+         text size, the corners and the wallpaper, e.g. "110% text · Very rounded · No wallpaper" -->
+    <string name="settings_chat_appearance">Chat appearance</string>
+    <string name="settings_section_chats">Chats</string>
+    <string name="settings_chat_appearance_summary">%1$s text · %2$s · %3$s</string>
+    <string name="settings_chat_section_messages">Messages</string>
+    <!-- Experimental UI only (docs/DESIGN_SYSTEM.md §13.6): how the bubbles of a group's people are colored. -->
+    <string name="settings_group_bubbles">Group bubbles</string>
+    <!-- Experimental UI's Appearance page (docs/DESIGN_SYSTEM.md §13.10): the top bar's button that puts the look's settings back to their defaults -->
+    <string name="settings_appearance_reset">Reset</string>
+    <string name="settings_appearance_reset_done">Appearance reset</string>
+    <string name="settings_appearance_reset_undo">Undo</string>
+    <!-- After the chosen color theme's name: "Coral · Wallpaper colors are off" -->
+    <string name="settings_color_theme_status">" · %1$s"</string>
+    <string name="settings_wallpaper_colors_on">Wallpaper colors are on</string>
+    <string name="settings_wallpaper_colors_off">Wallpaper colors are off</string>
+    <!-- Opens the Theme page, with every theme and its preview -->
+    <string name="settings_color_theme_all">All themes</string>
+    <string name="settings_group_bubbles_automatic">Automatic</string>
+    <string name="settings_group_bubbles_automatic_summary">Colorful in groups of up to 50 members, tinted in bigger ones</string>
+    <string name="settings_group_bubbles_vivid">Vivid</string>
+    <string name="settings_group_bubbles_vivid_summary">Each person\'s bubbles in their color, their name above them</string>
+    <string name="settings_group_bubbles_tinted">Tinted</string>
+    <string name="settings_group_bubbles_tinted_summary">Bubbles barely tinted, names in each person\'s color</string>
+    <!-- Screen readers' description of the page's sample conversation -->
+    <string name="settings_chat_preview">Preview of a conversation with these settings</string>
+    <!-- The sample conversation: two messages from a friend and the user's reply -->
+    <string name="settings_chat_sample_first">Are you coming to the climbing wall on Sunday?</string>
+    <string name="settings_chat_sample_second">We start at nine 🧗</string>
+    <string name="settings_chat_sample_reply">Count me in! I\'ll bring snacks.</string>
+    <string name="settings_chat_text_size">Message text size</string>
+    <string name="settings_chat_bubble_corners">Bubble corners</string>
+    <!-- How round message bubbles are, from least to most: the steps of a slider -->
+    <string name="settings_chat_corners_medium">Slightly rounded</string>
+    <string name="settings_chat_corners_large">Rounded</string>
+    <string name="settings_chat_corners_large_increased">More rounded</string>
+    <string name="settings_chat_corners_extra_large">Very rounded</string>
+    <string name="settings_chat_corners_extra_large_increased">Most rounded</string>
+    <!-- Chat wallpapers, drawn from the current theme's colors: none, a plain gray, a tint of the theme's main, second
+         or third color, or a gradient between two of them. Also the "No wallpaper" of the Appearance row's summary -->
+    <string name="settings_chat_wallpaper_none">No wallpaper</string>
+    <string name="settings_chat_wallpaper_neutral">Gray</string>
+    <string name="settings_chat_wallpaper_primary">Main color</string>
+    <string name="settings_chat_wallpaper_secondary">Second color</string>
+    <string name="settings_chat_wallpaper_tertiary">Third color</string>
+    <string name="settings_chat_wallpaper_primary_tertiary">Main to third color</string>
+    <string name="settings_chat_wallpaper_secondary_primary">Second to main color</string>
+    <string name="settings_chat_wallpaper_tertiary_secondary">Third to second color</string>
+    <string name="settings_chat_wallpaper_neutral_primary">Gray to main color</string>
+    <string name="settings_chat_wallpaper_light">Light theme</string>
+    <string name="settings_chat_wallpaper_dark">Dark theme</string>
+    <string name="settings_chat_wallpaper_photo_number">Photo wallpaper %1$d</string>
+    <string name="settings_chat_wallpaper_pattern">Pattern %1$d</string>
+    <string name="settings_chat_wallpaper_installed_failed">Couldn\'t load Telegram\'s wallpapers. Try again</string>
+    <string name="settings_chat_wallpaper_upload_note">Your photo is uploaded to Telegram, so it\'s your wallpaper in your other Telegram apps too.</string>
+    <string name="settings_chat_wallpaper_apply">Apply</string>
+    <string name="settings_chat_wallpaper_blur">Blur</string>
+    <string name="settings_chat_wallpaper_blur_summary">Softens the photo behind your messages</string>
+    <string name="settings_chat_wallpaper_dimming">Dimming in dark theme</string>
+    <string name="settings_chat_wallpaper_title">Wallpaper for this chat</string>
+    <string name="settings_chat_wallpaper_footer">Telegram\'s wallpapers and your photos are saved to your Telegram account, for light and dark theme apart, and show in your other Telegram apps too. The colors stay on this phone.</string>
+    <string name="settings_wallpaper_title">Wallpaper</string>
+    <string name="settings_wallpaper_title_chat">Wallpaper for %1$s</string>
+    <string name="settings_wallpaper_reset">Reset to default</string>
+    <string name="settings_wallpaper_choose_photo">Choose a photo</string>
+    <string name="settings_wallpaper_summary_photo">Photo</string>
+    <string name="settings_wallpaper_summary_pattern">Pattern</string>
+    <string name="settings_wallpaper_summary_fill">Colors</string>
+    <string name="settings_wallpaper_apply_title">Apply wallpaper</string>
+    <string name="settings_wallpaper_apply_for_me">Apply for me</string>
+    <string name="settings_wallpaper_apply_for_both">Apply for me and %1$s</string>
+    <string name="settings_wallpaper_apply_for_both_unnamed">Apply for both of you</string>
+    <string name="settings_wallpaper_requires_premium">Requires Telegram Premium</string>
+    <!-- The wallpaper page's preview: a sample contact's name, its date chip and the composer's hint. -->
+    <string name="settings_wallpaper_preview_name">Meera</string>
+    <string name="settings_wallpaper_preview_date">Today</string>
+    <string name="settings_wallpaper_preview_composer">Message</string>
+    <string name="settings_color_theme">Theme</string>
+    <string name="settings_color_theme_section_wallpaper">Wallpaper colors</string>
+    <string name="settings_color_theme_section_basic">Basic colors</string>
+    <!-- The name of each theme, on its chip for screen readers and under "Theme" in Appearance. -->
+    <string name="settings_color_theme_wallpaper">Wallpaper colors</string>
+    <string name="settings_color_theme_pingogram" translatable="false">bunnyGram</string>
+    <string name="settings_color_theme_blue">Blue</string>
+    <string name="settings_color_theme_teal">Teal</string>
+    <string name="settings_color_theme_green">Green</string>
+    <string name="settings_color_theme_lime">Lime</string>
+    <string name="settings_color_theme_yellow">Yellow</string>
+    <string name="settings_color_theme_orange">Orange</string>
+    <string name="settings_color_theme_red">Red</string>
+    <string name="settings_color_theme_pink">Pink</string>
+    <string name="settings_color_theme_purple">Purple</string>
+    <string name="settings_color_theme_indigo">Indigo</string>
+    <string name="settings_color_theme_brown">Brown</string>
+    <string name="settings_color_theme_coral">Coral</string>
+    <string name="settings_color_theme_monochrome">Monochrome</string>
+    <!-- What screen readers hear for the live preview at the top of the Theme page; %1$s is the theme's name. -->
+    <string name="settings_color_theme_preview">Preview of the %1$s theme: a chat, two messages and a button</string>
+    <!-- Sample content of the preview: a contact's name, the last message, its time, two messages and a button. -->
+    <string name="settings_color_theme_sample_name">Ada Lovelace</string>
+    <string name="settings_color_theme_sample_preview">See you at the ferry?</string>
+    <string name="settings_color_theme_sample_incoming">Running ten minutes late</string>
+    <string name="settings_color_theme_sample_outgoing">No rush, I saved you a seat</string>
+    <string name="settings_color_theme_sample_button">Send</string>
+    <string name="settings_contrast">Contrast</string>
+    <string name="settings_contrast_standard">Standard</string>
+    <string name="settings_contrast_medium">Medium</string>
+    <string name="settings_contrast_high">High</string>
+    <!-- Android 14+, where the system's contrast setting applies to every app. -->
+    <string name="settings_contrast_follows_system">Follows your device\'s contrast setting</string>
+    <!-- Before Android 14, wallpaper colors have no contrast levels. -->
+    <!-- %1$s is the theme's name, e.g. "bunnyGram". -->
+    <string name="settings_contrast_fallback_theme">Medium and high contrast use the %1$s theme instead of your wallpaper\'s colors</string>
+
+    <!-- Language (FR-S1, per-app language) -->
+    <!-- Spoken by screen readers for the progress indicator while the languages load. -->
+    <string name="settings_language_loading">Loading languages</string>
+    <string name="settings_section_app_language">App language</string>
+    <!-- The choice that follows the device's language; the device's language, named in itself, shows below it. -->
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_footer">Text that bunnyGram has no translation for yet shows in English.</string>
+    <!-- Android 13+: the heading above the row that opens Android's own app language settings. -->
+    <string name="settings_section_android">Android</string>
+    <string name="settings_language_android_settings">App language in Android settings</string>
+    <string name="settings_language_android_settings_summary">The same choice, where Android lists every app\'s language</string>
+
+    <!-- Data and storage -->
+    <string name="settings_section_auto_download">Automatic download</string>
+    <string name="settings_auto_download_mobile">Mobile data</string>
+    <string name="settings_auto_download_wifi">Wi-Fi</string>
+    <string name="settings_auto_download_roaming">Roaming</string>
+    <!-- A network's summary when nothing downloads by itself on it. -->
+    <string name="settings_auto_download_nothing">Nothing</string>
+    <!-- Items of a network's summary, joined in the language's list format, e.g. "Photos, Videos up to 10 MB and
+         Files up to 3 MB". %1$s is a size such as "10 MB". -->
+    <string name="settings_auto_download_list_photos">Photos</string>
+    <string name="settings_auto_download_list_videos">Videos up to %1$s</string>
+    <string name="settings_auto_download_list_files">Files up to %1$s</string>
+    <string name="settings_auto_download_list_voice">Voice and video messages</string>
+    <string name="settings_auto_download_data_saver_footer">Data Saver is on: on mobile data, media downloads only when you tap it</string>
+    <string name="settings_auto_download_reset">Reset automatic download</string>
+    <string name="settings_auto_download_reset_summary">Back to what downloads by itself at first, on every network</string>
+    <string name="settings_auto_download_reset_done">Automatic download reset</string>
+    <!-- The automatic download page of one kind of network. -->
+    <string name="settings_auto_download_section">Download automatically</string>
+    <string name="settings_auto_download_photos">Photos</string>
+    <string name="settings_auto_download_photos_summary">At the size they show in chats</string>
+    <string name="settings_auto_download_videos">Videos and GIFs</string>
+    <string name="settings_auto_download_videos_summary">So they play at once</string>
+    <string name="settings_auto_download_video_limit">Largest video</string>
+    <string name="settings_auto_download_files">Files</string>
+    <string name="settings_auto_download_files_summary">Documents and music</string>
+    <string name="settings_auto_download_file_limit">Largest file</string>
+    <string name="settings_auto_download_voice">Voice and video messages</string>
+    <string name="settings_auto_download_voice_summary">So they play at once</string>
+    <!-- A size limit: %1$s is a number such as "10" or "2". -->
+    <string name="settings_size_megabytes">%1$s MB</string>
+    <string name="settings_size_gigabytes">%1$s GB</string>
+    <!-- %1$s is a size such as "10 MB". -->
+    <string name="settings_auto_download_up_to">Up to %1$s</string>
+    <string name="settings_auto_download_footer">Stickers, profile photos and previews always download. Everything else downloads when you tap it.</string>
+    <string name="settings_auto_download_data_saver">Data Saver is on</string>
+    <string name="settings_auto_download_data_saver_summary">Media downloads only when you tap it, until you turn Data Saver off or let bunnyGram use data freely in Android\'s settings</string>
+
+    <!-- Data and storage → Sending -->
+    <string name="settings_section_sending">Sending</string>
+    <string name="settings_section_calls">Calls</string>
+    <string name="settings_call_data_saving">Use less data for calls</string>
+    <string name="settings_call_data_saving_summary">The video you send in calls goes at most at 360p. Voice stays as it is.</string>
+    <string name="settings_call_data_saving_never">Never</string>
+    <string name="settings_call_data_saving_mobile">Mobile data</string>
+    <string name="settings_call_data_saving_always">Always</string>
+    <string name="settings_photos_original">Send photos in original quality</string>
+    <string name="settings_photos_original_summary">Photos and videos from the gallery go as files, at their full size and quality, without their location or camera details. You can change it when you send them.</string>
+
+    <!-- Power saving -->
+    <string name="settings_power_saving">Power saving</string>
+    <string name="settings_power_saving_summary">Animations and videos that play by themselves</string>
+    <string name="settings_power_saving_section_mode">Turn on</string>
+    <string name="settings_power_saving_off">Off</string>
+    <string name="settings_power_saving_with_battery_saver">With Battery Saver</string>
+    <string name="settings_power_saving_always">Always</string>
+    <string name="settings_power_saving_mode_footer">Power saving stops what plays by itself, so the battery lasts longer.</string>
+    <string name="settings_power_saving_section_parts">While on</string>
+    <string name="settings_power_saving_stickers">Stop animated stickers and emoji</string>
+    <string name="settings_power_saving_stickers_summary">They show still, as their first frame</string>
+    <string name="settings_power_saving_autoplay">Stop autoplay</string>
+    <string name="settings_power_saving_autoplay_summary">Videos and GIFs wait for you to tap play</string>
+    <string name="settings_power_saving_calls">Stop call screen animations</string>
+    <string name="settings_power_saving_calls_summary">The avatar of a ringing call and the speaking rings stand still</string>
+    <!-- Experimental UI (docs/DESIGN_SYSTEM.md §13.10): the card at the top of Power saving -->
+    <string name="settings_power_saving_now">Right now</string>
+    <string name="settings_power_saving_card_battery_saver_on">Battery Saver is on</string>
+    <string name="settings_power_saving_card_battery_saver_off">Battery Saver is off</string>
+    <string name="settings_power_saving_card_off">Power saving is off</string>
+    <string name="settings_power_saving_card_with_battery_saver">Power saving follows Battery Saver</string>
+    <string name="settings_power_saving_card_always">Power saving is always on</string>
+    <string name="settings_power_saving_card_saving">Saving power now</string>
+    <string name="settings_power_saving_card_normal">Everything plays normally</string>
+    <!-- Experimental UI (docs/DESIGN_SYSTEM.md §13.10): the card at the top of Privacy and security -->
+    <string name="settings_privacy_checkup">Privacy checkup</string>
+    <!-- How many privacy settings are open to everybody. %1$d is the count, drawn large where it stands in the
+         sentence: keep it in every form, before or after the words as the language needs. -->
+    <plurals name="settings_privacy_checkup_what">
+        <item quantity="one">%1$d thing anyone on Telegram can see</item>
+        <item quantity="other">%1$d things anyone on Telegram can see</item>
+    </plurals>
+    <string name="settings_privacy_checkup_review">Review</string>
+    <string name="settings_privacy_checkup_not_now">Not now</string>
+    <!-- Experimental UI: after the storage bunnyGram takes, "1.2 GB used on this device" -->
+    <string name="settings_storage_used_on_device">used on this device</string>
+    <!-- Experimental UI (docs/DESIGN_SYSTEM.md §13.10): About's buttons, which open this version's release notes and the latest release on GitHub in the browser -->
+    <string name="settings_about_whats_new">What\'s new</string>
+    <string name="settings_about_check_updates">Check for updates</string>
+    <string name="settings_power_saving_parts_footer">Android’s “Remove animations” setting works on its own too, whatever is set here.</string>
+
+    <!-- Spoken by screen readers for the progress indicator while the storage usage loads. -->
+    <string name="settings_storage_usage_loading">Loading storage usage</string>
+    <string name="settings_storage_files">Downloaded files</string>
+    <!-- %1$s is a size such as "1.5 GB", %2$s a file count such as "3,456 files". -->
+    <string name="settings_storage_database">Database</string>
+    <!-- %1$s is a size such as "85 MB". -->
+    <string name="settings_section_cache">Cache</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <!-- Spoken by screen readers for the progress indicator while the cache is cleared. -->
+    <string name="settings_clearing_cache">Clearing cache</string>
+    <string name="settings_clear_cache_dialog_title">Clear cache?</string>
+    <string name="settings_clear_cache_dialog_text">Downloaded photos, videos, voice messages, music and files will be removed from this device. They stay in your chats and download again when you open them. Secret chats aren\'t affected.</string>
+    <string name="settings_clear_cache_dialog_confirm">Clear cache</string>
+    <!-- Data and storage → Cache: the drafts the account keeps on Telegram (td_api.tl clearAllDraftMessages). -->
+    <string name="settings_delete_drafts">Delete cloud drafts</string>
+    <string name="settings_delete_drafts_summary">Unsent messages saved in your chats, on all your devices</string>
+    <string name="settings_delete_drafts_running">Deleting cloud drafts</string>
+    <string name="settings_delete_drafts_dialog_title">Delete all cloud drafts?</string>
+    <string name="settings_delete_drafts_dialog_text">The messages you started and didn\'t send will be deleted from all your chats, on all your devices. Drafts of secret chats stay on this device.</string>
+    <string name="settings_delete_drafts_dialog_confirm">Delete</string>
+    <string name="settings_delete_drafts_done">Cloud drafts deleted</string>
+    <!-- Snackbar after clearing the cache. %1$s is a size such as "1.5 GB". -->
+    <string name="settings_clear_cache_done">Cleared %1$s</string>
+    <string name="settings_clear_cache_nothing">There was nothing to clear</string>
+
+    <!-- Privacy and security (FR-S1) -->
+    <!-- Spoken by screen readers for the progress indicator while the page loads. -->
+    <string name="settings_privacy_security_loading">Loading privacy and security settings</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_security">Security</string>
+    <string name="settings_section_contacts">Contacts</string>
+    <!-- Contacts sync (docs/adr/0011-contacts-sync.md): the summaries say honestly what it sends. -->
+    <string name="settings_contact_sync">Sync contacts</string>
+    <string name="settings_contact_sync_off">Send your phone\'s contacts to Telegram to find who uses it. Off</string>
+    <string name="settings_contact_sync_on">On. Your phone\'s names and numbers go to Telegram when you open Contacts and when you sync</string>
+    <!-- Privacy and security → Contacts: TDLib's option disable_top_chats. -->
+    <string name="settings_frequent_contacts">Suggest frequent contacts</string>
+    <string name="settings_frequent_contacts_summary">Search shows the people you write to most. Turning this off clears them.</string>
+    <string name="settings_contact_sync_paused">Paused: bunnyGram can no longer read your contacts. Allow it on the Contacts tab or in Android\'s settings</string>
+    <string name="settings_privacy_phone_number">Phone number</string>
+    <string name="settings_privacy_last_seen">Last seen and online</string>
+    <string name="settings_privacy_profile_photo">Profile photos</string>
+    <string name="settings_privacy_bio">Bio</string>
+    <string name="settings_privacy_birthdate">Birthday</string>
+    <string name="settings_privacy_forwarded_messages">Forwarded messages</string>
+    <string name="settings_privacy_calls">Calls</string>
+    <string name="settings_privacy_chat_invites">Invitations to groups and channels</string>
+    <string name="settings_privacy_voice_messages">Voice and video messages</string>
+    <string name="settings_privacy_everybody">Everybody</string>
+    <string name="settings_privacy_contacts">My contacts</string>
+    <string name="settings_privacy_nobody">Nobody</string>
+    <!-- A privacy choice that has exceptions. %1$s is the choice, such as "My contacts". -->
+    <string name="settings_privacy_with_exceptions">%1$s + exceptions</string>
+    <string name="settings_blocked_users">Blocked users</string>
+    <string name="settings_blocked_users_none">Nobody is blocked</string>
+    <!-- %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_blocked_users_count">
+        <item quantity="one">%1$s blocked</item>
+        <item quantity="other">%1$s blocked</item>
+    </plurals>
+    <string name="settings_active_sessions">Devices</string>
+    <!-- %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_active_sessions_count">
+        <item quantity="one">%1$s session, this device</item>
+        <item quantity="other">%1$s sessions, including this device</item>
+    </plurals>
+    <string name="settings_two_step_verification">Two-step verification</string>
+    <string name="settings_two_step_verification_off">Off. Logging in on a new device needs only a code.</string>
+    <string name="settings_two_step_verification_on_recovery_email">On, with a recovery email</string>
+    <string name="settings_two_step_verification_on_no_recovery_email">On, without a recovery email</string>
+    <!-- %1$s is a masked email address such as "a***@g***.com". -->
+    <string name="settings_two_step_verification_pending_email">On. Waiting for the code sent to %1$s to confirm it as the recovery email.</string>
+    <!-- Follows the state of two-step verification. %1$s is a date and time such as "Mar 17, 2026, 9:41 AM". -->
+    <string name="settings_two_step_verification_pending_reset">A reset of the password was requested. The password can be reset after %1$s.</string>
+
+    <!-- The two-step verification page and its flows (FR-S1) -->
+    <string name="settings_two_step_loading">Loading two-step verification</string>
+    <string name="settings_two_step_about">Telegram asks for this password, as well as the code, whenever your account logs in on a new device.</string>
+    <string name="settings_two_step_about_pending">The password takes effect once its recovery email is confirmed.</string>
+    <string name="settings_two_step_set_password">Set password</string>
+    <string name="settings_two_step_change_password">Change password</string>
+    <string name="settings_two_step_turn_off">Turn off</string>
+    <string name="settings_two_step_section_password">Password</string>
+    <string name="settings_two_step_section_recovery_email">Recovery email</string>
+    <string name="settings_two_step_recovery_email">Recovery email</string>
+    <string name="settings_two_step_change_recovery_email">Change recovery email</string>
+    <string name="settings_two_step_add_recovery_email">Add recovery email</string>
+    <string name="settings_two_step_recovery_email_set">Set. A forgotten password can be reset with a code sent there.</string>
+    <string name="settings_two_step_recovery_email_not_set">Not set. Without one, resetting a forgotten password takes days.</string>
+    <string name="settings_two_step_enter_email_code">Enter the code</string>
+    <!-- %1$s is a masked email address such as "a***@g***.com". -->
+    <string name="settings_two_step_email_code_sent_to">Sent to %1$s to confirm it</string>
+    <string name="settings_two_step_cancel_email">Don\'t use this address</string>
+    <string name="settings_two_step_section_reset">Password reset</string>
+    <string name="settings_two_step_reset_requested">Reset requested</string>
+    <!-- %1$s is a date and time such as "Mar 17, 2026, 9:41 AM". -->
+    <string name="settings_two_step_reset_after">The password can be reset after %1$s.</string>
+    <string name="settings_two_step_reset_ready">The waiting period is over: the password can be reset now.</string>
+    <string name="settings_two_step_reset_now">Reset password now</string>
+    <string name="settings_two_step_cancel_reset">Cancel reset</string>
+    <string name="settings_two_step_turn_off_title_short">Turn off password</string>
+    <string name="settings_two_step_turn_off_title">Turn off two-step verification?</string>
+    <string name="settings_two_step_turn_off_text">Logging in on a new device will need only the code. The recovery email is removed too.</string>
+    <string name="settings_two_step_reset_title">Reset password?</string>
+    <string name="settings_two_step_reset_text">Telegram removes the password and the recovery email after a waiting period of several days, and two-step verification turns off. Your chats stay, and you can cancel the reset until then.</string>
+    <string name="settings_two_step_reset_now_text">The password and the recovery email are removed, and two-step verification turns off.</string>
+    <string name="settings_two_step_reset_confirm">Reset</string>
+    <string name="settings_two_step_done_password_set">Two-step verification is on</string>
+    <string name="settings_two_step_done_password_changed">Password changed</string>
+    <string name="settings_two_step_done_password_removed">Two-step verification is off</string>
+    <string name="settings_two_step_done_email_confirmed">Recovery email confirmed</string>
+    <string name="settings_two_step_done_password_recovered">New password set</string>
+    <string name="settings_two_step_done_reset_requested">Reset requested. The password can be reset after the waiting period.</string>
+    <string name="settings_two_step_email_cancelled">The address waiting for its code is no longer used</string>
+    <string name="settings_two_step_reset_cancelled">Reset cancelled</string>
+    <!-- %1$s is a date and time such as "Mar 17, 2026, 9:41 AM". -->
+    <string name="settings_two_step_reset_declined">Telegram declined the reset. Try again after %1$s.</string>
+    <string name="settings_two_step_code_resent">Code sent again</string>
+    <string name="settings_two_step_title_forgot">Forgot password</string>
+    <string name="settings_two_step_current_password_text">Enter your current password.</string>
+    <!-- %1$s is the hint the user gave for their password. -->
+    <string name="settings_two_step_hint_is">Hint: %1$s</string>
+    <string name="settings_two_step_new_password_text">Choose a password that Telegram asks for whenever your account logs in on a new device.</string>
+    <string name="settings_two_step_hint_text">A hint helps you remember the password. It shows to anyone who tries to log in with your number, so don\'t give the password away.</string>
+    <string name="settings_two_step_recovery_email_text">If you forget the password, a code sent to this address resets it. Telegram sends it a code now to confirm it.</string>
+    <!-- %1$s is a masked email address such as "a***@g***.com". -->
+    <string name="settings_two_step_email_code_text">Enter the code Telegram sent to %1$s.</string>
+    <string name="settings_two_step_email_code_text_unknown">Enter the code Telegram sent to your recovery email.</string>
+    <!-- %1$s is a masked email address such as "a***@g***.com". -->
+    <string name="settings_two_step_recovery_code_text">Enter the code Telegram sent to %1$s to reset your password.</string>
+    <string name="settings_two_step_reset_step_text">Without a recovery email you can access, Telegram can reset your password after a waiting period of several days. Your chats stay, and you can cancel the reset on the two-step verification page until then.</string>
+    <string name="settings_two_step_label_password">Password</string>
+    <string name="settings_two_step_label_new_password">New password</string>
+    <string name="settings_two_step_label_repeat_password">Repeat password</string>
+    <string name="settings_two_step_label_hint">Hint (optional)</string>
+    <string name="settings_two_step_label_email">Email address</string>
+    <string name="settings_two_step_label_code">Code</string>
+    <string name="settings_two_step_next">Next</string>
+    <string name="settings_two_step_save">Save</string>
+    <string name="settings_two_step_skip">Skip</string>
+    <string name="settings_two_step_forgot_password">Forgot password?</string>
+    <string name="settings_two_step_resend_code">Resend code</string>
+    <string name="settings_two_step_no_access">Can\'t access it?</string>
+    <string name="settings_two_step_reset_password">Reset password</string>
+    <string name="settings_two_step_error_passwords_differ">The passwords are not the same</string>
+    <string name="settings_two_step_error_hint_is_password">The hint can\'t be the password itself</string>
+    <!-- %1$s is a duration such as "42 seconds" or "3 hours". -->
+    <string name="settings_two_step_flood_wait">Too many attempts. Try again in %1$s.</string>
+
+    <!-- A privacy setting (FR-S1) -->
+    <!-- Spoken by screen readers for the progress indicator while the setting loads. -->
+    <string name="settings_privacy_setting_loading">Loading privacy setting</string>
+    <!-- Spoken by screen readers for the progress indicator while a choice is saved. -->
+    <string name="settings_privacy_setting_saving">Saving</string>
+    <string name="settings_privacy_phone_number_question">Who can see my phone number</string>
+    <string name="settings_privacy_last_seen_question">Who can see when I was last online</string>
+    <string name="settings_privacy_profile_photo_question">Who can see my profile photos</string>
+    <string name="settings_privacy_bio_question">Who can see my bio</string>
+    <string name="settings_privacy_birthdate_question">Who can see my birthday</string>
+    <string name="settings_section_privacy_read_time">Read time</string>
+    <string name="settings_privacy_exceptions_loading">Loading exceptions</string>
+    <string name="settings_privacy_exceptions_add">Add users or groups</string>
+    <string name="settings_privacy_exceptions_search">Search chats</string>
+    <string name="settings_privacy_exceptions_group">Group</string>
+    <string name="settings_privacy_exceptions_remove">Remove</string>
+    <!-- For screen readers: the "Remove" button of an exception's row; %1$s is the user's or group's name. -->
+    <string name="settings_privacy_exceptions_remove_label">Remove %1$s</string>
+    <string name="settings_privacy_exceptions_always_note">These people, and the members of these groups, are always allowed, whatever you chose.</string>
+    <string name="settings_privacy_exceptions_never_note">These people, and the members of these groups, are never allowed, whatever you chose.</string>
+    <string name="settings_privacy_exceptions_none">Add users or groups</string>
+    <string name="settings_privacy_new_chats">Messages</string>
+    <string name="settings_privacy_new_chats_loading">Loading who can message you</string>
+    <string name="settings_privacy_new_chats_question">Who can message me</string>
+    <string name="settings_privacy_new_chats_contacts">My contacts and Telegram Premium users</string>
+    <string name="settings_privacy_new_chats_premium">Telegram lets only Telegram Premium subscribers choose this</string>
+    <string name="settings_privacy_new_chats_note">People who are not your contacts can start a chat with you only if you let them. Telegram Premium subscribers can always write first. Chats you have keep going either way.</string>
+    <plurals name="settings_privacy_new_chats_paid">
+        <item quantity="one">Non-contacts pay %1$s Telegram Star for each message, as set in another app.</item>
+        <item quantity="other">Non-contacts pay %1$s Telegram Stars for each message, as set in another app.</item>
+    </plurals>
+    <string name="settings_privacy_read_time">Show my read time</string>
+    <string name="settings_privacy_read_time_summary">When you read messages in private chats</string>
+    <string name="settings_privacy_read_time_note">People who can see when you were last online always see your read time. If you hide it, you don\'t see other people\'s read time either, unless you have Telegram Premium.</string>
+    <string name="settings_privacy_forwarded_messages_question">Whose forwards of my messages link to my account</string>
+    <string name="settings_privacy_calls_question">Who can call me</string>
+    <string name="settings_privacy_chat_invites_question">Who can add me to groups and channels</string>
+    <string name="settings_privacy_voice_messages_question">Who can send me voice and video messages</string>
+    <string name="settings_privacy_premium_note">Only Telegram Premium subscribers can limit who sends them voice and video messages.</string>
+    <string name="settings_section_privacy_exceptions">Exceptions</string>
+    <string name="settings_privacy_always_allowed">Always allowed</string>
+    <string name="settings_privacy_never_allowed">Never allowed</string>
+    <!-- %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_privacy_user_count">
+        <item quantity="one">%1$s user</item>
+        <item quantity="other">%1$s users</item>
+    </plurals>
+    <!-- Members of these groups. %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_privacy_group_count">
+        <item quantity="one">members of %1$s group</item>
+        <item quantity="other">members of %1$s groups</item>
+    </plurals>
+    <string name="settings_privacy_premium_users">Telegram Premium subscribers</string>
+    <string name="settings_privacy_exceptions_note">Exceptions stay as they are when you change the choice above.</string>
+
+    <!-- Blocked users (FR-S1) -->
+    <!-- Spoken by screen readers for the progress indicators while blocked users load. -->
+    <string name="settings_blocked_users_loading">Loading blocked users</string>
+    <string name="settings_blocked_users_empty_title">Nobody is blocked</string>
+    <string name="settings_blocked_users_empty_body">Blocked users and chats can\'t message you or see when you\'re online.</string>
+    <!-- The heading above the list. %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_blocked_users_header">
+        <item quantity="one">%1$s blocked user or chat</item>
+        <item quantity="other">%1$s blocked users and chats</item>
+    </plurals>
+    <!-- Spoken by screen readers for the button that unblocks someone. %1$s is their name. -->
+    <string name="settings_unblock">Unblock %1$s</string>
+    <!-- The button at the end of a blocked user's or chat's row that unblocks them. -->
+    <string name="settings_unblock_button">Unblock</string>
+    <!-- Spoken by screen readers for the progress indicator while someone is unblocked. %1$s is their name. -->
+    <string name="settings_unblocking">Unblocking %1$s</string>
+    <!-- Snackbar after unblocking someone. %1$s is their name. -->
+    <string name="settings_unblocked">%1$s unblocked</string>
+    <string name="settings_unblock_undo">Undo</string>
+    <!-- %1$s is a username without @. -->
+    <string name="settings_blocked_username">\@%1$s</string>
+
+    <!-- Active sessions (FR-S1) -->
+    <!-- Spoken by screen readers for the progress indicator while the sessions load. -->
+    <string name="settings_sessions_loading">Loading active sessions</string>
+    <string name="settings_section_this_device">This device</string>
+    <string name="settings_section_new_logins">New logins</string>
+    <string name="settings_section_other_sessions">Other sessions</string>
+    <string name="settings_session_unknown_device">Unknown device</string>
+    <!-- Two parts of a session's description, such as "bunnyGram 0.3.0" and "Android 15", or a place and a time. -->
+    <string name="settings_session_parts">%1$s · %2$s</string>
+    <string name="settings_session_online">Online</string>
+    <string name="settings_session_new_login">New login</string>
+    <string name="settings_session_password_pending">Waiting for the two-step verification password</string>
+    <string name="settings_session_confirm">Yes, it\'s me</string>
+    <string name="settings_session_not_me">No, terminate</string>
+    <!-- What tapping another session does, spoken by screen readers ("double-tap to terminate"). -->
+    <string name="settings_session_terminate">Terminate</string>
+    <!-- Spoken by screen readers for the progress indicator while a session is terminated or confirmed. -->
+    <string name="settings_session_busy">Working on this session</string>
+    <string name="settings_new_logins_note">Confirm a login only if it\'s yours. If it isn\'t, terminate it.</string>
+    <string name="settings_terminate_all">Terminate all other sessions</string>
+    <string name="settings_terminate_all_summary">Log out every device but this one</string>
+    <!-- Spoken by screen readers for the progress indicator while the other sessions are terminated. -->
+    <string name="settings_terminating_all">Terminating all other sessions</string>
+    <!-- How long sessions stay without activity. %1$s is a duration such as "6 months". -->
+    <string name="settings_sessions_ttl_section">Automatically end inactive sessions</string>
+    <string name="settings_sessions_ttl_footer">Telegram ends a session after it goes unused for this long.</string>
+    <string name="settings_sessions_swipe_footer">Tap a session, or swipe it toward the start, to end it.</string>
+    <string name="settings_session_swipe_end">End session</string>
+    <plurals name="settings_sessions_ttl_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="settings_sessions_ttl_months">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="settings_sessions_ttl_weeks">
+        <item quantity="one">%1$d week</item>
+        <item quantity="other">%1$d weeks</item>
+    </plurals>
+    <plurals name="settings_sessions_ttl_years">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+    <string name="settings_terminate_session_dialog_title">Terminate this session?</string>
+    <!-- %1$s is a device such as "Example Phone 8". -->
+    <string name="settings_terminate_session_dialog_text">%1$s will be logged out of your Telegram account.</string>
+    <string name="settings_terminate_session_dialog_confirm">Terminate</string>
+    <string name="settings_terminate_all_dialog_title">Terminate all other sessions?</string>
+    <string name="settings_terminate_all_dialog_text">Every device but this one will be logged out of your Telegram account.</string>
+    <string name="settings_terminate_all_dialog_confirm">Terminate all</string>
+    <string name="settings_session_terminated">Session terminated</string>
+    <string name="settings_other_sessions_terminated">All other sessions terminated</string>
+    <string name="settings_session_confirmed">Login confirmed</string>
+    <!-- Telegram refused (error 406), most likely because this device logged in recently. -->
+    <string name="settings_terminate_refused">Telegram didn\'t allow this. A device that logged in recently may have to wait before it can terminate other sessions.</string>
+
+    <!-- About -->
+    <string name="settings_section_app">App</string>
+    <string name="settings_about_app_name" translatable="false">bunnyGram</string>
+    <!-- %1$s is the version, such as "0.3.0". -->
+    <string name="settings_about_version">Version %1$s</string>
+    <string name="settings_about_source_code">Source code</string>
+    <string name="settings_about_source_code_summary">github.com/kyra-labs/pingogram-android</string>
+    <!-- Opens bunnyGram's own privacy policy (its website) in the browser; Telegram's has its own on the first screen. -->
+    <string name="settings_about_privacy_policy">Privacy policy</string>
+    <!-- Under "Privacy policy" in About. -->
+    <string name="settings_about_privacy_policy_summary">What bunnyGram does with your data</string>
+    <string name="settings_about_license">License</string>
+    <string name="settings_about_license_summary">GNU General Public License v3.0 or later</string>
+    <string name="settings_about_unofficial">bunnyGram is an unofficial Telegram client built on TDLib. It is not affiliated with Telegram.</string>
+    <string name="settings_about_licenses">Open-source licenses</string>
+    <string name="settings_about_licenses_summary">Libraries, fonts and icons</string>
+    <!-- Android 12+: opens Android's "Open by default" settings, where "Open supported links" lets bunnyGram open
+         t.me links instead of the browser (docs/adr/0013-deep-links.md) -->
+    <string name="settings_about_open_links">Open Telegram links</string>
+    <string name="settings_about_open_links_summary">Let bunnyGram open t.me links: turn on \"Open supported links\" in Android\'s settings</string>
+    <string name="settings_about_feedback">Send feedback or report a bug</string>
+    <string name="settings_about_feedback_summary">Prepares a report that you read and share yourself</string>
+
+    <!-- Open-source licenses (FR-S1, About) -->
+    <!-- Spoken by screen readers for the progress indicator while the list of libraries loads. -->
+    <string name="settings_licenses_loading">Loading licenses</string>
+    <!-- Above the list of libraries. %1$s is how many there are, formatted, such as "141". -->
+    <plurals name="settings_licenses_header">
+        <item quantity="one">%1$s library</item>
+        <item quantity="other">%1$s libraries</item>
+    </plurals>
+    <!-- Below a library's name. %1$s is its version, such as "1.5.0", %2$s its licenses, such as "Apache License 2.0". -->
+    <string name="settings_licenses_library_summary">%1$s · %2$s</string>
+    <string name="settings_licenses_intro">bunnyGram is built with these open-source libraries, fonts and icons. Tap one to read its license.</string>
+    <!-- Spoken by screen readers for the progress indicator while a library's page loads. -->
+    <string name="settings_license_loading">Loading license</string>
+    <string name="settings_license_version">Version</string>
+    <!-- A library's Maven coordinates, such as "androidx.compose.material3:material3". -->
+    <string name="settings_license_artifact">Artifact</string>
+    <string name="settings_license_developers">Developers</string>
+    <string name="settings_license_website">Website</string>
+    <!-- Opens a license's text on the web, in the browser. -->
+    <string name="settings_license_online">Read online</string>
+    <!-- Instead of a license's text, where the app has none. -->
+    <string name="settings_license_text_missing">This license\'s text is published online.</string>
+
+    <!-- Edit profile (FR-S1, Account) -->
+    <string name="settings_edit_profile">Edit profile</string>
+    <!-- Spoken by screen readers for the progress indicator while the profile loads. -->
+    <string name="settings_edit_profile_loading">Loading your profile</string>
+    <!-- The top bar action that saves the changed name, username and bio. -->
+    <string name="settings_edit_profile_save">Save</string>
+    <!-- Spoken by screen readers for the progress indicator in place of Save while saving. -->
+    <string name="settings_edit_profile_saving">Saving</string>
+    <!-- Spoken by screen readers for the profile photo. -->
+    <string name="settings_profile_photo">Your profile photo</string>
+    <string name="settings_remove_photo_dialog_title">Remove profile photo?</string>
+    <string name="settings_remove_photo_dialog_text">Your current profile photo will be deleted. If you had an earlier one, it becomes your profile photo again.</string>
+    <string name="settings_remove_photo_dialog_confirm">Remove</string>
+
+    <string name="settings_section_profile_name">Name</string>
+    <string name="settings_profile_first_name">First name</string>
+    <string name="settings_profile_last_name">Last name (optional)</string>
+    <string name="settings_profile_first_name_required">Enter your first name.</string>
+    <!-- The character counter below a field: %1$d characters typed of at most %2$d. -->
+    <string name="settings_profile_counter">%1$d/%2$d</string>
+    <!-- Spoken by screen readers for the character counter: %1$d characters typed of at most %2$d (the quantity). -->
+    <plurals name="settings_profile_counter_description">
+        <item quantity="one">%1$d of %2$d character</item>
+        <item quantity="other">%1$d of %2$d characters</item>
+    </plurals>
+    <plurals name="settings_profile_too_long">
+        <item quantity="one">Use at most %d character.</item>
+        <item quantity="other">Use at most %d characters.</item>
+    </plurals>
+
+    <string name="settings_section_profile_username">Username</string>
+    <string name="settings_profile_username">Username</string>
+    <string name="settings_profile_username_note">People can find you by your username and message you without knowing your phone number.</string>
+    <string name="settings_profile_username_checking">Checking…</string>
+    <!-- %1$s is the username, without @. -->
+    <string name="settings_profile_username_available">\@%1$s is available.</string>
+    <string name="settings_profile_username_taken">This username is already taken.</string>
+    <string name="settings_profile_username_for_sale">This username is for sale on Fragment.</string>
+    <string name="settings_profile_username_invalid">Telegram doesn\'t accept this username.</string>
+    <string name="settings_profile_username_unavailable">This username can\'t be used.</string>
+    <string name="settings_profile_username_check_failed">Couldn\'t check this username. You can still save it.</string>
+    <string name="settings_profile_username_removed">Your username will be removed.</string>
+    <plurals name="settings_profile_username_too_short">
+        <item quantity="one">A username needs at least %d character.</item>
+        <item quantity="other">A username needs at least %d characters.</item>
+    </plurals>
+    <plurals name="settings_profile_username_too_long">
+        <item quantity="one">A username can have at most %d character.</item>
+        <item quantity="other">A username can have at most %d characters.</item>
+    </plurals>
+    <string name="settings_profile_username_invalid_character">Use only a–z, 0–9 and underscores.</string>
+    <string name="settings_profile_username_starts_with_non_letter">A username must start with a letter.</string>
+    <string name="settings_profile_username_ends_with_underscore">A username can\'t end with an underscore.</string>
+    <string name="settings_profile_username_consecutive_underscores">A username can\'t have two underscores in a row.</string>
+    <string name="settings_remove_username_dialog_title">Remove username?</string>
+    <!-- %1$s is the username, without @. -->
+    <string name="settings_remove_username_dialog_text">People will no longer find you by \@%1$s, and someone else may take it.</string>
+    <string name="settings_remove_username_dialog_confirm">Remove</string>
+
+    <string name="settings_section_profile_bio">Bio</string>
+    <string name="settings_profile_bio">Bio</string>
+    <string name="settings_profile_bio_note">A few words about yourself, shown on your profile.</string>
+
+    <string name="settings_discard_profile_dialog_title">Discard changes?</string>
+    <string name="settings_discard_profile_dialog_text">Your changes to your name, username and bio haven\'t been saved.</string>
+    <string name="settings_discard_profile_dialog_confirm">Discard</string>
+    <!-- Notifications (FR-S1, FR-N1) -->
+    <!-- Spoken by screen readers for the progress indicator while the settings load. -->
+    <string name="settings_notifications_loading">Loading notification settings</string>
+    <!-- A banner at the top when Android shows none of bunnyGram's notifications (permission refused, or turned off). -->
+    <string name="settings_notifications_off">Notifications are off</string>
+    <!-- Experimental UI (docs/DESIGN_SYSTEM.md §13.10): the banner's text and button while notifications are off -->
+    <string name="settings_notifications_off_banner">bunnyGram can\'t tell you about new messages.</string>
+    <string name="settings_notifications_turn_on">Turn on</string>
+    <!-- Experimental UI: above the buttons that pick whose defaults the page shows -->
+    <string name="settings_notifications_show_for">Show settings for</string>
+    <!-- Experimental UI: the short names on those buttons, which share one row -->
+    <string name="settings_notifications_scope_private">Private</string>
+    <string name="settings_notifications_scope_groups">Groups</string>
+    <string name="settings_notifications_scope_channels">Channels</string>
+    <!-- The headings of the kinds of chats with default settings of their own. -->
+    <string name="settings_notifications_private_chats">Private chats</string>
+    <string name="settings_notifications_groups">Groups</string>
+    <string name="settings_notifications_channels">Channels</string>
+    <string name="settings_notifications_notify">Notifications</string>
+    <string name="settings_notifications_notify_private_chats">New messages in one-to-one and secret chats</string>
+    <string name="settings_notifications_notify_groups">New messages in groups</string>
+    <string name="settings_notifications_notify_channels">New posts in channels</string>
+    <string name="settings_notifications_preview">Message previews</string>
+    <string name="settings_notifications_preview_summary">Show the text of messages in notifications</string>
+    <string name="settings_notifications_stories">New stories</string>
+    <string name="settings_notifications_stories_automatic">Automatic</string>
+    <string name="settings_notifications_stories_all">All</string>
+    <string name="settings_notifications_stories_none">None</string>
+    <string name="settings_notifications_stories_automatic_summary">Stories of the 5 people you write to most notify you</string>
+    <string name="settings_notifications_stories_all_summary">Every new story notifies you</string>
+    <string name="settings_notifications_stories_none_summary">New stories don\'t notify you</string>
+    <string name="settings_notifications_story_poster">Name who posted</string>
+    <string name="settings_notifications_story_poster_summary">Story notifications say whose story it is</string>
+    <string name="settings_notifications_mentions">Mentions and replies</string>
+    <string name="settings_notifications_mentions_summary">Notify about messages to you, even in muted groups</string>
+    <string name="settings_notifications_pinned">Pinned messages</string>
+    <string name="settings_notifications_pinned_summary">Notify when a message is pinned</string>
+    <!-- Opens Android's settings of the kind of chats' notification channel. -->
+    <string name="settings_notifications_sound">Sound and vibration</string>
+    <string name="settings_notifications_sound_summary">Set in Android\'s notification settings</string>
+    <string name="settings_notifications_sound_blocked">Turned off in Android\'s notification settings</string>
+    <string name="settings_notifications_exceptions">Exceptions</string>
+    <string name="settings_notifications_exceptions_summary">Chats with settings of their own</string>
+    <string name="settings_notifications_section_background">Background</string>
+    <string name="settings_notifications_section_other_alerts">Other alerts</string>
+    <string name="settings_notifications_section_accounts">Accounts</string>
+    <string name="settings_notifications_all_accounts">Notifications from all accounts</string>
+    <string name="settings_notifications_all_accounts_summary">Turn off to get notifications only from the account you are using. Calls to every account still ring.</string>
+    <!-- A foreground service that keeps the connection open (foss builds only); the summary states its cost. -->
+    <string name="settings_keep_connected">Keep connected</string>
+    <string name="settings_keep_connected_summary">Stay connected in the background, so new messages arrive at once. Uses more battery and shows a notification while on.</string>
+    <string name="settings_notifications_reset">Reset all notification settings</string>
+    <string name="settings_notifications_reset_summary">Unmute every chat and restore the defaults</string>
+    <!-- Spoken by screen readers for the progress indicator while resetting. -->
+    <string name="settings_notifications_resetting">Resetting notification settings</string>
+    <string name="settings_notifications_reset_dialog_title">Reset notification settings?</string>
+    <string name="settings_notifications_reset_dialog_text">Every chat will use the default notification settings again, and the defaults of private chats, groups and channels will be restored. This applies to your Telegram account on all your devices.</string>
+    <string name="settings_notifications_reset_dialog_confirm">Reset</string>
+    <!-- Snackbar after resetting. -->
+    <string name="settings_notifications_reset_done">Notification settings reset</string>
+
+    <!-- Notification exceptions: the chats of a kind with settings of their own. -->
+    <string name="settings_exceptions_private_chats">Private chat exceptions</string>
+    <string name="settings_exceptions_groups">Group exceptions</string>
+    <string name="settings_exceptions_channels">Channel exceptions</string>
+    <!-- Spoken by screen readers for the progress indicator while the list loads. -->
+    <string name="settings_exceptions_loading">Loading exceptions</string>
+    <plurals name="settings_exceptions_header">
+        <item quantity="one">%1$s chat</item>
+        <item quantity="other">%1$s chats</item>
+    </plurals>
+    <string name="settings_exceptions_empty_title">No exceptions</string>
+    <string name="settings_exceptions_empty_body">Chats you mute or unmute on their own show here.</string>
+    <string name="settings_exception_muted">Muted</string>
+    <!-- %1$s is when the mute ends: a time today ("6:30 PM"), or a date and time. -->
+    <string name="settings_exception_muted_until">Muted until %1$s</string>
+    <string name="settings_exception_unmuted">Notifications on</string>
+    <string name="settings_exception_default">Uses the default</string>
+    <!-- Spoken by screen readers for a row's remove button. %1$s is the chat. -->
+    <string name="settings_exception_remove">Remove the exception for %1$s</string>
+    <!-- Spoken by screen readers for the progress indicator while a change is saved. %1$s is the chat. -->
+    <string name="settings_exception_changing">Changing notifications of %1$s</string>
+    <!-- The mute options of a chat, in a sheet. -->
+    <plurals name="settings_mute_for_hours">
+        <item quantity="one">Mute for %d hour</item>
+        <item quantity="other">Mute for %d hours</item>
+    </plurals>
+    <plurals name="settings_mute_for_days">
+        <item quantity="one">Mute for %d day</item>
+        <item quantity="other">Mute for %d days</item>
+    </plurals>
+    <string name="settings_mute_forever">Mute forever</string>
+    <string name="settings_unmute">Unmute</string>
+    <string name="settings_mute_use_default">Use the default</string>
+
+    <!-- Passcode lock (REQUIREMENTS.md FR-S1): its row on Privacy and security, its page, setting a passcode, and the
+         lock screen. -->
+    <string name="settings_passcode_lock">Passcode lock</string>
+    <string name="settings_passcode_lock_on">On</string>
+    <string name="settings_passcode_lock_off">Off</string>
+    <string name="settings_passcode_lock_loading">Loading passcode lock settings</string>
+    <string name="settings_passcode_turn_on">Turn passcode on</string>
+    <string name="settings_passcode_off_footer">Ask for a passcode whenever you come back to bunnyGram, so nobody else who uses this device can read your chats. If you forget it, you\'ll have to log out and log in again, and secret chats will be lost.</string>
+    <string name="settings_passcode_section_passcode">Passcode</string>
+    <string name="settings_passcode_change">Change passcode</string>
+    <string name="settings_passcode_turn_off">Turn passcode off</string>
+    <string name="settings_passcode_on_footer">If you forget your passcode, you\'ll have to log out and log in again. Secret chats will be lost.</string>
+    <string name="settings_passcode_section_auto_lock">Auto-lock</string>
+    <string name="settings_passcode_auto_lock_immediately">Immediately</string>
+    <string name="settings_passcode_auto_lock_one_minute">After 1 minute</string>
+    <string name="settings_passcode_auto_lock_five_minutes">After 5 minutes</string>
+    <string name="settings_passcode_auto_lock_one_hour">After 1 hour</string>
+    <string name="settings_passcode_auto_lock_footer">How long bunnyGram can stay in the background before it asks for the passcode again. It always asks after a restart.</string>
+    <string name="settings_passcode_section_unlock">Unlock and privacy</string>
+    <string name="settings_passcode_biometric">Unlock with fingerprint or face</string>
+    <string name="settings_passcode_biometric_summary">Use the biometrics set up on this device instead of the passcode</string>
+    <!-- Unlocking bunnyGram with the phone's own PIN, pattern or password (Android 11 and later). -->
+    <string name="settings_passcode_screen_lock">Unlock with screen lock</string>
+    <string name="settings_passcode_screen_lock_summary">Your phone\'s PIN, pattern or password opens bunnyGram too. Anyone who knows it can open your chats.</string>
+    <string name="settings_passcode_hide_content">Hide content in recent apps</string>
+    <string name="settings_passcode_hide_content_summary">Recent apps show bunnyGram without your chats</string>
+    <string name="settings_passcode_hide_content_summary_secure">Recent apps show bunnyGram without your chats. This also blocks screenshots in bunnyGram.</string>
+    <string name="settings_passcode_turn_off_dialog_title">Turn passcode off?</string>
+    <string name="settings_passcode_turn_off_dialog_text">Anyone who uses this device will be able to open bunnyGram and read your chats.</string>
+    <string name="settings_passcode_turn_off_dialog_confirm">Turn off</string>
+    <string name="settings_passcode_set_title">Set passcode</string>
+    <string name="settings_passcode_create_pin">Choose a PIN</string>
+    <string name="settings_passcode_create_password">Choose a password</string>
+    <string name="settings_passcode_confirm_pin">Enter the PIN again</string>
+    <string name="settings_passcode_confirm_password">Enter the password again</string>
+    <string name="settings_passcode_create_pin_hint">4 to 8 digits</string>
+    <string name="settings_passcode_create_password_hint">At least 4 characters</string>
+    <string name="settings_passcode_confirm_hint">To make sure it\'s right</string>
+    <string name="settings_passcode_use_password">Use a password</string>
+    <string name="settings_passcode_use_pin">Use a PIN</string>
+    <string name="settings_passcode_too_short_pin">A PIN needs 4 to 8 digits</string>
+    <string name="settings_passcode_too_short_password">A password needs at least 4 characters</string>
+    <string name="settings_passcode_mismatch">They didn\'t match. Choose it again.</string>
+    <string name="settings_passcode_next">Next</string>
+    <string name="settings_passcode_save">Save</string>
+    <string name="settings_passcode_verify_title">Enter your passcode</string>
+    <string name="settings_passcode_verify_hint">To change the passcode lock</string>
+    <string name="settings_passcode_label">Passcode</string>
+    <string name="settings_passcode_wrong">Wrong passcode</string>
+    <!-- %1$s: the time left, e.g. "30 seconds" or "2 minutes". -->
+    <string name="settings_passcode_wait">Too many attempts. Try again in %1$s.</string>
+    <plurals name="settings_passcode_digits_entered">
+        <item quantity="one">%1$d digit entered</item>
+        <item quantity="other">%1$d digits entered</item>
+    </plurals>
+    <string name="settings_passcode_no_digits">No digits entered</string>
+    <string name="settings_passcode_delete">Delete</string>
+    <string name="lock_title">bunnyGram is locked</string>
+    <string name="lock_hint_pin">Enter your PIN</string>
+    <string name="lock_hint_password">Enter your password</string>
+    <string name="lock_unlock">Unlock</string>
+    <!-- Locked chats (docs/adr/0029-locked-chats.md): chats kept behind the app's passcode. -->
+    <string name="locked_chats_title">Locked chats</string>
+    <string name="locked_chat_title">This chat is locked</string>
+    <string name="locked_chats_hint_pin">Enter your PIN to open your locked chats</string>
+    <string name="locked_chats_hint_password">Enter your password to open your locked chats</string>
+    <string name="locked_chats_cancel">Cancel</string>
+    <string name="locked_chats_loading">Loading locked chats</string>
+    <string name="locked_chats_needs_passcode">Locked chats open with the app\'s passcode. Turn the passcode lock on first.</string>
+    <string name="locked_chats_footer">Locked chats are hidden from the chat list, folders, search, sharing and the widget on this device, and their notifications say only “New message”. Your other devices show them as usual.</string>
+    <string name="locked_chats_add">Lock a chat</string>
+    <string name="locked_chats_unlock">Unlock</string>
+    <!-- Screen readers: the "Unlock" button of a locked chat. %1$s: the chat's name. -->
+    <string name="locked_chats_unlock_label">Unlock %1$s</string>
+    <plurals name="locked_chats_unread">
+        <item quantity="one">%d unread message</item>
+        <item quantity="other">%d unread messages</item>
+    </plurals>
+    <string name="settings_locked_chats_summary">Keep chats behind your passcode</string>
+    <string name="lock_forgot">Forgot passcode?</string>
+    <string name="lock_biometric">Unlock with fingerprint or face</string>
+    <!-- The lock screen's button where only the phone's own PIN, pattern or password unlocks (no biometrics). -->
+    <string name="lock_screen_lock">Unlock with your screen lock</string>
+    <string name="lock_biometric_prompt_title">Unlock bunnyGram</string>
+    <string name="lock_biometric_prompt_cancel">Use passcode</string>
+    <string name="lock_forgot_dialog_title">Log out to remove the passcode?</string>
+    <string name="lock_forgot_dialog_text">A forgotten passcode can\'t be recovered. Logging out removes it and deletes this account\'s data from this device, including secret chats, which exist only here. Your other chats stay in your Telegram account, and you can log in again.</string>
+    <string name="lock_forgot_dialog_confirm">Log out</string>
+    <string name="lock_logging_out">Logging out</string>
+    <!-- Linking a desktop device by its QR code, and the user's own QR code (REQUIREMENTS.md FR-P5). -->
+    <string name="settings_link_device">Link desktop device</string>
+    <string name="settings_link_device_summary">Scan the QR code Telegram shows on your computer</string>
+    <string name="settings_qr_login_title">Link a device</string>
+    <string name="settings_qr_login_question">Log in on another device?</string>
+    <string name="settings_qr_login_warning">Only scan codes that Telegram shows on your own devices. Whoever shows this code gets full access to your account.</string>
+    <string name="settings_qr_login_confirm">Log in</string>
+    <string name="settings_qr_login_cancel">Cancel</string>
+    <string name="settings_qr_login_busy">Logging in…</string>
+    <string name="settings_qr_login_done">Device linked</string>
+    <string name="settings_qr_login_new_session">New session</string>
+    <string name="settings_qr_login_done_note">You can log it out any time in Devices.</string>
+    <string name="settings_qr_login_finish">Done</string>
+    <string name="settings_my_qr_title">Your QR code</string>
+    <string name="settings_my_qr_loading">Loading your QR code</string>
+    <!-- %1$s: the user's name. -->
+    <string name="settings_my_qr_description">QR code of %1$s\'s profile</string>
+    <string name="settings_my_qr_share">Share</string>
+    <string name="settings_my_qr_scan">Scan QR code</string>
+    <string name="settings_my_qr_set_username">Set username</string>
+    <plurals name="settings_my_qr_temporary_minutes">
+        <item quantity="one">Without a username, this code works for %1$s more minute.</item>
+        <item quantity="other">Without a username, this code works for %1$s more minutes.</item>
+    </plurals>
+    <plurals name="settings_my_qr_temporary_hours">
+        <item quantity="one">Without a username, this code works for %1$s more hour.</item>
+        <item quantity="other">Without a username, this code works for %1$s more hours.</item>
+    </plurals>
+
+    <!-- The login email (FR-S1), a page above Privacy and security. %1$s: Telegram's pattern of an address. -->
+    <string name="settings_login_email">Login email</string>
+    <string name="settings_login_email_loading">Loading the login email</string>
+    <string name="settings_login_email_current">Your login email is %1$s.</string>
+    <string name="settings_login_email_none">This account has no login email. Telegram asks for one when you log in, if it wants one, and you can change it here after that.</string>
+    <string name="settings_login_email_intro">Telegram can send your login codes to this address instead of by SMS. To change it, Telegram sends a code to the new address.</string>
+    <string name="settings_login_email_change">Change email</string>
+    <string name="settings_login_email_new">Enter the new address. Telegram sends a code to it.</string>
+    <string name="settings_login_email_label">Email address</string>
+    <string name="settings_login_email_code_sent">We sent a code to %1$s.</string>
+    <string name="settings_login_email_resend">Send the code again</string>
+    <string name="settings_login_email_resent">A new code is on its way</string>
+    <string name="settings_login_email_done_title">Login email changed</string>
+    <string name="settings_login_email_done_text">Telegram sends login codes to %1$s from now on.</string>
+    <!-- The self-destruct timer of new chats (FR-S1), a page above Privacy and security. -->
+    <string name="settings_auto_delete">Auto-delete messages</string>
+    <string name="settings_auto_delete_loading">Loading the auto-delete timer</string>
+    <string name="settings_auto_delete_section">Delete messages in new chats after</string>
+    <string name="settings_auto_delete_footer">Chats you start from now on get this timer: their messages are deleted for everyone once it runs out. Chats you have already keep theirs, which you can change in each chat.</string>
+    <string name="settings_auto_delete_off">Off</string>
+    <string name="settings_auto_delete_day">1 day</string>
+    <string name="settings_auto_delete_week">1 week</string>
+    <string name="settings_auto_delete_month">1 month</string>
+    <plurals name="settings_auto_delete_days">
+        <item quantity="one">%s day</item>
+        <item quantity="other">%s days</item>
+    </plurals>
+    <!-- The progress of a request in the account's flows (Change number, Login email), for screen readers. -->
+    <string name="settings_account_flow_busy">Waiting for Telegram</string>
+    <!-- Changing the account's phone number (FR-S1), a page above Edit profile. %1$s: a phone number. -->
+    <string name="settings_change_number_title">Change number</string>
+    <string name="settings_change_number_current">Your number is %1$s.</string>
+    <string name="settings_change_number_intro">Your account, chats, contacts and media stay as they are and move to the new number. Telegram sends a code to the new number to check that it\'s yours. Who can see your number stays as your privacy settings say.</string>
+    <string name="settings_change_number_start">Change number</string>
+    <string name="settings_change_number_new">Enter your new number. Telegram sends it a code.</string>
+    <string name="settings_account_flow_next">Next</string>
+    <string name="settings_change_number_wrong_number">Wrong number?</string>
+    <string name="settings_change_number_done_title">Number changed</string>
+    <string name="settings_change_number_done_text">Your number is now %1$s.</string>
+    <string name="settings_account_flow_done">Done</string>
+    <!-- Edit profile's phone number group: its header, and the button that opens Change number. -->
+    <string name="settings_section_profile_birthday">Birthday</string>
+    <string name="settings_edit_profile_birthday_none">No birthday</string>
+    <string name="settings_edit_profile_birthday_add">Add</string>
+    <string name="settings_edit_profile_birthday_change">Change</string>
+    <!-- For screen readers: the "Add" button of the birthday row. -->
+    <string name="settings_edit_profile_birthday_add_label">Add birthday</string>
+    <!-- For screen readers: the "Change" button of the birthday row; %1$s is the birthday, "December 10". -->
+    <string name="settings_edit_profile_birthday_change_label">Change birthday %1$s</string>
+    <string name="settings_edit_profile_birthday_privacy">Who can see it</string>
+    <string name="settings_section_profile_phone">Phone number</string>
+    <string name="settings_edit_profile_change_number">Change</string>
+    <!-- The same button for screen readers: %1$s the phone number. -->
+    <string name="settings_edit_profile_change_number_label">Change number %1$s</string>
+
+    <!-- Delete account (Google Play's account deletion policy, docs/PLAY_STORE.md), a page of Privacy and security -->
+    <string name="settings_section_account">Account</string>
+    <string name="settings_delete_account">Delete account</string>
+    <!-- The row's summary on Privacy and security. %1$s is a period such as "6 months". -->
+    <string name="settings_delete_account_summary">Or automatically if away for %1$s</string>
+    <!-- Spoken by screen readers for the progress indicator while the page loads. -->
+    <string name="settings_delete_account_loading">Loading account settings</string>
+    <string name="settings_delete_account_section_ttl">Delete my account if away for</string>
+    <string name="settings_delete_account_ttl_footer">If you don\'t come online at least once in this time, Telegram deletes your account and everything in it.</string>
+    <plurals name="settings_delete_account_ttl_months">
+        <item quantity="one">%1$s month</item>
+        <item quantity="other">%1$s months</item>
+    </plurals>
+    <plurals name="settings_delete_account_ttl_days">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
+    </plurals>
+    <string name="settings_delete_account_section_now">Delete now</string>
+    <string name="settings_delete_account_what_is_lost">Your account is deleted from Telegram on every device, for good: your messages and media, your contacts, your settings and your secret chats. It can\'t be undone, and nothing can be brought back.</string>
+    <string name="settings_delete_account_what_stays">Messages you sent stay with the people and groups who received them, from a deleted account. Groups and channels you created stay without their owner; their admins keep their rights.</string>
+    <string name="settings_delete_account_sign_up_again">You can sign up with the same phone number again later, as a new account.</string>
+    <string name="settings_delete_account_reason">Why are you leaving? (optional)</string>
+    <string name="settings_delete_account_password_text">Enter your 2-step verification password to confirm.</string>
+    <!-- Spoken by screen readers for the progress indicator while the account is being deleted. -->
+    <string name="settings_delete_account_deleting">Deleting your account</string>
+    <string name="settings_delete_account_dialog_title">Delete your account?</string>
+    <string name="settings_delete_account_dialog_text">Your account and everything in it is deleted on every device, for good. This can\'t be undone.</string>
+    <string name="settings_delete_account_dialog_confirm">Delete account</string>
+
+    <!-- Chat folders (FR-L3), Settings → Chat folders -->
+    <string name="settings_chat_folders">Chat folders</string>
+    <string name="settings_chat_folders_summary">Sort your chats into tabs</string>
+    <!-- Spoken by screen readers for the progress indicator while the page loads. -->
+    <string name="settings_chat_folders_loading">Loading your folders</string>
+    <string name="settings_chat_folders_section_yours">Your folders</string>
+    <string name="settings_chat_folders_footer">Folders show as tabs above your chats. Touch and hold a folder, or drag its handle, to move it.</string>
+    <string name="settings_chat_folders_new">New folder</string>
+    <string name="settings_chat_folders_none">No folders yet. Create one, or add one Telegram suggests.</string>
+    <string name="settings_chat_folders_section_recommended">Suggested folders</string>
+    <string name="settings_chat_folders_section_tabs">Folder tabs</string>
+    <string name="settings_chat_folders_add">Add</string>
+    <!-- The screen reader's label of a suggested folder's button. %1$s is the folder's name. -->
+    <string name="settings_chat_folders_add_named">Add %1$s</string>
+    <!-- Spoken by screen readers while a suggested folder is created. %1$s is the folder's name. -->
+    <string name="settings_chat_folders_adding">Adding %1$s</string>
+    <string name="settings_chat_folders_move_up">Move up</string>
+    <string name="settings_chat_folders_move_down">Move down</string>
+    <!-- A folder's summary: what it includes. -->
+    <plurals name="settings_chat_folders_chat_count">
+        <item quantity="one">%1$s chat</item>
+        <item quantity="other">%1$s chats</item>
+    </plurals>
+    <string name="settings_chat_folders_type_contacts">Contacts</string>
+    <string name="settings_chat_folders_type_non_contacts">Non-contacts</string>
+    <string name="settings_chat_folders_type_groups">Groups</string>
+    <string name="settings_chat_folders_type_channels">Channels</string>
+    <string name="settings_chat_folders_type_bots">Bots</string>
+    <string name="settings_chat_folders_type_muted">Muted</string>
+    <string name="settings_chat_folders_type_read">Read</string>
+    <string name="settings_chat_folders_type_archived">Archived</string>
+    <!-- A shared folder's summary. %1$s is what it includes, e.g. "Groups and 3 chats". -->
+    <string name="settings_chat_folders_shared">Shared · %1$s</string>
+
+    <!-- Editing a folder -->
+    <string name="settings_chat_folder_new_title">New folder</string>
+    <string name="settings_chat_folder_edit_title">Edit folder</string>
+    <!-- Spoken by screen readers for the progress indicator while the folder loads. -->
+    <string name="settings_chat_folder_loading">Loading the folder</string>
+    <string name="settings_chat_folder_name">Folder name</string>
+    <!-- Below the name field: how many characters are left. %1$s and %2$s are numbers. -->
+    <string name="settings_chat_folder_name_count">%1$s / %2$s</string>
+    <string name="settings_chat_folder_section_icon">Icon</string>
+    <string name="settings_chat_folder_icon_automatic">Automatic</string>
+    <string name="settings_chat_folder_section_included">Included chats</string>
+    <string name="settings_chat_folder_add_chats">Add chats</string>
+    <string name="settings_chat_folder_included_footer">Choose chats or kinds of chats to show in this folder.</string>
+    <string name="settings_chat_folder_section_excluded">Excluded chats</string>
+    <string name="settings_chat_folder_exclude_chats">Exclude chats</string>
+    <string name="settings_chat_folder_excluded_footer">Choose chats or kinds of chats that never show in this folder.</string>
+    <!-- The screen reader's label of a row's remove button. %1$s is a chat's name or a kind of chats. -->
+    <string name="settings_chat_folder_remove">Remove %1$s</string>
+    <string name="settings_chat_folder_save">Save</string>
+    <string name="settings_chat_folder_create">Create</string>
+    <!-- Spoken by screen readers for the progress indicator while the folder is saved. -->
+    <string name="settings_chat_folder_saving">Saving the folder</string>
+    <!-- Spoken by screen readers for the progress indicator while the folder is deleted. -->
+    <string name="settings_chat_folder_deleting">Deleting the folder</string>
+    <string name="settings_chat_folder_delete">Delete folder</string>
+    <string name="settings_chat_folder_delete_dialog_title">Delete this folder?</string>
+    <string name="settings_chat_folder_delete_dialog_text">The folder goes from all your devices. Its chats stay in your chat list.</string>
+    <string name="settings_chat_folder_delete_dialog_confirm">Delete</string>
+    <string name="settings_chat_folder_name_required">Give the folder a name.</string>
+    <string name="settings_chat_folder_no_chats">Add at least one chat or kind of chat.</string>
+
+    <!-- The sheet that picks a folder's chats -->
+    <string name="settings_chat_folder_picker_include">Add chats</string>
+    <string name="settings_chat_folder_picker_exclude">Exclude chats</string>
+    <string name="settings_chat_folder_picker_search">Search chats</string>
+    <string name="settings_chat_folder_picker_clear">Clear search</string>
+    <string name="settings_chat_folder_picker_types">Kinds of chats</string>
+    <string name="settings_chat_folder_picker_chats">Chats</string>
+    <string name="settings_chat_folder_picker_no_results">No chats found</string>
+    <string name="settings_chat_folder_picker_done">Done</string>
+
+    <!-- The sheet of a shared folder's link (t.me/addlist/…). %1$s in the titles is the folder's name. -->
+    <string name="folder_invite_title_add">Add the folder “%1$s”?</string>
+    <string name="folder_invite_title_new_chats">New chats in “%1$s”</string>
+    <string name="folder_invite_title_added">You have “%1$s” already</string>
+    <string name="folder_invite_text_add">The folder shows as a tab above your chats. You join the chats you pick.</string>
+    <string name="folder_invite_text_new_chats">Chats were added to this folder since you added it. You join the chats you pick.</string>
+    <string name="folder_invite_text_added">You are in every chat of this folder.</string>
+    <plurals name="folder_invite_new_chats">
+        <item quantity="one">%1$d chat to join</item>
+        <item quantity="other">%1$d chats to join</item>
+    </plurals>
+    <string name="folder_invite_joined_chats">Chats you are in</string>
+    <string name="folder_invite_group">Group</string>
+    <string name="folder_invite_channel">Channel</string>
+    <string name="folder_invite_add">Add folder</string>
+    <string name="folder_invite_join_chats">Join chats</string>
+    <string name="folder_invite_cancel">Cancel</string>
+    <string name="folder_invite_close">Close</string>
+    <string name="folder_invite_try_again">Try again</string>
+    <string name="folder_invite_failed_title">This link doesn\'t open</string>
+    <!-- Spoken by screen readers for the progress indicator while the folder is added. -->
+    <string name="folder_invite_adding">Adding the folder</string>
+
+    <!-- The icons a folder can have, as screen readers name them. -->
+    <string name="settings_chat_folder_icon_all">All chats</string>
+    <string name="settings_chat_folder_icon_unread">Unread</string>
+    <string name="settings_chat_folder_icon_unmuted">Unmuted</string>
+    <string name="settings_chat_folder_icon_channels">Channels</string>
+    <string name="settings_chat_folder_icon_groups">Groups</string>
+    <string name="settings_chat_folder_icon_private">Private chats</string>
+    <string name="settings_chat_folder_icon_custom">Folder</string>
+    <string name="settings_chat_folder_icon_setup">Settings</string>
+    <string name="settings_chat_folder_icon_favorite">Favorites</string>
+    <string name="settings_chat_folder_icon_flower">Flower</string>
+    <string name="settings_chat_folder_icon_game">Games</string>
+    <string name="settings_chat_folder_icon_sport">Sport</string>
+    <string name="settings_chat_folder_icon_book">Books</string>
+    <string name="settings_chat_folder_icon_travel">Travel</string>
+    <string name="settings_chat_folder_icon_light">Ideas</string>
+    <string name="settings_chat_folder_icon_palette">Art</string>
+
+    <!-- Settings → Stickers (REQUIREMENTS.md FR-C5). -->
+    <string name="settings_stickers_summary">Your sticker sets, trending and archived sets</string>
+    <string name="settings_stickers_loading">Loading sticker sets</string>
+    <string name="settings_stickers_trending">Trending stickers</string>
+    <string name="settings_stickers_trending_summary">Popular sets on Telegram</string>
+    <plurals name="settings_stickers_trending_new">
+        <item quantity="one">%1$s new set</item>
+        <item quantity="other">%1$s new sets</item>
+    </plurals>
+    <string name="settings_stickers_archived">Archived stickers</string>
+    <string name="settings_stickers_archived_summary">No archived sets</string>
+    <plurals name="settings_stickers_set_count">
+        <item quantity="one">%1$s set</item>
+        <item quantity="other">%1$s sets</item>
+    </plurals>
+    <plurals name="settings_stickers_sticker_count">
+        <item quantity="one">%1$s sticker</item>
+        <item quantity="other">%1$s stickers</item>
+    </plurals>
+    <string name="settings_stickers_section_yours">Your sticker sets</string>
+    <string name="settings_stickers_none">You have no sticker sets. Add some from Trending stickers.</string>
+    <string name="settings_stickers_footer">The sticker panel shows your sets in this order on all your devices. Drag a set to move it.</string>
+    <string name="settings_stickers_move_up">Move up</string>
+    <string name="settings_stickers_move_down">Move down</string>
+    <string name="settings_stickers_share">Share link</string>
+    <string name="settings_stickers_archive">Archive</string>
+    <string name="settings_stickers_remove">Remove</string>
+    <string name="settings_stickers_cancel">Cancel</string>
+    <string name="settings_stickers_undo">Undo</string>
+    <!-- %1$s: the sticker set's name. -->
+    <string name="settings_stickers_remove_title">Remove “%1$s”?</string>
+    <string name="settings_stickers_remove_text">The set leaves your sticker panel on all your devices. You can add it again from a sticker of it or its link.</string>
+    <!-- %1$s: the sticker set's name. -->
+    <string name="settings_stickers_archived_done">“%1$s” archived</string>
+    <!-- %1$s: the sticker set's name. -->
+    <string name="settings_stickers_removed_done">“%1$s” removed</string>
+    <!-- %1$s: the sticker set's name. -->
+    <string name="settings_stickers_added_done">“%1$s” added to your stickers</string>
+    <string name="settings_stickers_add">Add</string>
+    <!-- For screen readers; %1$s: the sticker set's name. -->
+    <string name="settings_stickers_add_named">Add %1$s</string>
+    <!-- For screen readers; %1$s: the sticker set's name. -->
+    <string name="settings_stickers_adding">Adding %1$s</string>
+    <!-- For screen readers; %1$s: the sticker set's name. -->
+    <string name="settings_stickers_added_named">%1$s added</string>
+    <string name="settings_stickers_trending_footer">Sets many people on Telegram add now. Added sets join your sticker panel.</string>
+    <string name="settings_stickers_archived_footer">Archived sets stay in your account without showing in the sticker panel. Add one to bring it back.</string>
+    <string name="settings_stickers_trending_empty_title">Nothing trending</string>
+    <string name="settings_stickers_trending_empty_body">Telegram has no trending sticker sets for you right now.</string>
+    <string name="settings_stickers_archived_empty_title">No archived sets</string>
+    <string name="settings_stickers_archived_empty_body">Sets you archive leave the sticker panel and wait here until you add them again.</string>
+    <string name="settings_stickers_show">Show stickers</string>
+    <!-- Settings → Stickers (and Emoji): the search field over the user's sets and Telegram's catalog. -->
+    <string name="settings_stickers_search">Search sticker sets</string>
+    <string name="settings_emoji_search">Search emoji sets</string>
+    <string name="settings_stickers_search_yours">Your sets</string>
+    <string name="settings_stickers_search_telegram">On Telegram</string>
+    <string name="settings_stickers_search_searching">Searching Telegram</string>
+    <string name="settings_stickers_search_none">No sets found</string>
+    <string name="settings_stickers_search_retry">Try again</string>
+    <string name="settings_stickers_search_footer">Your sets are matched on this device. What you type is sent to Telegram to search its sets.</string>
+    <!-- Settings → Stickers: the stickers' own settings. -->
+    <string name="settings_stickers_section_settings">Settings</string>
+    <string name="settings_stickers_suggest">Suggest stickers by emoji</string>
+    <string name="settings_stickers_suggest_all">All sets</string>
+    <string name="settings_stickers_suggest_mine">My sets</string>
+    <string name="settings_stickers_suggest_off">Off</string>
+    <string name="settings_stickers_suggest_all_summary">An emoji typed alone shows matching stickers from your sets and from sets on Telegram</string>
+    <string name="settings_stickers_suggest_mine_summary">An emoji typed alone shows matching stickers from your sets</string>
+    <string name="settings_stickers_suggest_off_summary">No stickers are suggested for emoji</string>
+    <string name="settings_stickers_loop">Loop animated stickers</string>
+    <string name="settings_stickers_loop_summary">When off, an animated sticker plays once, then stops</string>
+    <!-- Settings → Stickers → Emoji: the user's custom emoji sets, managed as the sticker sets are. -->
+    <string name="settings_emoji">Emoji</string>
+    <string name="settings_emoji_summary">Your custom emoji sets, trending and archived sets</string>
+    <string name="settings_emoji_loading">Loading emoji sets</string>
+    <string name="settings_emoji_trending">Trending emoji</string>
+    <string name="settings_emoji_archived">Archived emoji</string>
+    <plurals name="settings_emoji_count">
+        <item quantity="one">%1$s emoji</item>
+        <item quantity="other">%1$s emoji</item>
+    </plurals>
+    <string name="settings_emoji_section_yours">Your emoji sets</string>
+    <string name="settings_emoji_none">You have no emoji sets. Add some from Trending emoji.</string>
+    <string name="settings_emoji_footer">Your emoji sets keep this order on all your devices. Drag a set to move it. bunnyGram shows custom emoji in messages but offers none to send yet.</string>
+    <string name="settings_emoji_show">Show emoji</string>
+    <string name="settings_emoji_remove_text">The set leaves your emoji sets on all your devices. You can add it again from its link.</string>
+    <!-- %1$s: the set's title. -->
+    <string name="settings_emoji_added_done">“%1$s” added to your emoji</string>
+    <string name="settings_emoji_trending_footer">Emoji sets many people on Telegram add now. Added sets join your emoji sets.</string>
+    <string name="settings_emoji_archived_footer">Archived emoji sets stay in your account without showing with your emoji sets. Add one to bring it back.</string>
+    <string name="settings_emoji_trending_empty_body">Telegram has no trending emoji sets for you right now.</string>
+    <string name="settings_emoji_archived_empty_body">Emoji sets you archive wait here until you add them again.</string>
+
+    <!-- The sheet of a sticker set (a t.me/addstickers link, or a set in Settings → Stickers). -->
+    <string name="sticker_set_add">Add stickers</string>
+    <string name="sticker_set_remove">Remove</string>
+    <string name="sticker_set_share">Share</string>
+    <string name="sticker_set_close">Close</string>
+    <string name="sticker_set_try_again">Try again</string>
+    <string name="sticker_set_adding">Adding the stickers</string>
+    <string name="sticker_set_removing">Removing the stickers</string>
+    <string name="emoji_set_add">Add emoji</string>
+    <string name="emoji_set_adding">Adding the emoji</string>
+    <string name="emoji_set_removing">Removing the emoji</string>
+    <string name="sticker_set_not_found_title">Sticker set not found</string>
+    <string name="sticker_set_not_found_text">The link may be mistyped, or its owner deleted the set.</string>
+    <string name="sticker_set_failed_title">Couldn’t open the stickers</string>
+    <!-- Appearance → Chats: the composer's send key on a hardware keyboard (docs/DESIGN_SYSTEM.md §9). -->
+    <string name="settings_enter_sends_hardware">Send with Enter on a keyboard</string>
+    <string name="settings_enter_sends_hardware_on">Shift+Enter or Ctrl+Enter starts a new line</string>
+    <string name="settings_enter_sends_hardware_off">Ctrl+Enter sends, Enter starts a new line</string>
+    <string name="settings_enter_sends_on_screen">Send with Enter on the screen keyboard</string>
+    <string name="settings_enter_sends_on_screen_summary">The on-screen keyboard’s Enter key becomes Send</string>
+    <string name="settings_send_silently">Send silently by default</string>
+    <string name="settings_send_silently_summary">Messages arrive without a sound. Touch and hold Send to send with sound.</string>
+    <string name="settings_confirm_bot_commands">Confirm bot commands</string>
+    <string name="settings_confirm_bot_commands_summary">Asks before a command picked from a bot’s menu is sent</string>
+    <string name="settings_undo_redo">Undo and redo</string>
+    <string name="settings_undo_redo_summary">In the message box’s menu, while there is something to undo or redo</string>
+    <string name="settings_listen">Listen to messages</string>
+    <string name="settings_listen_summary">Reads a message, or a channel’s unread posts, aloud with a voice on this phone</string>
+
+    <!-- Data and storage → Proxy (docs/adr/0027-proxies.md) -->
+    <string name="settings_section_network">Network</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_summary_off">Off · Connect directly</string>
+    <!-- %1$s is the proxy in use: its name, or its address such as "proxy.example.org:1080". -->
+    <string name="settings_proxy_summary_on">Connected through %1$s</string>
+    <!-- Spoken by screen readers for the progress indicator while the page loads. -->
+    <string name="settings_proxy_loading">Loading proxies</string>
+    <string name="settings_proxy_use">Use proxy</string>
+    <string name="settings_proxy_use_summary">Connect to Telegram through a proxy server</string>
+    <string name="settings_proxy_add">Add proxy</string>
+    <string name="settings_proxy_section">Your proxies</string>
+    <string name="settings_proxy_footer">bunnyGram connects to Telegram through the proxy you pick. The proxy’s owner can see that you use Telegram, and from which address, but not your messages.</string>
+    <!-- A proxy's address and port, e.g. "proxy.example.org:1080". -->
+    <string name="settings_proxy_address" translatable="false">%1$s:%2$s</string>
+    <string name="settings_proxy_kind_socks5">SOCKS5</string>
+    <string name="settings_proxy_kind_http">HTTP</string>
+    <string name="settings_proxy_kind_mtproto">MTProto</string>
+    <string name="settings_proxy_checking">Checking…</string>
+    <!-- %1$s is how long Telegram took to answer, e.g. "120 ms". -->
+    <string name="settings_proxy_available">Available · %1$s</string>
+    <!-- A duration in milliseconds, e.g. "120 ms". -->
+    <string name="settings_proxy_ping_ms">%1$s ms</string>
+    <string name="settings_proxy_unavailable">Unavailable</string>
+    <!-- A proxy's details: its protocol, then its address or its state, e.g. "SOCKS5 · Available · 120 ms". -->
+    <string name="settings_proxy_details">%1$s · %2$s</string>
+    <string name="settings_proxy_check_again">Check again</string>
+    <string name="settings_proxy_test_all">Test all</string>
+    <string name="settings_proxy_auto_switch">Switch to a working proxy</string>
+    <string name="settings_proxy_auto_switch_summary">When the proxy in use stops connecting, use the quickest of your other proxies, on every account</string>
+    <!-- The more-options button of a proxy, for screen readers. %1$s is the proxy's name or address. -->
+    <string name="settings_proxy_options">Options for %1$s</string>
+    <string name="settings_proxy_edit">Edit</string>
+    <string name="settings_proxy_delete">Delete</string>
+    <string name="settings_proxy_delete_title">Delete this proxy?</string>
+    <!-- %1$s is the proxy's name or address. -->
+    <string name="settings_proxy_delete_text">%1$s will be removed from bunnyGram. If you use it now, bunnyGram connects directly.</string>
+    <string name="settings_proxy_delete_confirm">Delete</string>
+    <string name="settings_proxy_none_text">Add a proxy if Telegram is blocked or slow where you are.</string>
+    <!-- Adding or editing a proxy -->
+    <string name="settings_proxy_new">New proxy</string>
+    <string name="settings_proxy_edit_title">Edit proxy</string>
+    <string name="settings_proxy_edit_loading">Loading the proxy</string>
+    <string name="settings_proxy_protocol">Protocol</string>
+    <string name="settings_proxy_server">Server</string>
+    <string name="settings_proxy_server_error">Enter the server’s address, without spaces.</string>
+    <string name="settings_proxy_port">Port</string>
+    <string name="settings_proxy_port_error">Enter a port from 1 to 65535.</string>
+    <string name="settings_proxy_username">Username (optional)</string>
+    <string name="settings_proxy_password">Password (optional)</string>
+    <string name="settings_proxy_secret">Secret</string>
+    <string name="settings_proxy_secret_error">Enter the secret the proxy’s owner gave you.</string>
+    <string name="settings_proxy_http_only">HTTP requests only</string>
+    <string name="settings_proxy_http_only_summary">For proxies that don’t allow other connections</string>
+    <string name="settings_proxy_name">Name (optional)</string>
+    <string name="settings_proxy_check">Check</string>
+    <string name="settings_proxy_save">Save</string>
+    <string name="settings_proxy_save_connect">Save and connect</string>
+    <!-- Spoken by screen readers for the progress indicator while the proxy is saved. -->
+    <string name="settings_proxy_saving">Saving the proxy</string>
+    <!-- The sheet a proxy link opens -->
+    <string name="settings_proxy_link_title">Connect through this proxy?</string>
+    <string name="settings_proxy_link_text">bunnyGram will connect to Telegram through this server. Its owner can see that you use Telegram, and from which address, but not your messages. Only use proxies you trust.</string>
+    <string name="settings_proxy_link_in_use">You already use this proxy.</string>
+    <string name="settings_proxy_link_connect">Connect</string>
+    <string name="settings_proxy_link_cancel">Cancel</string>
+    <!-- Spoken by screen readers for the progress indicator while the proxy is added. -->
+    <string name="settings_proxy_link_connecting">Connecting through the proxy</string>
+    <string name="settings_proxy_link_connected">Proxy turned on</string>
+    <string name="settings_proxy_link_connected_text">bunnyGram now connects through this proxy. You can turn it off in Settings → Data and storage → Proxy.</string>
+    <string name="settings_proxy_link_done">Done</string>
+    <!-- Log in with Telegram: a website's or app's login request (docs/DESIGN_SYSTEM.md §6). -->
+    <string name="settings_oauth_loading">Reading the login request</string>
+    <string name="settings_oauth_title">Log in to %1$s with Telegram?</string>
+    <string name="settings_oauth_website">Website</string>
+    <string name="settings_oauth_app">App</string>
+    <string name="settings_oauth_unverified">Unverified app</string>
+    <string name="settings_oauth_gets">%1$s gets</string>
+    <string name="settings_oauth_gets_what">Your name, username and photo</string>
+    <string name="settings_oauth_as">From your account, %1$s</string>
+    <string name="settings_oauth_browser">Browser</string>
+    <string name="settings_oauth_location">Location, by its address</string>
+    <string name="settings_oauth_messages_bot">Let %1$s message me</string>
+    <string name="settings_oauth_messages">Let its bot message me</string>
+    <string name="settings_oauth_phone">Share my phone number</string>
+    <string name="settings_oauth_ton">It also asks for your TON wallet, which bunnyGram doesn\'t share.</string>
+    <string name="settings_oauth_code_title">Which code does %1$s show?</string>
+    <string name="settings_oauth_code_text">Pick the code you see on the website. A wrong one cancels the login.</string>
+    <string name="settings_oauth_allow">Allow</string>
+    <string name="settings_oauth_decline">Decline</string>
+    <string name="settings_oauth_working">Asking Telegram</string>
+    <string name="settings_oauth_done">You\'re logged in to %1$s</string>
+    <string name="settings_oauth_done_text">bunnyGram opened it in your browser to go on. It\'s listed in Privacy and security, Websites, where you can log out of it.</string>
+    <string name="settings_oauth_failed">Couldn\'t log in</string>
+    <string name="settings_oauth_try_again">Try again</string>
+    <string name="settings_oauth_close">Close</string>
+
+    <!-- Data and storage → Network usage -->
+    <string name="settings_network_usage">Network usage</string>
+    <string name="settings_network_usage_summary">How much data bunnyGram sent and received</string>
+    <!-- Data and storage → Network: TDLib's option prefer_ipv6. -->
+    <string name="settings_prefer_ipv6">Prefer IPv6</string>
+    <string name="settings_prefer_ipv6_summary">Connect over IPv6 where your network and Telegram offer it</string>
+    <!-- Spoken by screen readers for the progress indicator while the page loads. -->
+    <string name="settings_network_usage_loading">Loading network usage</string>
+    <!-- A section header. %1$s is a date such as "Oct 1, 2026". -->
+    <string name="settings_network_usage_since">Since %1$s</string>
+    <string name="settings_network_usage_footer">Counted on this device. bunnyGram counts its own traffic only, not other apps’.</string>
+    <string name="settings_network_usage_total">Total</string>
+    <!-- %1$s and %2$s are sizes such as "1.2 MB". -->
+    <string name="settings_network_usage_amount">Sent %1$s · Received %2$s</string>
+    <string name="settings_network_usage_messages">Messages and other data</string>
+    <string name="settings_network_usage_photos">Photos</string>
+    <string name="settings_network_usage_videos">Videos and GIFs</string>
+    <string name="settings_network_usage_voice">Voice and video messages</string>
+    <string name="settings_network_usage_music">Music</string>
+    <string name="settings_network_usage_files">Files</string>
+    <string name="settings_network_usage_other">Stickers, profile photos and thumbnails</string>
+    <string name="settings_network_usage_calls">Calls</string>
+    <string name="settings_network_usage_reset">Reset statistics</string>
+    <string name="settings_network_usage_reset_title">Reset network usage?</string>
+    <string name="settings_network_usage_reset_text">The counts of every network start again from zero.</string>
+    <string name="settings_network_usage_reset_confirm">Reset</string>
+    <!-- Spoken by screen readers for the progress indicator while the statistics are reset. -->
+    <string name="settings_network_usage_resetting">Resetting network usage</string>
+    <string name="settings_network_usage_reset_done">Network usage reset</string>
+    <string name="settings_raise_to_listen">Raise to listen</string>
+    <string name="settings_raise_to_listen_summary">Hold the phone to your ear to hear voice messages through the earpiece</string>
+    <string name="settings_raise_to_listen_use">Use raise to listen</string>
+    <string name="settings_raise_to_listen_info">While a voice message plays, raise the phone to your ear to hear it through the earpiece instead of the speaker. It uses the phone\'s proximity sensor, so it works only on phones that have one, and not with headphones or during a call.</string>
+    <string name="settings_split_row_open">open %1$s</string>
+    <string name="settings_pause_when_lowered">Pause when lowered</string>
+    <string name="settings_pause_when_lowered_summary">Lowering the phone pauses the voice message instead of playing on aloud</string>
+    <string name="settings_skip_silence">Skip silence</string>
+    <string name="settings_skip_silence_summary">Voice messages play on past their pauses</string>
+    <!-- Settings → Notifications → Reactions. -->
+    <string name="settings_reactions">Reactions</string>
+    <string name="settings_reactions_summary">Reactions to your messages and stories, votes in your polls</string>
+    <string name="settings_reactions_loading">Loading reaction settings</string>
+    <string name="settings_reactions_messages">Reactions to my messages</string>
+    <string name="settings_reactions_stories">Reactions to my stories</string>
+    <string name="settings_reactions_poll_votes">Votes in my polls</string>
+    <string name="settings_reactions_everyone">Everyone</string>
+    <string name="settings_reactions_contacts">My contacts</string>
+    <string name="settings_reactions_nobody">Nobody</string>
+    <string name="settings_reactions_preview">Show the reaction</string>
+    <string name="settings_reactions_preview_summary">Notifications say who reacted and with which emoji</string>
+    <string name="settings_reactions_footer">These settings belong to your Telegram account, so your other apps follow them. bunnyGram can’t show reaction notifications yet: the library it’s built on doesn’t receive them.</string>
+    <string name="settings_double_tap">Double-tap to react</string>
+    <string name="settings_double_tap_summary">Your quick reaction, and what a double tap on a message does</string>
+    <string name="settings_double_tap_loading">Loading reactions</string>
+    <string name="settings_quick_reaction">Quick reaction</string>
+    <string name="settings_quick_reaction_footer">Your quick reaction belongs to your Telegram account, so your other apps use it too.</string>
+    <string name="settings_quick_reaction_custom">Your quick reaction is a custom emoji, chosen in another app. Pick an emoji to use one of these instead.</string>
+    <string name="settings_double_tap_section">Double tap</string>
+    <string name="settings_double_tap_incoming">On others’ messages</string>
+    <string name="settings_double_tap_incoming_summary">What a double tap on a message you received does</string>
+    <string name="settings_double_tap_outgoing">On your messages</string>
+    <string name="settings_double_tap_outgoing_summary">What a double tap on a message you sent does</string>
+    <string name="settings_double_tap_react">React</string>
+    <string name="settings_double_tap_reply">Reply</string>
+    <string name="settings_double_tap_nothing">Nothing</string>
+    <string name="settings_double_tap_footer">A double tap on a message you already reacted to with your quick reaction takes it back. A single tap still does what it did before, at once.</string>
+    <string name="settings_websites">Websites</string>
+    <string name="settings_websites_summary">Sites you logged in to with Telegram</string>
+    <string name="settings_websites_loading">Loading websites</string>
+    <string name="settings_section_websites">Logged in with Telegram</string>
+    <string name="settings_websites_footer">These websites used “Log in with Telegram”. Logging one out ends its access to your account; it keeps what it already received.</string>
+    <string name="settings_websites_none">You haven’t logged in to any website with Telegram. Sites where you use “Log in with Telegram” show here.</string>
+    <string name="settings_websites_disconnect_all">Log out of all websites</string>
+    <string name="settings_websites_disconnecting_all">Logging out of all websites</string>
+    <string name="settings_websites_all_disconnected">Logged out of all websites</string>
+    <string name="settings_websites_dialog_title">Log out of all websites?</string>
+    <string name="settings_websites_dialog_text">Every website you logged in to with Telegram loses access to your account.</string>
+    <string name="settings_websites_dialog_confirm">Log out all</string>
+    <string name="settings_website_disconnect_button">Log out</string>
+    <string name="settings_website_disconnect">Log out of %1$s</string>
+    <string name="settings_website_disconnecting">Logging out of %1$s</string>
+    <string name="settings_website_disconnected">Logged out of %1$s</string>
+    <string name="settings_website_dialog_title">Log out of this website?</string>
+    <string name="settings_website_dialog_text">%1$s loses access to your Telegram account.</string>
+    <string name="settings_website_parts">%1$s · %2$s</string>
+    <string name="settings_passkeys">Passkeys</string>
+    <string name="settings_passkeys_summary">Sign in with your fingerprint, face or screen lock</string>
+    <string name="settings_passkeys_loading">Loading passkeys</string>
+    <string name="settings_passkeys_card_title">Sign in without SMS codes</string>
+    <string name="settings_passkeys_card_summary">Use your fingerprint, face or screen lock on a device you trust.</string>
+    <string name="settings_passkeys_off">Off</string>
+    <!-- %1$s is a number such as "2", formatted for the language. -->
+    <plurals name="settings_passkeys_on">
+        <item quantity="one">On · %1$s passkey</item>
+        <item quantity="other">On · %1$s passkeys</item>
+    </plurals>
+    <string name="settings_section_passkeys">Your passkeys</string>
+    <string name="settings_passkeys_none">You have no passkeys yet.</string>
+    <string name="settings_passkeys_footer">Passkeys are kept by your password manager, not by bunnyGram. Removing one here stops it from signing in to this account.</string>
+    <string name="settings_passkeys_footer_old_android">Passkeys are kept by your password manager, not by bunnyGram. Removing one here stops it from signing in to this account. Adding a passkey needs Android 14 or later.</string>
+    <string name="settings_passkey_add">Add passkey</string>
+    <string name="settings_passkey_adding">Adding a passkey</string>
+    <!-- %1$s is a short date such as "Oct 14". -->
+    <string name="settings_passkey_added_on">Added %1$s</string>
+    <!-- %1$s is a short date or time such as "9:41 AM" or "Oct 14". -->
+    <string name="settings_passkey_used_on">used %1$s</string>
+    <string name="settings_passkey_never_used">never used</string>
+    <!-- Joins when a passkey was added and when it was used, e.g. "Added Oct 14 · used 9:41 AM". -->
+    <string name="settings_passkey_dates">%1$s · %2$s</string>
+    <string name="settings_passkey_remove_button">Remove</string>
+    <!-- %1$s is a passkey's name, such as "Google Password Manager". -->
+    <string name="settings_passkey_remove">Remove %1$s</string>
+    <!-- %1$s is a passkey's name, such as "Google Password Manager". -->
+    <string name="settings_passkey_removing">Removing %1$s</string>
+    <string name="settings_passkey_dialog_title">Remove this passkey?</string>
+    <!-- %1$s is a passkey's name, such as "Google Password Manager". -->
+    <string name="settings_passkey_dialog_text">The passkey in %1$s can no longer sign in to your account. Your password manager keeps it until you delete it there.</string>
+    <!-- %1$s is a passkey's name, such as "Google Password Manager". -->
+    <string name="settings_passkey_added">Passkey added to %1$s</string>
+    <!-- %1$s is a passkey's name, such as "Google Password Manager". -->
+    <string name="settings_passkey_removed">Removed %1$s</string>
+    <string name="settings_passkey_unavailable">Passkeys aren’t available to bunnyGram yet</string>
+    <string name="settings_passkey_failed">Couldn’t add a passkey. Try again.</string>
+    <string name="settings_section_passkeys_also">Also protecting this account</string>
+    <string name="settings_passkeys_two_step_on">On</string>
+    <string name="settings_passkeys_two_step_off">Off</string>
+    <string name="settings_contact_joined">Contact joined Telegram</string>
+    <string name="settings_contact_joined_summary">A message when someone in your contacts joins. Your other apps follow this too.</string>
+    <string name="settings_personal_channel">Personal channel</string>
+    <string name="settings_personal_channel_summary">Show one of your channels on your profile</string>
+    <string name="settings_personal_channel_loading">Loading your channels</string>
+    <string name="settings_section_personal_channel">Show on your profile</string>
+    <string name="settings_personal_channel_off">None</string>
+    <string name="settings_personal_channel_saving">Saving your personal channel</string>
+    <string name="settings_personal_channel_footer">Everyone who sees your profile sees this channel there.</string>
+    <string name="settings_personal_channel_none_owned">Only public channels you own can be shown on your profile, and you have none.</string>
+    <string name="settings_section_secret_chats">Secret chats</string>
+    <string name="settings_secret_chat_previews">Link previews in secret chats</string>
+    <string name="settings_secret_chat_previews_summary">Telegram’s servers make the previews, so they see the links you send</string>
+    <string name="settings_section_on_screen">On screen</string>
+    <string name="settings_privacy_screen">Privacy screen</string>
+    <string name="settings_privacy_screen_summary">Blurs message text and photos in chats until you tap one, for reading in public</string>
+    <string name="settings_hide_phone_numbers">Hide phone numbers</string>
+    <!-- "Calling code", the "+44" part, never "country code": some places are regions. -->
+    <string name="settings_hide_phone_numbers_summary">Shows only their calling code everywhere in bunnyGram, for sharing your screen or streaming</string>
+    <string name="settings_share_phone_number">Share my phone number with new contacts</string>
+    <string name="settings_share_phone_number_summary">When you add someone, they can see your number. You can still change this on each contact’s form.</string>
+    <!-- Privacy and security → Contacts (FR-X18): whether the Contacts tab shows its Birthdays row. -->
+    <string name="settings_birthdays_row">Birthdays</string>
+    <string name="settings_birthdays_row_summary">Shows your contacts\' birthdays these days at the top of Contacts. Reminders you set still ring.</string>
+    <string name="settings_clean_links">Remove tracking from links</string>
+    <string name="settings_clean_links_summary">Links you send and open lose the parts that only tell sites where you came from, such as utm_source</string>
+    <string name="settings_send_typing_status">Send typing status</string>
+    <string name="settings_send_typing_status_summary">Others in a chat see when you\'re typing, recording a voice or round video message, or sending a photo or a file</string>
+    <string name="settings_incognito_keyboard">Incognito keyboard</string>
+    <string name="settings_incognito_keyboard_summary">Asks your keyboard not to learn from what you type in bunnyGram. Secret chats always ask.</string>
+    <string name="settings_show_ids">Show IDs</string>
+    <string name="settings_show_ids_summary">Profiles and info pages show the ID that bots and other apps know a person or chat by</string>
+    <string name="settings_direct_share">Chats in the share sheet</string>
+    <string name="settings_direct_share_summary">Android\'s share sheet shows your recent chats, with their names and photos. Turned off, it shows only bunnyGram, and you choose the chat here</string>
+    <!-- Settings → Appearance → Chat list. -->
+    <string name="settings_section_chat_list">Chat list</string>
+    <string name="settings_drafts_button">Drafts button</string>
+    <string name="settings_drafts_button_summary">Shows a button for your unsent messages at the top of Chats</string>
+    <string name="settings_unanswered_button">Unanswered button</string>
+    <!-- Settings → Chats → Cleanup suggestions (FR-X24). -->
+    <string name="settings_cleanup">Cleanup suggestions</string>
+    <string name="settings_cleanup_summary">Chats you haven\'t opened in a while, one at a time</string>
+    <string name="settings_cleanup_switch">Suggest chats to clean up</string>
+    <string name="settings_cleanup_switch_summary">Chats you haven\'t opened on this phone for a while, to mute, archive or leave. Nothing happens unless you choose it</string>
+    <string name="settings_cleanup_months">Not opened for</string>
+    <plurals name="settings_cleanup_months_choice">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <string name="settings_cleanup_suggestion">Suggested</string>
+    <string name="settings_cleanup_last_opened">Last opened %1$s</string>
+    <string name="settings_cleanup_not_opened_since">Not opened since %1$s</string>
+    <plurals name="settings_cleanup_remaining">
+        <item quantity="one">%d more after this one</item>
+        <item quantity="other">%d more after this one</item>
+    </plurals>
+    <string name="settings_cleanup_mute">Mute</string>
+    <string name="settings_cleanup_archive">Archive</string>
+    <string name="settings_cleanup_leave">Leave</string>
+    <string name="settings_cleanup_not_now">Not now</string>
+    <string name="settings_cleanup_leave_title">Leave %1$s?</string>
+    <string name="settings_cleanup_leave_group">You\'ll leave the group, and it leaves your chat list.</string>
+    <string name="settings_cleanup_leave_channel">You\'ll leave the channel, and it leaves your chat list.</string>
+    <string name="settings_cleanup_muted">Muted</string>
+    <string name="settings_cleanup_archived">Archived</string>
+    <string name="settings_cleanup_left">Left</string>
+    <string name="settings_cleanup_none">Nothing to clean up</string>
+    <string name="settings_cleanup_none_body">Chats show here once you haven\'t opened them on this phone for the time chosen.</string>
+    <!-- Settings → Notifications → Daily digest (FR-X23). -->
+    <string name="settings_daily_digest">Daily digest</string>
+    <string name="settings_daily_digest_summary">One quiet notification each morning with your unread chats, mentions and the day\'s reminders</string>
+    <string name="settings_daily_digest_time">Time</string>
+    <string name="settings_unanswered_button_summary">Shows a button at the top of Chats for people still waiting for your answer</string>
+    <string name="settings_unanswered_after">Unanswered after</string>
+    <string name="settings_unanswered_after_summary">How long a private chat waits for your answer before it shows there</string>
+    <plurals name="settings_unanswered_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <!-- Settings → Chats → Chat list (FR-X19): smaller avatars on lower rows. -->
+    <string name="settings_compact_chat_list">Compact chat list</string>
+    <string name="settings_compact_chat_list_summary">Smaller pictures and lower rows, so more chats fit</string>
+    <!-- Settings → Chats → Chat list (FR-X20): the user's own names and private notes, kept on the phone, for the chats Telegram gives no contact name or note. -->
+    <string name="settings_notes_and_names">Notes and names on this phone</string>
+    <string name="settings_notes_and_names_summary">Your own names and private notes for groups, channels, bots and people who aren\'t your contacts. Telegram never sees them</string>
+    <!-- Muted words (REQUIREMENTS.md FR-X21): the page's title and its row on Settings → Chats -->
+    <string name="settings_muted_words">Muted words</string>
+    <string name="settings_muted_words_summary">Collapse group messages with words you choose</string>
+    <string name="settings_muted_words_switch">Collapse messages with muted words</string>
+    <string name="settings_muted_words_switch_summary">In groups only. Never your own messages, ones that mention or reply to you, channels or ads</string>
+    <string name="settings_muted_words_matching">Matches whole words, in any letter case, with or without accents, and within the text in Chinese, Japanese, Thai and other scripts written without spaces. A tap on a collapsed message shows it. Only this phone keeps these words, and your backups.</string>
+    <string name="settings_show_stories">Show stories</string>
+    <string name="settings_show_stories_summary">Story rings above your chats. Turned off, bunnyGram loads no stories there</string>
+    <string name="settings_edit_folders_button">Edit folders button</string>
+    <string name="settings_edit_folders_button_summary">Shows a button at the end of the folder tabs</string>
+    <string name="settings_show_feed_tab">Show Feed tab</string>
+    <string name="settings_show_feed_tab_summary">Puts the newest posts from the channels you follow first in the folder tabs</string>
+    <string name="settings_folder_tab_counters">Unread counters</string>
+    <string name="settings_folder_tab_counters_summary">Shows how many chats are unread on each folder tab</string>
+    <string name="settings_chat_type_icons">Chat type icons</string>
+    <string name="settings_chat_type_icons_summary">Shows a symbol before the names of groups and channels</string>
+    <!-- Appearance → Chat list: what each folder tab above the chat list shows. -->
+    <string name="settings_folder_tabs">Folder tabs</string>
+    <string name="settings_folder_tabs_summary">What each folder tab shows. With icons only, the open folder still shows its name.</string>
+    <string name="settings_folder_tabs_text">Names</string>
+    <string name="settings_folder_tabs_icon_and_text">Icons and names</string>
+    <string name="settings_folder_tabs_icon">Icons</string>
+    <!-- Settings → Appearance → Chat list → Swipe actions. -->
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_swipe_actions_loading">Loading swipe actions</string>
+    <!-- The swipe actions in Appearance's row, in left-to-right layouts; e.g. "Right: Read · Left: Archive". -->
+    <string name="settings_swipe_actions_summary">Right: %1$s · Left: %2$s</string>
+    <!-- The same in right-to-left layouts, where a swipe toward the end goes left; %1$s is still that swipe's action. -->
+    <string name="settings_swipe_actions_summary_rtl">Left: %1$s · Right: %2$s</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_folders">Folders</string>
+    <string name="settings_swipe_changes_folder">Swipe to change folders</string>
+    <string name="settings_swipe_changes_folder_summary">Swipe the chat list sideways to show the next folder</string>
+    <string name="settings_swipe_changes_folder_footer">Swiping right shows the folder tab on the left, swiping left the one on the right. Chats don\'t swipe while this is on; their actions stay in the selection toolbar.</string>
+    <!-- Appearance's "Swipe actions" row while swiping the list changes the folder. -->
+    <string name="settings_swipe_actions_summary_folders">Change folders</string>
+    <string name="settings_swipe_actions_footer">Screen readers offer every action on a chat, whatever the swipes do. Deleting always asks first.</string>
+    <string name="settings_swipe_action_read">Mark as read or unread</string>
+    <string name="settings_swipe_action_archive">Archive or unarchive</string>
+    <string name="settings_swipe_action_pin">Pin or unpin</string>
+    <string name="settings_swipe_action_mute">Mute or unmute</string>
+    <string name="settings_swipe_action_delete">Delete</string>
+    <string name="settings_swipe_action_none">Nothing</string>
+    <string name="settings_swipe_short_read">Read</string>
+    <string name="settings_swipe_short_archive">Archive</string>
+    <string name="settings_swipe_short_pin">Pin</string>
+    <string name="settings_swipe_short_mute">Mute</string>
+    <string name="settings_swipe_short_delete">Delete</string>
+    <string name="settings_swipe_short_none">Nothing</string>
+    <!-- Snippets (FR-X2, Appearance → Chats): texts the user saves to insert in the message field with "/" and a name. -->
+    <string name="settings_snippets">Snippets</string>
+    <string name="settings_snippets_summary">Texts you insert by typing / and their name</string>
+    <string name="settings_snippets_new">New snippet</string>
+    <string name="settings_snippets_edit">Edit snippet</string>
+    <string name="settings_snippets_name_label">Name</string>
+    <string name="settings_snippets_name_hint">One word: letters, digits and _</string>
+    <string name="settings_snippets_name_not_one_word">Use one word of letters, digits and _, without spaces.</string>
+    <string name="settings_snippets_name_taken">Another snippet has this name.</string>
+    <string name="settings_snippets_text_label">Text</string>
+    <string name="settings_snippets_save">Save</string>
+    <string name="settings_snippets_delete">Delete</string>
+    <!-- The question before deleting a snippet; %1$s is its name, without the "/". -->
+    <string name="settings_snippets_delete_title">Delete /%1$s?</string>
+    <string name="settings_snippets_delete_text">Its text is deleted from this device. Messages you already sent keep it.</string>
+    <string name="settings_snippets_loading">Loading snippets</string>
+    <string name="settings_snippets_empty_title">No snippets yet</string>
+    <string name="settings_snippets_empty_body">Save a text you often write, then type / and its name in a chat to insert it.</string>
+    <!-- A snippet's name as the message field takes it; %1$s is the name, e.g. "/address". -->
+    <string name="settings_snippets_name">/%1$s</string>
+    <string name="settings_snippets_move_up">Move up</string>
+    <string name="settings_snippets_move_down">Move down</string>
+    <plurals name="settings_snippets_footer">
+        <item quantity="one">Type / and a name in the message field to insert its text; nothing is sent until you tap Send. Up to %1$d snippet stays on this device.</item>
+        <item quantity="other">Type / and a name in the message field to insert its text; nothing is sent until you tap Send. Up to %1$d snippets stay on this device.</item>
+    </plurals>
+    <!-- Chats shown first (Appearance → Chats): the chats the forward and share sheets offer first. -->
+    <string name="shown_first_title">Chats shown first</string>
+    <string name="shown_first_summary">First when you forward or share, after Saved Messages</string>
+    <string name="shown_first_loading">Loading chats</string>
+    <string name="shown_first_add">Add a chat</string>
+    <string name="shown_first_remove">Remove</string>
+    <!-- The "Remove" button's name for screen readers; %1$s is the chat's title. -->
+    <string name="shown_first_remove_label">Remove %1$s</string>
+    <plurals name="shown_first_footer">
+        <item quantity="one">Up to %1$d chat shows first when you forward or share, right after Saved Messages, in this order. They stay on this device.</item>
+        <item quantity="other">Up to %1$d chats show first when you forward or share, right after Saved Messages, in this order. They stay on this device.</item>
+    </plurals>
+    <plurals name="shown_first_picker_title">
+        <item quantity="one">Choose up to %1$d chat</item>
+        <item quantity="other">Choose up to %1$d chats</item>
+    </plurals>
+    <!-- In place of "Log out" while the demo for app store reviewers shows: it ends the demo, deleting what was done in it, and returns to the first screen. -->
+    <string name="settings_leave_demo">Leave demo</string>
+    <string name="settings_leave_demo_summary">Deletes what you did in it and goes back to the start</string>
+    <string name="settings_leave_demo_dialog_title">Leave the demo?</string>
+    <string name="settings_leave_demo_dialog_text">What you did in the demo is deleted, and bunnyGram goes back to its first screen.</string>
+    <string name="settings_leave_demo_dialog_confirm">Leave</string>
+    <!-- Settings home in the experimental look (docs/DESIGN_SYSTEM.md §13.9). -->
+    <string name="settings_home_make_it_yours">Make it yours</string>
+    <string name="settings_home_alerts_privacy">Alerts and privacy</string>
+    <string name="settings_home_on_this_phone">On this phone</string>
+    <string name="settings_home_on_this_phone_footer">Kept on this phone only. Never sent to Telegram.</string>
+    <string name="settings_bookmarks">Bookmarks</string>
+    <string name="settings_bookmarks_summary">Messages you saved with tags and notes</string>
+    <!-- Message reminders, kept on this phone (the owner's board 29). -->
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_reminders_summary">Messages to come back to</string>
+    <plurals name="settings_reminders_upcoming">
+        <item quantity="one">%1$s upcoming</item>
+        <item quantity="other">%1$s upcoming</item>
+    </plurals>
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_loading">Loading reminders</string>
+    <string name="reminders_on_this_phone">Kept on this phone only</string>
+    <!-- The group of reminders not done yet, with how many: "Upcoming · 3". -->
+    <string name="reminders_upcoming">Upcoming · %1$d</string>
+    <string name="reminders_done">Done</string>
+    <string name="reminders_unknown_chat">Chat</string>
+    <!-- A reminder's message in a group, after who sent it: "Aisha: Train leaves 6:40". -->
+    <string name="reminders_preview_sender">%1$s: %2$s</string>
+    <!-- A reminder's note, as the user wrote it. -->
+    <string name="reminders_note">Note: %1$s</string>
+    <string name="reminders_mark_done">Mark done</string>
+    <string name="reminders_mark_not_done">Mark not done</string>
+    <string name="reminders_delete">Delete</string>
+    <string name="reminders_deleted">Reminder deleted</string>
+    <string name="reminders_undo">Undo</string>
+    <string name="reminders_sort">Sort reminders</string>
+    <string name="reminders_sort_time">By time</string>
+    <string name="reminders_sort_chat">By chat</string>
+    <string name="reminders_empty_title">No reminders yet</string>
+    <string name="reminders_empty_body">Long-press any message and choose Remind me. It comes back when you need it, even if the chat is muted. Stays on this phone. Not sent to Telegram.</string>
+    <string name="settings_home_app">App</string>
+    <string name="settings_home_stickers_emoji">Stickers and emoji</string>
+    <string name="settings_home_devices">Devices</string>
+    <string name="settings_home_devices_summary">The sessions logged in to your account</string>
+    <!-- %1$s is a number such as "3", formatted for the language. -->
+    <plurals name="settings_home_devices_count">
+        <item quantity="one">%1$s active session</item>
+        <item quantity="other">%1$s active sessions</item>
+    </plurals>
+    <string name="settings_home_qr_code">QR code</string>
+    <string name="settings_home_edit_profile_summary">Your photo, name, username and bio</string>
+    <string name="settings_home_qr_summary">Share your profile as a QR code</string>
+    <string name="settings_home_show_phone">Show phone number</string>
+    <string name="settings_home_hide_phone">Hide phone number</string>
+    <string name="settings_home_switch_account">Switch or add account</string>
+    <string name="settings_home_search">Search settings</string>
+    <string name="settings_home_search_close">Close search</string>
+    <string name="settings_home_search_clear">Clear search</string>
+    <string name="settings_home_no_results">No settings found</string>
+    <string name="settings_home_auto_download_mobile">Automatic download on mobile data</string>
+    <string name="settings_home_auto_download_wifi">Automatic download on Wi-Fi</string>
+    <string name="settings_home_auto_download_roaming">Automatic download when roaming</string>
+    <!-- A new sticker set (the owner's boards 21a–c) -->
+    <string name="settings_new_sticker_set">New sticker set</string>
+    <string name="settings_new_sticker_set_summary">Make a set of your own from your photos</string>
+    <string name="settings_new_sticker_set_step_name">Step 1 of 2</string>
+    <string name="settings_new_sticker_set_name_text">Give it a name and a link people can open to add it.</string>
+    <string name="settings_new_sticker_set_title_label">Name</string>
+    <string name="settings_new_sticker_set_link_label">Link</string>
+    <string name="settings_new_sticker_set_link_prefix">t.me/addstickers/</string>
+    <string name="settings_new_sticker_set_checking">Checking…</string>
+    <string name="settings_new_sticker_set_available">%1$s is available</string>
+    <string name="settings_new_sticker_set_occupied">Another set has this link</string>
+    <string name="settings_new_sticker_set_invalid">Telegram doesn\'t take this link</string>
+    <string name="settings_new_sticker_set_link_rules">Letters, digits and underscores, starting with a letter, 5 to 64 characters.</string>
+    <string name="settings_new_sticker_set_next">Next</string>
+    <plurals name="settings_new_sticker_set_step_stickers">
+        <item quantity="one">Step 2 of 2 · %1$s sticker</item>
+        <item quantity="other">Step 2 of 2 · %1$s stickers</item>
+    </plurals>
+    <string name="settings_new_sticker_set_stickers_text">Tap a sticker to change its emoji. Long-press it to move or remove it.</string>
+    <string name="settings_new_sticker_set_sticker">Sticker %1$d, emoji %2$s</string>
+    <string name="settings_new_sticker_set_preparing">Making a sticker</string>
+    <string name="settings_new_sticker_set_add">Add sticker</string>
+    <string name="settings_new_sticker_set_move_earlier">Move earlier</string>
+    <string name="settings_new_sticker_set_move_later">Move later</string>
+    <string name="settings_new_sticker_set_remove">Remove</string>
+    <string name="settings_new_sticker_set_footer">Add sticker picks a photo, which becomes a sticker as it is, without being cut out. Up to 120 stickers in a set; anyone with the link can add it.</string>
+    <string name="settings_new_sticker_set_publish">Publish set</string>
+    <string name="settings_new_sticker_set_publishing">Publishing the set</string>
+    <string name="settings_new_sticker_set_published_title">%1$s is live</string>
+    <plurals name="settings_new_sticker_set_published_text">
+        <item quantity="one">%1$s sticker · %2$s</item>
+        <item quantity="other">%1$s stickers · %2$s</item>
+    </plurals>
+    <string name="settings_new_sticker_set_share">Share link</string>
+    <string name="settings_new_sticker_set_open">Open set</string>
+    <string name="settings_new_sticker_set_done">Done</string>
+    <string name="settings_new_sticker_set_emoji_title">Emoji for sticker %1$d</string>
+    <string name="settings_new_sticker_set_emoji_loading">Loading the emoji</string>
+    <string name="settings_new_sticker_set_emoji_smileys">Smileys and emotion</string>
+    <string name="settings_new_sticker_set_emoji_people">People and body</string>
+    <string name="settings_new_sticker_set_emoji_animals">Animals and nature</string>
+    <string name="settings_new_sticker_set_emoji_food">Food and drink</string>
+    <string name="settings_new_sticker_set_emoji_travel">Travel and places</string>
+    <string name="settings_new_sticker_set_emoji_activities">Activities</string>
+    <string name="settings_new_sticker_set_emoji_objects">Objects</string>
+    <string name="settings_new_sticker_set_emoji_symbols">Symbols</string>
+    <string name="settings_new_sticker_set_emoji_flags">Flags</string>
+    <!-- Your name color (the owner's board 22b) -->
+    <string name="settings_profile_color">Your color</string>
+    <string name="settings_profile_color_summary">The color of your name in chats</string>
+    <string name="settings_profile_color_save">Save</string>
+    <string name="settings_profile_color_loading">Loading your color</string>
+    <string name="settings_profile_color_preview">Preview: %1$s, in the chosen color</string>
+    <string name="settings_profile_color_sample">This is how your name looks in groups</string>
+    <string name="settings_profile_color_name">Name color</string>
+    <string name="settings_profile_color_footer">People see your name in this color in groups and on your profile.</string>
+    <string name="settings_profile_color_premium">Premium colors</string>
+    <string name="settings_profile_color_premium_one">Premium color</string>
+    <string name="settings_profile_color_premium_footer">These colors come with a Telegram Premium account. People with Premium can set them; you see them on their profiles.</string>
+    <string name="settings_profile_color_red">Red</string>
+    <string name="settings_profile_color_orange">Orange</string>
+    <string name="settings_profile_color_violet">Violet</string>
+    <string name="settings_profile_color_green">Green</string>
+    <string name="settings_profile_color_cyan">Cyan</string>
+    <string name="settings_profile_color_blue">Blue</string>
+    <string name="settings_profile_color_pink">Pink</string>
+    <!-- Voice message transcription (docs/DESIGN_SYSTEM.md §6, board 28d): the row in Appearance → Chats and its page. -->
+    <string name="settings_transcription">Voice message transcription</string>
+    <string name="settings_transcription_summary">Text of voice and round video messages, made on this phone</string>
+    <string name="settings_transcription_loading">Loading transcription settings</string>
+    <string name="settings_transcription_automatic">Transcribe automatically</string>
+    <string name="settings_transcription_automatic_summary">Text appears under every voice and round video message you receive</string>
+    <string name="settings_transcription_privacy_title">Uses Android’s own speech recognition, on this phone</string>
+    <string name="settings_transcription_privacy">bunnyGram bundles no model, asks for no new permission and sends nothing anywhere. Works offline.</string>
+    <string name="settings_transcription_section_languages">Languages on this phone</string>
+    <string name="settings_transcription_language_ready">Ready</string>
+    <string name="settings_transcription_language_downloading">Downloading</string>
+    <string name="settings_transcription_language_not_on_device">Not available on this device</string>
+    <string name="settings_transcription_no_languages">Android lists no speech languages yet</string>
+    <string name="settings_transcription_language_settings">Android language settings</string>
+    <string name="settings_transcription_language_settings_summary">Android downloads and manages speech languages</string>
+    <string name="settings_transcription_footer">Needs Android 13 or newer; on older versions the Transcribe button isn’t shown. Telegram also offers transcription on its servers for Telegram Premium accounts. That’s separate.</string>
+    <string name="settings_transcription_unavailable">This phone can’t transcribe</string>
+    <string name="settings_transcription_unavailable_summary">Transcription needs Android 13 or newer with Android’s own speech recognition.</string>
+    <string name="settings_transcription_no_page">This phone has no page for speech languages</string>
+
+    <!-- Focus profiles (board 31), kept on this phone only. -->
+    <string name="settings_focus">Focus</string>
+    <string name="settings_focus_summary">Quiet the chats that can wait</string>
+    <string name="settings_focus_profiles">Profiles</string>
+    <string name="settings_focus_profiles_footer">Focus changes notifications only. Chats it holds back still notify, silently, and keep their place in the chat list.</string>
+    <string name="settings_focus_new_profile">New profile</string>
+    <string name="settings_focus_edit">Edit Focus profile</string>
+    <string name="settings_focus_new_title">New Focus profile</string>
+    <string name="settings_focus_on_now">On now</string>
+    <string name="settings_focus_state_on">On</string>
+    <string name="settings_focus_state_off">Off</string>
+    <string name="settings_focus_turn_on">Turn on</string>
+    <string name="settings_focus_turn_off">Turn off</string>
+    <string name="settings_focus_by_hand">Turned on by hand</string>
+    <string name="settings_focus_on_schedule">On a schedule</string>
+    <string name="settings_focus_by_hand_choice">By hand</string>
+    <string name="settings_focus_schedule">%1$s · %2$s</string>
+    <string name="settings_focus_range">%1$s–%2$s</string>
+    <string name="settings_focus_range_next_day">%1$s–%2$s, next day</string>
+    <string name="settings_focus_next_day">%1$s, next day</string>
+    <string name="settings_focus_every_day">Every day</string>
+    <string name="settings_focus_weekdays">Weekdays</string>
+    <string name="settings_focus_weekends">Weekends</string>
+    <plurals name="settings_focus_folders">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+    <plurals name="settings_focus_chats">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <string name="settings_focus_calls_from_contacts">calls from contacts</string>
+    <string name="settings_focus_allows">Lets through %1$s</string>
+    <string name="settings_focus_allows_nothing">Holds back every chat</string>
+    <string name="settings_focus_empty_title">No Focus profiles yet</string>
+    <string name="settings_focus_empty_body">A profile quiets the chats that can wait, on a schedule or when you turn it on. It stays on this phone.</string>
+    <string name="settings_focus_templates">Start with</string>
+    <string name="settings_focus_template_work">Work hours</string>
+    <string name="settings_focus_template_work_summary">Weekdays, 9 to 6</string>
+    <string name="settings_focus_template_sleep">Sleep</string>
+    <string name="settings_focus_template_sleep_summary">Every night, 10:30 to 7</string>
+    <string name="settings_focus_template_weekend">Weekend</string>
+    <string name="settings_focus_template_weekend_summary">By hand · calls from contacts still ring</string>
+    <string name="settings_focus_template_blank">Start from scratch</string>
+    <string name="settings_focus_template_blank_summary">Choose everything yourself</string>
+    <string name="settings_focus_while_on">While Focus is on</string>
+    <string name="settings_focus_in_chat_list">Show Focus in the chat list header</string>
+    <string name="settings_focus_in_chat_list_summary">Tap it to switch or turn off</string>
+    <string name="settings_focus_status_footer">Telegram has no status that tells people you\'re focusing, so Focus stays on this phone.</string>
+    <string name="settings_focus_name">Name</string>
+    <string name="settings_focus_name_required">Give the profile a name.</string>
+    <string name="settings_focus_icon">Icon</string>
+    <string name="settings_focus_icon_work">Work</string>
+    <string name="settings_focus_icon_sleep">Sleep</string>
+    <string name="settings_focus_icon_weekend">Weekend</string>
+    <string name="settings_focus_icon_reading">Reading</string>
+    <string name="settings_focus_icon_fitness">Fitness</string>
+    <string name="settings_focus_icon_driving">Driving</string>
+    <string name="settings_focus_allow_folders">Allow folders</string>
+    <string name="settings_focus_allow_folders_footer">Chats in these folders still notify while the profile is on.</string>
+    <string name="settings_focus_also_allow">Also allow</string>
+    <string name="settings_focus_also_allow_footer">These chats still notify, whatever folder they are in.</string>
+    <string name="settings_focus_add_chats">Add chats</string>
+    <!-- A chat's name, %1$s; removing it from those a Focus profile allows -->
+    <string name="settings_focus_remove_chat">Remove %1$s</string>
+    <string name="settings_focus_chat_picker_title">Allow chats</string>
+    <string name="settings_focus_no_folders">You have no chat folders. While the profile is on, every chat notifies silently.</string>
+    <string name="settings_focus_turns_on">Turns on</string>
+    <string name="settings_focus_from">From</string>
+    <string name="settings_focus_to">To</string>
+    <string name="settings_focus_time_done">Done</string>
+    <string name="settings_focus_calls">Allow calls from contacts</string>
+    <string name="settings_focus_calls_summary">Calls from your contacts still ring</string>
+    <string name="settings_focus_save">Save</string>
+    <string name="settings_focus_delete">Delete profile</string>
+    <string name="settings_focus_delete_title">Delete this profile?</string>
+    <string name="settings_focus_delete_text">If it\'s on, Focus turns off.</string>
+    <string name="settings_focus_delete_confirm">Delete</string>
+    <!-- Keyword alerts (board 30), kept on this phone only. -->
+    <string name="settings_keyword_alerts">Keyword alerts</string>
+    <string name="settings_keyword_alerts_summary">Words that alert you, checked on this phone</string>
+    <string name="settings_keyword_alerts_intro">Get notified when a message contains one of these words, even in busy or muted chats.</string>
+    <string name="settings_keyword_alerts_add_word">Add word</string>
+    <string name="settings_keyword_alerts_add_word_hint">A word or phrase</string>
+    <string name="settings_keyword_alerts_add">Add</string>
+    <!-- %1$d: the most words, 20 for keyword alerts, 100 for muted words -->
+    <plurals name="settings_keyword_alerts_full">
+        <item quantity="one">You can keep up to %1$d word. Remove it to add another.</item>
+        <item quantity="other">You can keep up to %1$d words. Remove one to add another.</item>
+    </plurals>
+    <!-- %1$s: an alert word; read by screen readers on the word's chip -->
+    <string name="settings_keyword_alerts_remove">%1$s, remove</string>
+    <!-- %1$s: an alert word, %2$d: how many unread messages matched it in the last 7 days; read by screen readers on its chip -->
+    <plurals name="settings_keyword_alerts_remove_matches">
+        <item quantity="one">%1$s, %2$d match, remove</item>
+        <item quantity="other">%1$s, %2$d matches, remove</item>
+    </plurals>
+    <string name="settings_keyword_alerts_matching">Matches whole words, in any letter case, with or without accents. The numbers are this week\'s matches you haven\'t read yet, counted on this phone.</string>
+    <!-- The empty state's sample word on its illustration -->
+    <string name="settings_keyword_alerts_sample">launch</string>
+    <string name="settings_keyword_alerts_empty_title">No alert words yet</string>
+    <string name="settings_keyword_alerts_empty_body">Add a word and bunnyGram will tell you when someone mentions it. Checked on this phone. Your words aren\'t sent anywhere.</string>
+    <string name="settings_keyword_alerts_try">Try</string>
+    <!-- Common words the empty page suggests, one tap adding each -->
+    <string name="settings_keyword_alerts_suggest_urgent">urgent</string>
+    <string name="settings_keyword_alerts_suggest_meeting">meeting</string>
+    <string name="settings_keyword_alerts_add_name">Add your name</string>
+    <string name="settings_keyword_alerts_add_username">Add your username</string>
+    <!-- %1$s: a suggested word -->
+    <string name="settings_keyword_alerts_add_named">Add %1$s</string>
+    <string name="settings_keyword_alerts_where">Where to look</string>
+    <string name="settings_keyword_alerts_where_all">All chats</string>
+    <string name="settings_keyword_alerts_where_folders">Chosen folders</string>
+    <string name="settings_keyword_alerts_where_folders_summary">Choose the folders to look in</string>
+    <string name="settings_keyword_alerts_no_folders">You have no chat folders</string>
+    <string name="settings_keyword_alerts_edit_folders">Edit</string>
+    <string name="settings_keyword_alerts_where_muted">Muted chats only</string>
+    <string name="settings_keyword_alerts_where_muted_summary">Chats you\'ve muted but still care about</string>
+    <string name="settings_keyword_alerts_alert">Alert</string>
+    <string name="settings_keyword_alerts_when_muted">Alert even when the chat is muted</string>
+    <string name="settings_keyword_alerts_when_muted_summary">Ignores mute for matching messages</string>
+    <string name="settings_keyword_alerts_in_chat_list">Show “Keyword alerts” in the chat list</string>
+    <string name="settings_keyword_alerts_in_chat_list_summary">A tab of only the chats with a match</string>
+    <string name="settings_keyword_alerts_muted_note">Muted chats get no push from Telegram, so their alerts come while bunnyGram is connected. In other chats, the chat\'s own notification alerts you.</string>
+    <string name="settings_keyword_alerts_folders_title">Look in these folders</string>
+    <!-- Backup & restore (docs/adr/0039-local-backup-and-restore.md), Settings → On this phone. -->
+    <string name="settings_backup">Backup &amp; restore</string>
+    <string name="settings_backup_summary">Settings, bookmarks and reminders in a file</string>
+    <string name="backup_title">Backup &amp; restore</string>
+    <string name="backup_section_folder">Backup folder</string>
+    <string name="backup_folder">Backup folder</string>
+    <!-- The backup folder's row while the user has not picked one. -->
+    <string name="backup_folder_none">Not chosen</string>
+    <string name="backup_folder_choose">Choose</string>
+    <string name="backup_folder_change">Change</string>
+    <string name="backup_section_back_up">Back up</string>
+    <string name="backup_now">Back up now</string>
+    <!-- Under "Back up now": %1$s is the last backup's date ("18 Nov 2026"), %2$s its size ("18 KB"). -->
+    <string name="backup_last">%1$s · %2$s</string>
+    <string name="backup_none_yet">No backup yet</string>
+    <string name="backup_automatic">Back up automatically</string>
+    <string name="backup_automatic_off">Off</string>
+    <string name="backup_automatic_daily">Daily</string>
+    <string name="backup_automatic_weekly">Weekly</string>
+    <string name="backup_automatic_summary">While charging or the battery isn\'t low, with your backup password. Keeps the newest 3.</string>
+    <string name="backup_automatic_summary_off">Only when you tap Back up now</string>
+    <string name="backup_automatic_waiting">Starts after your next Back up now, which sets the password it uses</string>
+    <string name="backup_automatic_no_folder">Choose a backup folder first</string>
+    <string name="backup_footer">Settings, and each account\'s bookmarks, reminders, keyword alerts and snippets. Messages and chats come back from Telegram when you sign in.</string>
+    <!-- A snackbar once a backup is written: %1$s is the folder's name. -->
+    <string name="backup_done">Backed up to %1$s</string>
+    <string name="backup_password_new">Set a backup password</string>
+    <string name="backup_password_new_body">You\'ll need it to restore. bunnyGram doesn\'t keep it and can\'t recover it.</string>
+    <string name="backup_password">Backup password</string>
+    <string name="backup_password_field">Password</string>
+    <string name="backup_password_repeat">Repeat password</string>
+    <string name="backup_password_mismatch">Passwords don\'t match</string>
+    <string name="backup_password_confirm">Back up</string>
+    <string name="backup_section_restore">Restore</string>
+    <string name="backup_restore_file">Restore from file</string>
+    <string name="backup_restore_file_summary">A backup on this phone, in Drive or on a USB stick</string>
+    <string name="backup_restore_password_title">Backup password</string>
+    <string name="backup_restore_password_body">The password set when this backup was made.</string>
+    <string name="backup_restore_wrong_password">Wrong password, or the file was changed</string>
+    <string name="backup_restore_open">Open</string>
+    <!-- The title of what a backup holds: %1$s is its date ("12 Nov 2026"). -->
+    <string name="backup_restore_summary_title">Restore your backup of %1$s?</string>
+    <string name="backup_restore_settings">Settings, in place of the ones on this phone (the passcode stays)</string>
+    <!-- An account on this phone in a backup: %1$s is its name, %2$s what the backup holds of it ("42 bookmarks, 5 reminders"). -->
+    <string name="backup_restore_account">%1$s: %2$s</string>
+    <!-- An account the backup holds that is not on this phone: %1$s what it holds of it. -->
+    <string name="backup_restore_other_account">Another account (stays in the backup): %1$s</string>
+    <string name="backup_restore_confirm">Restore</string>
+    <plurals name="backup_restore_bookmarks">
+        <item quantity="one">%d bookmark</item>
+        <item quantity="other">%d bookmarks</item>
+    </plurals>
+    <plurals name="backup_restore_reminders">
+        <item quantity="one">%d reminder</item>
+        <item quantity="other">%d reminders</item>
+    </plurals>
+    <plurals name="backup_restore_keyword_hits">
+        <item quantity="one">%d keyword alert</item>
+        <item quantity="other">%d keyword alerts</item>
+    </plurals>
+    <plurals name="backup_restore_snippets">
+        <item quantity="one">%d snippet</item>
+        <item quantity="other">%d snippets</item>
+    </plurals>
+    <string name="backup_restored">Restored</string>
+    <string name="backup_restored_other_account">Restored. Another account\'s data stays in the backup.</string>
+    <string name="backup_restore_newer">This backup is from a newer bunnyGram. Update the app to restore it.</string>
+    <string name="backup_restore_not_backup">This file isn\'t a bunnyGram backup, or it\'s damaged.</string>
+</resources>

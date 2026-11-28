@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared -->
+    <string name="auth_back">Back</string>
+    <string name="auth_next">Next</string>
+    <string name="auth_loading">Loading</string>
+    <string name="auth_logging_out">Logging out…</string>
+    <string name="auth_connection_waiting_for_network">Waiting for network…</string>
+    <string name="auth_connection_connecting_to_proxy">Connecting to proxy…</string>
+    <string name="auth_connection_connecting">Connecting…</string>
+    <string name="auth_connection_updating">Updating…</string>
+    <string name="auth_offline_banner">You\'re offline. bunnyGram will continue as soon as you\'re back online.</string>
+    <!-- %1$s: the remaining time, e.g. "5 minutes". -->
+    <string name="auth_flood_wait">Too many attempts. You can try again in %1$s.</string>
+    <string name="auth_terms_of_service">Terms of Service</string>
+    <string name="auth_privacy_policy">Privacy Policy</string>
+    <!-- On the first screen, after Telegram's Terms of Service and Privacy Policy: opens bunnyGram's own privacy
+         policy (its website), which says what the app does with your data. -->
+    <string name="auth_pingogram_privacy_policy">bunnyGram\'s privacy policy</string>
+
+    <!-- Welcome (FR-A1) -->
+    <string name="auth_welcome_title" translatable="false">bunnyGram</string>
+    <string name="auth_welcome_tagline">Your Telegram account, in Material 3 Expressive.</string>
+    <string name="auth_welcome_disclaimer">An unofficial client, not made by Telegram.</string>
+    <!-- Welcome's illustration: two sample messages beside bunnyGram's logo, decorative (screen readers skip them). -->
+    <string name="auth_welcome_sample_incoming">Ready for the trip? 🚆</string>
+    <string name="auth_welcome_sample_outgoing">Always ✨</string>
+    <string name="auth_welcome_sample_initials_one" translatable="false">AK</string>
+    <string name="auth_welcome_sample_initials_two" translatable="false">LF</string>
+    <!-- Welcome's language button for screen readers; %1$s is the language the app shows, e.g. "English". -->
+    <string name="auth_app_language">App language: %1$s</string>
+    <string name="auth_start_messaging">Start messaging</string>
+    <string name="auth_welcome_agreement">By continuing, you agree to Telegram\'s Terms of Service and Privacy Policy.</string>
+
+    <!-- Phone number (FR-A2). "Calling code", the "+44" part, never "country code": some places are regions. -->
+    <string name="auth_phone_title">Your phone number</string>
+    <!-- Under the phone number when it has fewer digits than its country's numbers: %1$s is the country, %2$d how
+         many digits its numbers have. A warning: "Next" then sends it anyway. -->
+    <plurals name="auth_phone_too_short">
+        <item quantity="one">Too short for %1$s numbers, which have %2$d digit. Check it, or tap Next and Telegram will decide.</item>
+        <item quantity="other">Too short for %1$s numbers, which have %2$d digits. Check it, or tap Next and Telegram will decide.</item>
+    </plurals>
+    <string name="auth_phone_change_title">Change phone number</string>
+    <string name="auth_phone_description">We\'ll send a login code to Telegram on your other devices, or by SMS.</string>
+    <string name="auth_qr_login">Log in with QR code</string>
+    <!-- Between the phone number step's two ways in: Next, then signing in with a passkey. -->
+    <string name="auth_or">or</string>
+    <string name="auth_passkey_sign_in">Sign in with a passkey</string>
+    <string name="auth_passkey_note">Uses a passkey you added in Privacy and security. No code needed.</string>
+    <string name="auth_passkey_not_found">No passkey for this account was found. Add one in Privacy and security once you’re signed in.</string>
+    <string name="auth_passkey_unavailable">Passkeys aren’t available to bunnyGram yet</string>
+    <string name="auth_passkey_failed">Couldn’t sign in with a passkey. Try again.</string>
+
+    <!-- Login code (FR-A3); %1$s is the phone number. -->
+    <string name="auth_code_title">Enter the code</string>
+    <string name="auth_code_open_fragment">Open Fragment</string>
+    <string name="auth_change_number">Wrong number?</string>
+    <string name="auth_code_help">Didn\'t get the code?</string>
+    <string name="auth_ok">OK</string>
+    <!-- %1$s is the phone number the code went to, e.g. "+44 7911 123456". -->
+    <string name="auth_code_help_text">Check that %1$s is your number. A code can take a minute to arrive, and you can ask for a new one another way once the countdown ends.</string>
+
+    <!-- 2-step verification password (FR-A4) -->
+    <string name="auth_password_title">Two-step verification</string>
+    <string name="auth_password_description">Your account has an extra password. Enter it to finish signing in.</string>
+    <string name="auth_password_label">Password</string>
+    <!-- The password step's Next button while Telegram checks the password. -->
+    <string name="auth_checking">Checking…</string>
+    <!-- The password visibility toggle; screen readers add whether it is on. -->
+    <string name="auth_password_show">Show password</string>
+    <string name="auth_password_hint">Hint: %1$s</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_password_no_recovery_email">This account has no recovery email, so its password can\'t be reset here. Try to remember it; the hint may help. bunnyGram doesn\'t offer resetting the account.</string>
+    <string name="auth_recovery_title">Password recovery</string>
+    <string name="auth_recovery_description">We emailed a recovery code to %1$s.</string>
+    <string name="auth_recovery_description_unknown">We emailed a recovery code to your recovery address.</string>
+    <string name="auth_recovery_code_label">Recovery code</string>
+    <string name="auth_new_password_title">New password</string>
+    <string name="auth_new_password_description">The code is correct. Choose a new password for your account.</string>
+    <string name="auth_new_password_label">New password</string>
+    <string name="auth_new_password_confirmation_label">Repeat new password</string>
+    <string name="auth_new_password_mismatch">Passwords don\'t match</string>
+    <string name="auth_new_password_hint_label">Hint (optional)</string>
+    <string name="auth_new_password_submit">Save and log in</string>
+
+    <!-- Registration (FR-A5) -->
+    <string name="auth_registration_title">Create your profile</string>
+    <string name="auth_registration_description">This number isn\'t on Telegram yet. Add your name to create your account.</string>
+    <string name="auth_first_name">First name</string>
+    <string name="auth_last_name">Last name (optional)</string>
+    <!-- Under a new account's name: %1$s is "Terms of Service" (auth_terms_of_service), a link to Telegram's terms. -->
+    <string name="auth_signup_terms_notice">By signing up you agree to the %1$s.</string>
+    <string name="auth_terms_read_full">Read the full terms</string>
+    <string name="auth_create_account">Create account</string>
+    <plurals name="auth_terms_min_age">
+        <item quantity="one">You must be at least %d year old to use Telegram.</item>
+        <item quantity="other">You must be at least %d years old to use Telegram.</item>
+    </plurals>
+    <string name="auth_terms_accept">Accept</string>
+    <string name="auth_terms_decline">Decline</string>
+
+    <!-- QR code login (FR-A6) -->
+    <string name="auth_qr_title">Log in with QR code</string>
+    <!-- The steps of Telegram's own QR login screens; "Telegram" names the user's other app (descriptive text). -->
+    <string name="auth_qr_step_open">Open Telegram on your phone</string>
+    <string name="auth_qr_step_settings">Go to Settings › Devices › Link Desktop Device</string>
+    <string name="auth_qr_step_confirm">Point that phone at this screen</string>
+    <string name="auth_qr_code_description">QR code for logging in. Scan it with Telegram on your phone.</string>
+    <string name="auth_qr_use_phone">Use phone number instead</string>
+    <string name="auth_qr_description">Scan this with Telegram on a phone where you\'re already signed in.</string>
+
+    <!-- Email address (FR-A7) -->
+    <string name="auth_email_title">Add a login email</string>
+    <string name="auth_email_change_title">Change email address</string>
+    <string name="auth_email_description">Telegram asks for an email so it can send you login codes when SMS isn\'t available.</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_email_supporting">Only used for login codes. It isn\'t shown on your profile.</string>
+    <string name="auth_email_code_title">Check your email</string>
+    <!-- %1$d: how many digits the code has; %2$s: the email address with most of it hidden, e.g. "a***@example.org". -->
+    <plurals name="auth_email_code_description_digits">
+        <item quantity="one">We sent a %1$d-digit code to %2$s.</item>
+        <item quantity="other">We sent a %1$d-digit code to %2$s.</item>
+    </plurals>
+    <!-- %1$s: the email address with most of it hidden, where Telegram does not say how long the code is. -->
+    <string name="auth_email_code_description">We sent a code to %1$s.</string>
+    <string name="auth_email_resend">Resend code</string>
+    <string name="auth_email_change">Change email</string>
+    <string name="auth_email_open_app">Open email app</string>
+    <string name="auth_email_reset">Reset email address</string>
+    <string name="auth_email_reset_available">Can\'t open this email? Reset it to get a code by SMS instead.</string>
+    <!-- %1$s: how long a reset takes, e.g. "7 hours". -->
+    <string name="auth_email_reset_wait">Can\'t open this email? You can reset it; this takes %1$s.</string>
+    <string name="auth_email_reset_pending">Your email address will be reset in %1$s.</string>
+    <string name="auth_email_reset_check">Check again</string>
+
+    <!-- Telegram Premium required -->
+    <string name="auth_premium_title">Telegram Premium required</string>
+    <string name="auth_premium_description">Telegram lets this account log in only after buying Telegram Premium.</string>
+    <string name="auth_premium_not_offered">bunnyGram doesn\'t sell subscriptions. You can buy Telegram Premium in one of Telegram\'s own apps, then log in here.</string>
+    <!-- %1$s: Telegram's support email address. -->
+    <string name="auth_premium_support">Questions about the purchase? Write to Telegram support at %1$s.</string>
+    <string name="auth_premium_contact_support">Contact support</string>
+    <string name="auth_premium_change_number">Use a different number</string>
+    <!-- The hidden way into the demo for app store reviewers: holding the Welcome screen's logo asks this. The demo shows sample chats stored on the phone and does not connect to Telegram. -->
+    <string name="auth_demo_title">Open the demo?</string>
+    <string name="auth_demo_text">It shows sample chats stored on this phone, without a Telegram account.</string>
+    <string name="auth_demo_cancel">Cancel</string>
+    <string name="auth_demo_open">Open</string>
+</resources>

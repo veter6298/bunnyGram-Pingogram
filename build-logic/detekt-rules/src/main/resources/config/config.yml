@@ -1,0 +1,26 @@
+pingogram:
+  active: true
+  PingogramHardcodedToken:
+    active: true
+  PingogramGlobalScope:
+    active: true
+  PingogramRunBlocking:
+    active: true
+  PingogramComposedModifier:
+    active: true
+  PingogramSubcomposeAsyncImage:
+    active: true
+  PingogramMotionDefault:
+    active: true
+    checks:
+      - visibility
+      - content
+      - crossfade
+      - contentSize
+      - asState
+      - transitions
+      - springDefault
+      - loops
+      - schemeDirect
+      - otherAnimators
+      - literals

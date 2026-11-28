@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Media viewer (REQUIREMENTS.md FR-C10) -->
+    <string name="media_back">Close</string>
+    <!-- Where the shown photo or video is among the chat's: "3 of 120" -->
+    <string name="media_position">%1$d of %2$d</string>
+    <!-- Joins the parts of a page's description for screen readers: "Photo, 3 of 120" -->
+    <string name="media_description_part">%1$s, %2$s</string>
+    <string name="media_loading">Loading media</string>
+    <string name="media_error_title">Couldn\'t load this media</string>
+    <string name="media_retry">Try again</string>
+    <string name="media_unavailable_title">This media is no longer available</string>
+    <string name="media_unavailable_body">It was deleted, or it can\'t be shown here.</string>
+    <!-- A hidden spoiler photo or video -->
+    <string name="media_spoiler">Spoiler</string>
+    <string name="media_spoiler_reveal">Tap to show</string>
+    <string name="media_show_spoiler">Show spoiler</string>
+    <string name="media_show_controls">Show controls</string>
+    <string name="media_hide_controls">Hide controls</string>
+    <string name="media_zoom_in">Zoom in</string>
+    <string name="media_zoom_out">Zoom out</string>
+    <string name="media_zoomed_in">Zoomed in</string>
+    <!-- The zoom level while a photo is zoomed in: "2.5×". -->
+    <string name="media_zoom_level">%1$s×</string>
+    <string name="media_zoom_fit_hint">Double-tap to fit</string>
+    <string name="media_show_older">Previous</string>
+    <string name="media_show_newer">Next</string>
+    <string name="media_play">Play</string>
+    <string name="media_pause">Pause</string>
+    <string name="media_picture_in_picture">Picture-in-picture</string>
+    <string name="media_pip_video">Video in picture-in-picture</string>
+    <!-- A video playing as it loads, until its first frame shows: how much of it came. -->
+    <!-- The button inside a streaming video's ring that stops it loading (board 25). -->
+    <string name="media_streaming_cancel">Stop loading</string>
+    <string name="media_streaming">Streaming · %1$s</string>
+    <!-- Under it: how much came of the whole file. -->
+    <string name="media_streaming_sizes">%1$s of %2$s · plays as it loads</string>
+    <!-- The seek bar's value for screen readers: the time played, then the length. -->
+    <string name="media_seek_state">%1$s of %2$s</string>
+    <!-- The one-time hint after the viewer's controls were hidden by a tap. -->
+    <string name="media_controls_hint">Tap to show controls</string>
+    <string name="media_back_10">Back 10 seconds</string>
+    <string name="media_forward_10">Forward 10 seconds</string>
+    <string name="media_mute">Mute</string>
+    <string name="media_seek">Playback position</string>
+    <string name="media_caption_expand">Show the whole caption</string>
+    <string name="media_caption_collapse">Show less of the caption</string>
+    <string name="media_caption_more">Show more</string>
+    <string name="media_caption_less">Show less</string>
+    <string name="media_downloading">Downloading</string>
+    <string name="media_playback_failed">This video can\'t be played</string>
+    <!-- The toolbar's actions (REQUIREMENTS.md FR-C6, FR-C10) -->
+    <string name="media_forward">Forward</string>
+    <string name="media_share">Share</string>
+    <string name="media_save">Save to gallery</string>
+    <!-- State of the Share button while the file downloads before it is shared -->
+    <string name="media_share_pending">Preparing to share</string>
+    <!-- State of the Save button while the file downloads or is copied into the gallery -->
+    <string name="media_save_pending">Saving</string>
+    <string name="media_share_failed">This file can\'t be shared</string>
+    <string name="media_no_share_app">No app can share this file</string>
+    <string name="media_saved">Saved to gallery</string>
+    <string name="media_save_failed">Couldn\'t save to the gallery</string>
+    <!-- Android 8–9: the storage permission was refused; the action opens the app's settings -->
+    <string name="media_storage_denied">Saving to the gallery needs access to storage</string>
+    <string name="media_storage_settings">Settings</string>
+    <string name="media_storage_rationale_title">Allow access to storage?</string>
+    <string name="media_storage_rationale_body">On this version of Android, bunnyGram needs access to storage to add photos and videos to your gallery. It only adds the ones you save.</string>
+    <string name="media_storage_rationale_not_now">Not now</string>
+    <string name="media_storage_rationale_continue">Continue</string>
+    <string name="media_delete">Delete</string>
+    <!-- The toolbar's button that opens the menu of further actions -->
+    <string name="media_more">More options</string>
+    <!-- The badge on a live photo (iOS Live Photos, Android Motion Photos) in the viewer, in capitals as on the bubble. -->
+    <string name="media_live_badge">LIVE</string>
+    <!-- Screen readers: what a live photo's page is, in place of "Photo". -->
+    <string name="media_live_photo">Live photo, press and hold to play</string>
+    <!-- Screen readers: the page's custom actions that play a live photo's motion and stop it. -->
+    <string name="media_live_play">Play live photo</string>
+    <string name="media_live_stop">Stop live photo</string>
+    <!-- More's item that chooses how fast videos play, and the heading of its list. -->
+    <string name="media_speed">Speed</string>
+    <!-- A playback speed, e.g. "1.5×": %1$s is the number in the language's digits. -->
+    <string name="media_speed_value">%1$s×</string>
+    <!-- Screen readers: the chip among a video's controls while it plays faster or slower, e.g. "Playback speed 1.5×". -->
+    <string name="media_speed_chip">Playback speed %1$s</string>
+    <!-- Screen readers: the item that leaves the speeds for More's other items. -->
+    <string name="media_speed_back">Back to more options</string>
+    <!-- Opens the conversation at the message of the shown photo or video -->
+    <string name="media_show_in_chat">Show in chat</string>
+    <!-- Puts the shown photo on the clipboard -->
+    <string name="media_copy">Copy</string>
+    <string name="media_make_sticker">Make a sticker</string>
+    <!-- State of the More button while the photo downloads before it is copied -->
+    <string name="media_copy_pending">Preparing to copy</string>
+    <!-- The clipboard's label of a copied photo -->
+    <string name="media_copy_label">Photo</string>
+    <!-- What a photo, video or GIF dragged out of the viewer into another app shows on its shadow. -->
+    <string name="media_drag_photo">Photo</string>
+    <string name="media_drag_video">Video</string>
+    <string name="media_drag_gif">GIF</string>
+    <string name="media_copied">Photo copied</string>
+    <string name="media_copy_failed">This photo can\'t be copied</string>
+    <!-- The confirmation before the shown photo, video or GIF is deleted -->
+    <string name="media_delete_photo_title">Delete photo?</string>
+    <string name="media_delete_video_title">Delete video?</string>
+    <string name="media_delete_gif_title">Delete GIF?</string>
+    <string name="media_delete_for_me_body">This deletes it only for you.</string>
+    <string name="media_delete_for_everyone_body">This deletes it for everyone in this chat.</string>
+    <!-- When the user may also delete it for the others, with the check box below -->
+    <string name="media_delete_choice_body">This deletes it for you.</string>
+    <string name="media_delete_for_everyone">Delete for everyone</string>
+    <string name="media_delete_confirm">Delete</string>
+    <string name="media_delete_cancel">Cancel</string>
+    <!-- The stories viewer. -->
+    <string name="story_viewer_title">Stories</string>
+    <string name="story_viewer_loading">Loading stories</string>
+    <!-- Read by screen readers as each story shows: "Story 2 of 5 by Ada". -->
+    <string name="story_yours">Your story</string>
+    <string name="story_a11y_photo">Photo story from %1$s, %2$s</string>
+    <string name="story_a11y_video">Video story from %1$s, %2$s</string>
+    <string name="story_a11y_live">Live story from %1$s, %2$s</string>
+    <string name="story_a11y_story">Story from %1$s, %2$s</string>
+    <string name="story_a11y_place">Story %1$d of %2$d</string>
+    <string name="story_next">Next story</string>
+    <string name="story_previous">Previous story</string>
+    <!-- A story whose picture or video is still downloading (board 26). -->
+    <string name="story_loading">Loading story…</string>
+    <!-- Under the pause badge while a finger holds a story. -->
+    <string name="story_release_to_continue">Release to continue</string>
+    <string name="story_pause">Pause</string>
+    <string name="story_resume">Resume</string>
+    <string name="story_close">Close</string>
+    <string name="story_mute">Mute</string>
+    <string name="story_unmute">Unmute</string>
+    <!-- How long ago a story was posted, in its first minute; later "12m", "3h" in the language's narrow units. -->
+    <string name="story_age_now">now</string>
+    <string name="story_reply_placeholder">Reply privately…</string>
+    <string name="story_send">Send reply</string>
+    <string name="story_reply_sent">Reply sent</string>
+    <!-- The views pill of the user's own story: "24 views", then with its reactions "24 views · ❤ 6". -->
+    <plurals name="story_views">
+        <item quantity="one">%d view</item>
+        <item quantity="other">%d views</item>
+    </plurals>
+    <string name="story_views_with_reactions">%1$s · ❤ %2$d</string>
+    <!-- Screen readers: the views pill, "Viewed by 24, 6 reactions. Opens the list of viewers". -->
+    <plurals name="story_views_description">
+        <item quantity="one">Viewed by %d</item>
+        <item quantity="other">Viewed by %d</item>
+    </plurals>
+    <plurals name="story_reactions">
+        <item quantity="one">%d reaction</item>
+        <item quantity="other">%d reactions</item>
+    </plurals>
+    <string name="story_views_pill_description">%1$s, %2$s. Opens the list of viewers</string>
+    <!-- The list of who saw the user's own story: its title, its search, its filters and its note. -->
+    <plurals name="story_viewers_title">
+        <item quantity="one">%d viewer</item>
+        <item quantity="other">%d viewers</item>
+    </plurals>
+    <string name="story_viewers_search">Search viewers</string>
+    <string name="story_viewers_all">All %1$d</string>
+    <string name="story_viewers_reactions">Reactions %1$d</string>
+    <string name="story_viewers_contacts">Contacts</string>
+    <string name="story_viewers_empty">Nobody has seen it yet</string>
+    <string name="story_viewers_none_found">No viewers found</string>
+    <string name="story_viewers_try_again">Try again</string>
+    <string name="story_viewers_note">Viewer lists are kept for 24 hours after the story ends. Seeing them after that is a Telegram Premium feature.</string>
+    <!-- Screen readers: a viewer's row, e.g. "Ada Lovelace, 2h, reacted ❤". -->
+    <string name="story_viewer_reacted">%1$s, %2$s, reacted %3$s</string>
+    <string name="story_viewer_row">%1$s, %2$s</string>
+    <!-- The ⋮ button on the user's own story, and its item that deletes the story. -->
+    <string name="story_more">More options</string>
+    <string name="story_delete">Delete</string>
+    <!-- The question before deleting the user's own story. -->
+    <string name="story_delete_title">Delete this story?</string>
+    <string name="story_delete_body">It goes for everyone who can see it, and its views and reactions with it.</string>
+    <string name="story_delete_confirm">Delete</string>
+    <string name="story_delete_cancel">Cancel</string>
+    <!-- Snackbar once the user's own story was deleted. -->
+    <string name="story_deleted">Story deleted</string>
+    <string name="story_react">React</string>
+    <!-- The stories viewer's share button, which sends the story to chats. -->
+    <string name="story_share">Share story</string>
+    <!-- %1$s is the emoji the user reacted with. -->
+    <string name="story_reaction_chosen">Your reaction: %1$s. Change reaction</string>
+    <string name="story_playback_failed">This video can\'t be played</string>
+    <string name="story_live_title">Live now</string>
+    <string name="story_live_body">Watch it on the voice chat screen. Others watching may see that you joined.</string>
+    <string name="story_live_watch">Watch live</string>
+    <!-- A live story's chip after the poster's name, in the stories viewer's top bar (board 26). -->
+    <string name="story_live_chip">LIVE</string>
+    <string name="story_live_skip">Skip live story</string>
+    <!-- What screen readers hear of a live story: "Rahul Shetty is live: Sunset from the ferry". -->
+    <string name="story_live_is_live_title">%1$s is live: %2$s</string>
+    <string name="story_live_is_live">%1$s is live</string>
+    <plurals name="story_live_watching">
+        <item quantity="one">%d watching</item>
+        <item quantity="other">%d watching</item>
+    </plurals>
+    <string name="story_unsupported_title">Can\'t show this story</string>
+    <string name="story_unsupported_body">bunnyGram can\'t show this kind of story yet.</string>
+    <string name="story_unavailable_title">Story unavailable</string>
+    <string name="story_unavailable_body">This story was deleted, has expired, or its poster changed who can see it. Moving on to the next story…</string>
+    <!-- Posting a story, picking its photos and videos (docs/adr/0036-posting-stories.md). -->
+    <string name="new_story_title">New story</string>
+    <string name="new_story_close">Close</string>
+    <!-- How many photos and videos are picked: "4 selected". -->
+    <plurals name="new_story_selected">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="new_story_in_this_story">In this story</string>
+    <string name="new_story_drag_to_reorder">Drag to reorder</string>
+    <string name="new_story_add_more">Add more</string>
+    <string name="new_story_camera">Camera</string>
+    <string name="new_story_next">Next</string>
+    <string name="new_story_remove">Remove from story</string>
+    <string name="new_story_move_earlier">Move earlier</string>
+    <string name="new_story_move_later">Move later</string>
+    <!-- Read by screen readers for a picked item: "Photo 1 of 4", "Video 3 of 4, 0:14". -->
+    <string name="new_story_a11y_photo">Photo %1$d of %2$d</string>
+    <string name="new_story_a11y_video">Video %1$d of %2$d, %3$s</string>
+    <string name="new_story_a11y_preparing">Adding a photo or video</string>
+    <!-- Under the picked items; bunnyGram never asks for the storage permission. -->
+    <plurals name="new_story_picker_note">
+        <item quantity="one">Picked with Android\'s photo picker. bunnyGram can only see this item.</item>
+        <item quantity="other">Picked with Android\'s photo picker. bunnyGram can only see these %1$d items.</item>
+    </plurals>
+    <string name="new_story_not_postable">Only photos and videos can go into a story</string>
+    <string name="new_story_no_picker">No app on this device can pick photos</string>
+    <string name="new_story_no_camera_app">No camera app on this device can take a photo</string>
+    <!-- Composing a story (board 10b). -->
+    <string name="new_story_back_to_picking">Back to picking</string>
+    <string name="new_story_caption">Caption</string>
+    <string name="new_story_formatting">Formatting</string>
+    <string name="new_story_bold">Bold</string>
+    <string name="new_story_italic">Italic</string>
+    <string name="new_story_link">Link</string>
+    <string name="new_story_spoiler">Spoiler</string>
+    <string name="new_story_link_title">Link</string>
+    <string name="new_story_link_address">Address</string>
+    <string name="new_story_link_apply">Apply</string>
+    <string name="new_story_link_remove">Remove</string>
+    <string name="new_story_link_cancel">Cancel</string>
+    <string name="new_story_audience_everyone">Everyone</string>
+    <string name="new_story_audience_contacts">Contacts</string>
+    <string name="new_story_audience_close_friends">Close friends</string>
+    <string name="new_story_audience_selected">Selected people</string>
+    <!-- The chip once the story is for picked people: "3 people". -->
+    <plurals name="new_story_audience_people">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d people</item>
+    </plurals>
+    <!-- The chip that opens who the story is for: "Who can see it: Close friends". -->
+    <string name="new_story_audience_a11y">Who can see it: %1$s</string>
+    <string name="new_story_stays">Stays for 24 h</string>
+    <string name="new_story_post">Post</string>
+    <string name="new_story_posting">Posting…</string>
+    <!-- Who sees the story and which item shows: "Shown to 14 close friends · 1 of 4 items". -->
+    <string name="new_story_shown_to_everyone">Shown to everyone</string>
+    <string name="new_story_shown_to_contacts">Shown to your contacts</string>
+    <plurals name="new_story_shown_to_close_friends">
+        <item quantity="one">Shown to %1$d close friend</item>
+        <item quantity="other">Shown to %1$d close friends</item>
+    </plurals>
+    <string name="new_story_shown_to_close_friends_unknown">Shown to your close friends</string>
+    <plurals name="new_story_shown_to_people">
+        <item quantity="one">Shown to %1$d person</item>
+        <item quantity="other">Shown to %1$d people</item>
+    </plurals>
+    <!-- "Selected people": picking who sees a story among the user's contacts. -->
+    <string name="new_story_people_title">Who can see this story</string>
+    <string name="new_story_people_text">Only the people you pick here see it. Telegram shows it to no one else.</string>
+    <string name="new_story_people_search">Search contacts</string>
+    <string name="new_story_people_clear">Clear search</string>
+    <string name="new_story_people_cancel">Cancel</string>
+    <string name="new_story_people_done">Done</string>
+    <!-- "Done" once people are picked: "Done (3)". -->
+    <plurals name="new_story_people_done_count">
+        <item quantity="one">Done (%1$d)</item>
+        <item quantity="other">Done (%1$d)</item>
+    </plurals>
+    <string name="new_story_people_no_matches">No contacts match</string>
+    <string name="new_story_people_no_contacts">You have no contacts to pick yet. Add them in the Contacts tab.</string>
+    <string name="new_story_people_someone">Deleted account</string>
+    <!-- %1$d is the shown item's place, %2$d how many there are: "1 of 4 items". -->
+    <plurals name="new_story_item_of">
+        <item quantity="one">%1$d of %2$d item</item>
+        <item quantity="other">%1$d of %2$d items</item>
+    </plurals>
+    <string name="new_story_summary">%1$s · %2$s</string>
+    <!-- Why Telegram does not let the user post a story now; never an offer of Telegram Premium (CLAUDE.md rule 3). -->
+    <string name="new_story_limit_active">You have as many active stories as Telegram allows. Post again when one expires.</string>
+    <string name="new_story_limit_weekly">You reached this week\'s limit of stories. You can post again in %1$s.</string>
+    <string name="new_story_limit_monthly">You reached this month\'s limit of stories. You can post again in %1$s.</string>
+    <string name="new_story_limit_premium">Telegram doesn\'t let this account post stories.</string>
+    <string name="new_story_limit_live">Your live story is on. You can post again once it ends.</string>
+    <string name="new_story_limit_other">Telegram doesn\'t let you post a story now.</string>
+    <string name="new_story_checking">Checking whether you can post…</string>
+    <!-- Story albums (boards 11a, 11b) -->
+    <string name="story_albums_header">Albums · %1$d</string>
+    <string name="story_album_cover_description">%1$s, story album</string>
+    <string name="story_album_open">Open album</string>
+    <string name="story_album_back">Back</string>
+    <plurals name="story_album_subtitle">
+        <item quantity="one">%1$s · %2$d story</item>
+        <item quantity="other">%1$s · %2$d stories</item>
+    </plurals>
+    <string name="story_album_story_description">Story from %1$s</string>
+    <string name="story_album_video_description">Video story from %1$s</string>
+    <string name="story_album_play">Play story</string>
+    <string name="story_album_empty">No stories here yet</string>
+    <string name="story_album_empty_body">Stories added to this album show here.</string>
+    <string name="story_album_error">Couldn\'t load this album</string>
+    <string name="story_album_try_again">Try again</string>
+    <plurals name="story_album_cover_count">
+        <item quantity="one">%1$d story</item>
+        <item quantity="other">%1$d stories</item>
+    </plurals>
+    <plurals name="story_album_cover_description_count">
+        <item quantity="one">%1$s, story album, %2$d story</item>
+        <item quantity="other">%1$s, story album, %2$d stories</item>
+    </plurals>
+    <!-- The user's own album's menu and its dialogs (owner decision 2026-11-20). -->
+    <string name="story_album_more">More options</string>
+    <string name="story_album_rename">Rename</string>
+    <string name="story_album_add_stories">Add stories</string>
+    <string name="story_album_remove_stories">Remove stories</string>
+    <string name="story_album_delete">Delete album</string>
+    <string name="story_album_delete_title">Delete this album?</string>
+    <string name="story_album_delete_body">Its stories stay on your profile.</string>
+    <string name="story_album_delete_confirm">Delete</string>
+    <!-- An album's name, for a new or renamed album (owner decision 2026-11-20). -->
+    <string name="story_album_rename_title">Rename album</string>
+    <string name="story_album_name_label">Album name</string>
+    <string name="story_album_save">Save</string>
+    <string name="story_album_cancel">Cancel</string>
+    <!-- Picking stories for one of the user's albums (owner decision 2026-11-20). -->
+    <string name="story_album_picker_title">Pick stories</string>
+    <string name="story_album_picker_create_title">New album</string>
+    <string name="story_album_picker_add_title">Add stories</string>
+    <string name="story_album_picker_remove_title">Remove stories</string>
+    <plurals name="story_album_picked">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="story_album_picker_close">Close</string>
+    <string name="story_album_picker_create">Create album</string>
+    <string name="story_album_picker_add">Add to album</string>
+    <string name="story_album_picker_remove">Remove from album</string>
+    <string name="story_album_picker_none">No stories to pick</string>
+    <string name="story_album_picker_none_body">Stories you keep on your profile show here.</string>
+    <string name="story_album_picker_error">Couldn\'t load your stories</string>
+    <!-- A profile's Stories tab (owner decision 2026-11-20). -->
+    <string name="profile_stories_loading">Loading stories</string>
+    <string name="story_album_new">New album</string>
+    <string name="story_album_new_title">New album</string>
+    <string name="story_album_new_next">Next</string>
+    <string name="profile_stories_empty">No stories yet</string>
+    <string name="profile_stories_empty_body">Stories kept on this profile show here.</string>
+    <string name="profile_stories_error">Couldn\'t load stories</string>
+    <!-- Profile music (boards 13a, 13b) -->
+    <string name="profile_music_header">Profile music</string>
+    <string name="profile_music_open_playlist">Open playlist</string>
+    <string name="profile_music_play">Play</string>
+    <string name="profile_music_pause">Pause</string>
+    <string name="profile_music_next">Next song</string>
+    <string name="profile_music_position">Playback position</string>
+    <string name="profile_music_place">%1$d of %2$d</string>
+    <string name="profile_music_by_place">%1$s · %2$d of %3$d</string>
+    <string name="profile_music_cannot_play">This song can\'t be played</string>
+    <string name="profile_music_empty_body">Add songs that anyone who sees your profile can play.</string>
+    <string name="profile_music_add">Add music</string>
+    <plurals name="profile_music_count">
+        <item quantity="one">%d song</item>
+        <item quantity="other">%d songs</item>
+    </plurals>
+    <plurals name="profile_music_own_count">
+        <item quantity="one">%d song · anyone who sees your profile can play it</item>
+        <item quantity="other">%d songs · anyone who sees your profile can play them</item>
+    </plurals>
+    <string name="profile_music_options">Options for %1$s</string>
+    <string name="profile_music_move_up">Move up</string>
+    <string name="profile_music_move_down">Move down</string>
+    <string name="profile_music_remove">Remove</string>
+    <string name="profile_music_playing">Playing</string>
+    <string name="profile_music_track_line">%1$s · %2$s</string>
+    <string name="profile_music_play_song">Play %1$s</string>
+    <string name="profile_music_no_picker">No app on this phone can pick a song</string>
+
+    <!-- Making a sticker from a photo (boards 14a, 14b). -->
+    <string name="make_sticker_title">Make a sticker</string>
+    <string name="make_sticker_close">Close</string>
+    <string name="make_sticker_next">Next</string>
+    <string name="make_sticker_writing">Making the sticker</string>
+    <string name="make_sticker_loading">Downloading the photo</string>
+    <string name="make_sticker_photo_failed">The photo can\'t be downloaded</string>
+    <string name="make_sticker_retry">Try again</string>
+    <string name="make_sticker_photo">Sticker photo. Drag to move it, pinch to zoom.</string>
+    <string name="make_sticker_zoom_in">Zoom in</string>
+    <string name="make_sticker_zoom_out">Zoom out</string>
+    <string name="make_sticker_layer_text">Text: %1$s</string>
+    <string name="make_sticker_layer_emoji">Emoji: %1$s</string>
+    <string name="make_sticker_remove">Remove</string>
+    <string name="make_sticker_remove_text">Remove text %1$s</string>
+    <string name="make_sticker_remove_emoji">Remove emoji %1$s</string>
+    <!-- Stands for text on the "Add text" button, as the board draws it. -->
+    <string name="make_sticker_text_glyph" translatable="false">Aa</string>
+    <string name="make_sticker_add_text">Add text</string>
+    <string name="make_sticker_add_emoji">Add emoji</string>
+    <string name="make_sticker_outline">Outline</string>
+    <string name="make_sticker_hint">Drag and pinch the photo to crop it. Drag text and emoji to place them.</string>
+    <string name="make_sticker_hint_layer">Drag it to place it.</string>
+    <string name="make_sticker_text_label">Text</string>
+    <string name="make_sticker_cancel">Cancel</string>
+    <string name="make_sticker_add">Add</string>
+    <string name="make_sticker_emoji_title">Sticker emoji</string>
+    <string name="make_sticker_emoji_loading">Loading emoji</string>
+    <string name="make_sticker_emoji_smileys">Smileys and emotion</string>
+    <string name="make_sticker_emoji_people">People and body</string>
+    <string name="make_sticker_emoji_animals">Animals and nature</string>
+    <string name="make_sticker_emoji_food">Food and drink</string>
+    <string name="make_sticker_emoji_travel">Travel and places</string>
+    <string name="make_sticker_emoji_activities">Activities</string>
+    <string name="make_sticker_emoji_objects">Objects</string>
+    <string name="make_sticker_emoji_symbols">Symbols</string>
+    <string name="make_sticker_emoji_flags">Flags</string>
+    <string name="make_sticker_add_to_set">Add to sticker set</string>
+    <string name="make_sticker_add_to_set_why">Pick an emoji so it shows up in suggestions</string>
+    <string name="make_sticker_more_emoji">More emoji</string>
+    <string name="make_sticker_sets_loading">Loading your sticker sets</string>
+    <plurals name="make_sticker_set_size">
+        <item quantity="one">%1$d sticker</item>
+        <item quantity="other">%1$d stickers</item>
+    </plurals>
+    <string name="make_sticker_new_set">New sticker set</string>
+    <string name="make_sticker_new_set_next">Name it on the next step</string>
+    <string name="make_sticker_add_to">Add to %1$s</string>
+    <string name="make_sticker_adding">Adding the sticker</string>
+    <string name="make_sticker_new_set_about">Your sticker starts it. Telegram makes the set public at its link, where anyone can add it.</string>
+    <string name="make_sticker_set_title">Name</string>
+    <string name="make_sticker_set_link">Link</string>
+    <string name="make_sticker_link_prefix" translatable="false">t.me/addstickers/</string>
+    <string name="make_sticker_link_checking">Checking…</string>
+    <string name="make_sticker_link_free">Available</string>
+    <string name="make_sticker_link_taken">Another set has this link</string>
+    <string name="make_sticker_link_invalid">Use 5 to 64 letters, digits and single underscores, starting with a letter</string>
+    <string name="make_sticker_create_set">Create set</string>
+    <string name="make_sticker_back">Back</string>
+    <string name="make_sticker_added">Added to %1$s</string>
+    <string name="make_sticker_share">Share link</string>
+    <string name="make_sticker_done">Done</string>
+    <string name="make_sticker_no_share">No app on this phone can share the link</string>
+</resources>
