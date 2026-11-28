@@ -52,7 +52,7 @@ leakcanary = "2.14"
 lottie = "6.7.1"
 # FCM push in the gms flavor only (REQUIREMENTS.md FR-N3, approved by the owner; docs/adr/0004-push-delivery.md): the BOM
 # pins firebase-messaging and the Firebase and Play services libraries it brings. No other Firebase product.
-firebaseBom = "35.0.2"
+firebaseBom = "35.2.0"
 # detekt-cli runs in its own JVM (pingogram.detekt), so its embedded Kotlin compiler never meets ours.
 detekt = "1.23.8"
 # The Google Services plugin turns the owner's git-ignored google-services.json into the resources Firebase reads;
