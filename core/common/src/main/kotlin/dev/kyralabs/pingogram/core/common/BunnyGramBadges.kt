@@ -1,4 +1,4 @@
-package dev.kyralabs.pingogram
+package dev.kyralabs.pingogram.core.common
 
 import android.util.Log
 import org.json.JSONArray
