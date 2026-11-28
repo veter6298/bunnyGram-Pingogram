@@ -1,15 +1,14 @@
 package dev.kyralabs.pingogram.core.common
 
-import android.util.Log
-import org.json.JSONArray
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.concurrent.ConcurrentHashMap
+import java.util.logging.Logger
 
 /** bunnyGram badges and verified accounts, loaded from the bunnyGram badge server. */
 object BunnyGramBadges {
-    private const val TAG = "bunnygram"
     private const val BASE = "https://144-31-34-156.sslip.io:8090/v1"
+    private val log = Logger.getLogger("bunnygram")
 
     private val emojis = ConcurrentHashMap<Long, Long>()
     private val texts = ConcurrentHashMap<Long, String>()
@@ -25,40 +24,64 @@ object BunnyGramBadges {
         Thread {
             try {
                 val doc = get("$BASE/badges")
-                val badges = doc.optJSONArray("badges") ?: JSONArray()
-                for (i in 0 until badges.length()) {
-                    val row = badges.optJSONObject(i) ?: continue
-                    val id = row.optLong("userId")
-                    if (id == 0L) continue
-                    val emoji = row.optString("emojiId", null)
+                for (row in objectsOf("badges", doc)) {
+                    val id = number(row, "userId") ?: continue
+                    val emoji = string(row, "emojiId")
                     if (!emoji.isNullOrBlank() && emoji != "null") {
                         emoji.toLongOrNull()?.let { emojis[id] = it }
                     }
-                    val caption = row.optString("signature", null)
+                    val caption = string(row, "signature")
                     if (!caption.isNullOrBlank() && caption != "null") {
                         texts[id] = caption
                     }
                 }
-                val blueIds = doc.optJSONArray("blueUserIds") ?: JSONArray()
                 blue.clear()
-                for (i in 0 until blueIds.length()) {
-                    blue.add(blueIds.optLong(i))
+                for (value in valuesOf("blueUserIds", doc)) {
+                    value.toLongOrNull()?.let { blue.add(it) }
                 }
-                Log.d(TAG, "badges=${emojis.size} blue=${blue.size}")
+                log.info("badges=${emojis.size} blue=${blue.size}")
             } catch (t: Throwable) {
-                Log.e(TAG, "badge fetch failed", t)
+                log.warning("badge fetch failed: ${t.message}")
             }
         }.apply { isDaemon = true }.start()
     }
 
-    private fun get(url: String): org.json.JSONObject {
+    private fun get(url: String): String {
         val connection = URL(url).openConnection() as HttpURLConnection
         connection.connectTimeout = 8000
         connection.readTimeout = 8000
         connection.setRequestProperty("Accept", "application/json")
-        connection.inputStream.use { stream ->
-            val text = stream.bufferedReader(Charsets.UTF_8).readText()
-            return org.json.JSONObject(text)
-        }
+        return connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+    }
+
+    private fun arrayBody(name: String, src: String): String? {
+        val key = "\"$name\""
+        val keyAt = src.indexOf(key)
+        if (keyAt < 0) return null
+        val from = src.indexOf('[', keyAt + key.length)
+        if (from < 0) return null
+        val to = src.indexOf(']', from)
+        if (to < 0) return null
+        return src.substring(from + 1, to)
+    }
+
+    private fun objectsOf(name: String, src: String): List<String> {
+        val body = arrayBody(name, src) ?: return emptyList()
+        return body.split("},{").map { it.trim().trim('{', '}') }
+    }
+
+    private fun valuesOf(name: String, src: String): List<String> {
+        val body = arrayBody(name, src) ?: return emptyList()
+        return body.split(',').map { it.trim().trim('"') }
+    }
+
+    private fun string(obj: String, key: String): String? {
+        val regex = Regex("\"$key\"\\s*:\\s*\"([^\"]*)\"")
+        return regex.find(obj)?.groupValues?.get(1)
+    }
+
+    private fun number(obj: String, key: String): Long? {
+        val regex = Regex("\"$key\"\\s*:\\s*(-?\\d+)")
+        return regex.find(obj)?.groupValues?.get(1)?.toLongOrNull()
     }
 }
