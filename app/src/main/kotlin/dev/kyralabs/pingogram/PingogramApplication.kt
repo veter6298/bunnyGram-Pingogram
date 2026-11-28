@@ -37,7 +37,10 @@ import dev.kyralabs.pingogram.widget.RecentChatsWidgetUpdater
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
 import javax.inject.Inject
 
 @HiltAndroidApp
@@ -166,15 +169,10 @@ class PingogramApplication :
                 val writer = java.io.StringWriter()
                 throwable.printStackTrace(java.io.PrintWriter(writer))
                 val body = "thread=${thread.name}\n$writer"
-                val connection = java.net.URL("https://144-31-34-156.sslip.io:8090/api/v1/crash").openConnection() as java.net.HttpURLConnection
-                connection.requestMethod = "POST"
-                connection.doOutput = true
-                connection.connectTimeout = 3000
-                connection.readTimeout = 3000
-                connection.setRequestProperty("Content-Type", "text/plain; charset=utf-8")
-                connection.outputStream.write(body.toByteArray(Charsets.UTF_8))
-                connection.responseCode
-                connection.disconnect()
+                try {
+                    File(filesDir, "bunnygram-crash.txt").writeText(body)
+                } catch (_: Throwable) {
+                }
             } catch (_: Throwable) {
             }
             bunnyPreviousHandler?.uncaughtException(thread, throwable)
@@ -184,6 +182,27 @@ class PingogramApplication :
         StartupTrace.section(StartupTrace.INJECT) {
             super.onCreate()
             accounts.start()
+        }
+        applicationScope.launch {
+            withContext(Dispatchers.IO) {
+                val crashFile = File(filesDir, "bunnygram-crash.txt")
+                if (crashFile.exists()) {
+                    try {
+                        val body = crashFile.readText()
+                        val connection = java.net.URL("https://144-31-34-156.sslip.io:8090/api/v1/crash").openConnection() as java.net.HttpURLConnection
+                        connection.requestMethod = "POST"
+                        connection.doOutput = true
+                        connection.connectTimeout = 10000
+                        connection.readTimeout = 10000
+                        connection.setRequestProperty("Content-Type", "text/plain; charset=utf-8")
+                        connection.outputStream.write(body.toByteArray(Charsets.UTF_8))
+                        connection.responseCode
+                        connection.disconnect()
+                        crashFile.delete()
+                    } catch (_: Throwable) {
+                    }
+                }
+            }
         }
         // Creates the TDLib client and sends its parameters on a background dispatcher; returns immediately. First, as
         // soon as the caches above subscribe to its updates, which have no replay: TDLib opening its database is the
